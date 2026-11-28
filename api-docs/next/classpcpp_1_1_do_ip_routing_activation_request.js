@@ -1,5 +1,6 @@
 var classpcpp_1_1_do_ip_routing_activation_request =
 [
+    [ "SerializedFields", "structpcpp_1_1_do_ip_routing_activation_request_1_1_serialized_fields.html", null ],
     [ "DoIpRoutingActivationRequest", "classpcpp_1_1_do_ip_routing_activation_request.html#a8d9692d3f9fd47c7fd12b41859b16849", null ],
     [ "DoIpRoutingActivationRequest", "classpcpp_1_1_do_ip_routing_activation_request.html#a277b6b17ac56f2c8ca0fc13e1168a6a1", null ],
     [ "clearReservedOem", "classpcpp_1_1_do_ip_routing_activation_request.html#ac8c06cc10a273cbe4c66887fd7fbe106", null ],
@@ -10,6 +11,7 @@ var classpcpp_1_1_do_ip_routing_activation_request =
     [ "getSourceAddress", "classpcpp_1_1_do_ip_routing_activation_request.html#a1afb013dc494c776410a4228fcd92b0c", null ],
     [ "getSummary", "classpcpp_1_1_do_ip_routing_activation_request.html#a94ad78c476a2f28a1aa24ed9cb586a94", null ],
     [ "hasReservedOem", "classpcpp_1_1_do_ip_routing_activation_request.html#a5f17b7e956e3d33cfc8ac944e0bd8129", null ],
+    [ "serializeLayer", "classpcpp_1_1_do_ip_routing_activation_request.html#a2f3cc09e12576f110febb800fa372178", null ],
     [ "setActivationType", "classpcpp_1_1_do_ip_routing_activation_request.html#a830af6d7c156b88d9906d70e0e75f714", null ],
     [ "setReservedIso", "classpcpp_1_1_do_ip_routing_activation_request.html#abcb8ab5ac6a48a89210c1dfc2b1d3d17", null ],
     [ "setReservedOem", "classpcpp_1_1_do_ip_routing_activation_request.html#a5f31a404487328e5597aa437db7b157e", null ],

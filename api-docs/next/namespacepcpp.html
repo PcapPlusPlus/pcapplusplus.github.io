@@ -2710,18 +2710,27 @@ Functions</h2></td></tr>
 <tr class="separator:a91e8e0286bdb26cfb711ebdd68df4546"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af0ac213d7eb2db319108ea52c1b3ba2a"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#af0ac213d7eb2db319108ea52c1b3ba2a">operator&lt;&lt;</a> (std::ostream &amp;os, <a class="el" href="classpcpp_1_1_gvcp_acknowledge_layer.html#af9e9ce004dd659870d0191a16c80425b">GvcpAcknowledgeLayer::GvcpResponseStatus</a> status)</td></tr>
 <tr class="separator:af0ac213d7eb2db319108ea52c1b3ba2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6a311c92be6e4e970aeab4984e87ae1a"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a6a311c92be6e4e970aeab4984e87ae1a">computeChecksum</a> (<a class="el" href="structpcpp_1_1_scalar_buffer.html">ScalarBuffer</a>&lt; uint16_t &gt; vec[], size_t vecSize)</td></tr>
-<tr class="separator:a6a311c92be6e4e970aeab4984e87ae1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4d0bbc54586f7a835e25a85d0225f04"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#af4d0bbc54586f7a835e25a85d0225f04">computeChecksum</a> (const <a class="el" href="structpcpp_1_1_scalar_buffer.html">ScalarBuffer</a>&lt; const uint16_t &gt; vec[], size_t vecSize)</td></tr>
+<tr class="separator:af4d0bbc54586f7a835e25a85d0225f04"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a222eeb2e4e394af40795150154dabf8e"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a222eeb2e4e394af40795150154dabf8e">computePseudoHdrChecksum</a> (uint8_t *dataPtr, size_t dataLen, <a class="el" href="classpcpp_1_1_i_p_address.html#a1aef9ddd6042732f3faabc55f4f5c0f0">IPAddress::AddressType</a> ipAddrType, uint8_t protocolType, <a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a> srcIPAddress, <a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a> dstIPAddress)</td></tr>
 <tr class="separator:a222eeb2e4e394af40795150154dabf8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad154fb1c778305fff245205f35d03f74"><td class="memTemplParams" colspan="2">template&lt;typename IPAddrT &gt; </td></tr>
+<tr class="memitem:ad154fb1c778305fff245205f35d03f74"><td class="memTemplItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#ad154fb1c778305fff245205f35d03f74">computePseudoHdrChecksum</a> (const uint8_t *dataPtr, size_t dataLen, uint8_t protocolType, const IPAddrT &amp;srcIPAddress, const IPAddrT &amp;dstIPAddress)</td></tr>
+<tr class="separator:ad154fb1c778305fff245205f35d03f74"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac0368530f5aa515fa7f656dfde7bfddc"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#ac0368530f5aa515fa7f656dfde7bfddc">fnvHash</a> (<a class="el" href="structpcpp_1_1_scalar_buffer.html">ScalarBuffer</a>&lt; uint8_t &gt; vec[], size_t vecSize)</td></tr>
 <tr class="separator:ac0368530f5aa515fa7f656dfde7bfddc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:affe360d755b20557a3ebde6e5c85c93d"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#affe360d755b20557a3ebde6e5c85c93d">fnvHash</a> (uint8_t *buffer, size_t bufSize)</td></tr>
 <tr class="separator:affe360d755b20557a3ebde6e5c85c93d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f75dbde11fcde51ae00e46d310600b7"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a2f75dbde11fcde51ae00e46d310600b7">fnvHash</a> (const uint8_t *buffer, size_t bufSize)</td></tr>
+<tr class="separator:a2f75dbde11fcde51ae00e46d310600b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1acb237e79d34017d41599b32b9fd78a"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a1acb237e79d34017d41599b32b9fd78a">hash5Tuple</a> (<a class="el" href="classpcpp_1_1_packet.html">Packet</a> *packet, bool const &amp;directionUnique=false)</td></tr>
 <tr class="separator:a1acb237e79d34017d41599b32b9fd78a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e4ba18a99fd3428a81fd4e8e55295ae"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a7e4ba18a99fd3428a81fd4e8e55295ae">hash5Tuple</a> (const <a class="el" href="classpcpp_1_1_packet.html">Packet</a> &amp;packet, bool directionUnique=false)</td></tr>
+<tr class="separator:a7e4ba18a99fd3428a81fd4e8e55295ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0e3e701e5f325548e218664e3cdfceda"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a0e3e701e5f325548e218664e3cdfceda">hash2Tuple</a> (<a class="el" href="classpcpp_1_1_packet.html">Packet</a> *packet)</td></tr>
 <tr class="separator:a0e3e701e5f325548e218664e3cdfceda"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a318cee0a55a473f7c302fa5f98550a82"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a318cee0a55a473f7c302fa5f98550a82">hash2Tuple</a> (const <a class="el" href="classpcpp_1_1_packet.html">Packet</a> &amp;packet)</td></tr>
+<tr class="separator:a318cee0a55a473f7c302fa5f98550a82"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af81780ed3de4567bf160199a76877ad2"><td class="memItemLeft" align="right" valign="top">constexpr const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#af81780ed3de4567bf160199a76877ad2">protocolTypeToString</a> (<a class="el" href="group___protocol_types.html#ga1d761f7cf37d3b1efb1574fb1177e6eb">ProtocolType</a> protocolType)</td></tr>
 <tr class="separator:af81780ed3de4567bf160199a76877ad2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad310a2148eeb01375017ae9466727152"><td class="memItemLeft" align="right" valign="top">constexpr const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#ad310a2148eeb01375017ae9466727152">linkLayerToString</a> (<a class="el" href="namespacepcpp.html#ab3f43dd3ccd8c93acac8b67909be02be">LinkLayerType</a> linkLayer)</td></tr>
@@ -6865,8 +6874,8 @@ template&lt;int alignment&gt; </div>
 
 </div>
 </div>
-<a id="a6a311c92be6e4e970aeab4984e87ae1a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6a311c92be6e4e970aeab4984e87ae1a">&#9670;&nbsp;</a></span>computeChecksum()</h2>
+<a id="af4d0bbc54586f7a835e25a85d0225f04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4d0bbc54586f7a835e25a85d0225f04">&#9670;&nbsp;</a></span>computeChecksum()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -6874,7 +6883,7 @@ template&lt;int alignment&gt; </div>
         <tr>
           <td class="memname">uint16_t pcpp::computeChecksum </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="structpcpp_1_1_scalar_buffer.html">ScalarBuffer</a>&lt; uint16_t &gt;&#160;</td>
+          <td class="paramtype">const <a class="el" href="structpcpp_1_1_scalar_buffer.html">ScalarBuffer</a>&lt; const uint16_t &gt;&#160;</td>
           <td class="paramname"><em>vec</em>[], </td>
         </tr>
         <tr>
@@ -6901,8 +6910,73 @@ template&lt;int alignment&gt; </div>
 
 </div>
 </div>
+<a id="ad154fb1c778305fff245205f35d03f74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad154fb1c778305fff245205f35d03f74">&#9670;&nbsp;</a></span>computePseudoHdrChecksum() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename IPAddrT &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">uint16_t pcpp::computePseudoHdrChecksum </td>
+          <td>(</td>
+          <td class="paramtype">const uint8_t *&#160;</td>
+          <td class="paramname"><em>dataPtr</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>dataLen</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>protocolType</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const IPAddrT &amp;&#160;</td>
+          <td class="paramname"><em>srcIPAddress</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const IPAddrT &amp;&#160;</td>
+          <td class="paramname"><em>dstIPAddress</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Computes the checksum for Pseudo header </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">IPAddrT</td><td>The IP address type </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">dataPtr</td><td>Data pointer </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dataLen</td><td>Data length </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">protocolType</td><td>Current protocol type <a class="el" href="namespacepcpp.html#ace8e2e21b82a8adc602f561e1e612fb0">IPProtocolTypes</a> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">srcIPAddress</td><td>Source IP Address </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dstIPAddress</td><td>Destination IP Address </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The checksum result </dd></dl>
+
+</div>
+</div>
 <a id="a222eeb2e4e394af40795150154dabf8e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a222eeb2e4e394af40795150154dabf8e">&#9670;&nbsp;</a></span>computePseudoHdrChecksum()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a222eeb2e4e394af40795150154dabf8e">&#9670;&nbsp;</a></span>computePseudoHdrChecksum() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -7156,8 +7230,44 @@ template&lt;int alignment&gt; </div>
 
 </div>
 </div>
+<a id="a2f75dbde11fcde51ae00e46d310600b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f75dbde11fcde51ae00e46d310600b7">&#9670;&nbsp;</a></span>fnvHash() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t pcpp::fnvHash </td>
+          <td>(</td>
+          <td class="paramtype">const uint8_t *&#160;</td>
+          <td class="paramname"><em>buffer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>bufSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Computes Fowler-Noll-Vo (FNV-1) 32bit hash function on a byte buffer </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">buffer</td><td>The byte buffer </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">bufSize</td><td>The size of the byte buffer </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The 32bit hash value </dd></dl>
+
+</div>
+</div>
 <a id="ac0368530f5aa515fa7f656dfde7bfddc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac0368530f5aa515fa7f656dfde7bfddc">&#9670;&nbsp;</a></span>fnvHash() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0368530f5aa515fa7f656dfde7bfddc">&#9670;&nbsp;</a></span>fnvHash() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -7193,7 +7303,7 @@ template&lt;int alignment&gt; </div>
 </div>
 </div>
 <a id="affe360d755b20557a3ebde6e5c85c93d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#affe360d755b20557a3ebde6e5c85c93d">&#9670;&nbsp;</a></span>fnvHash() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#affe360d755b20557a3ebde6e5c85c93d">&#9670;&nbsp;</a></span>fnvHash() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -7421,8 +7531,33 @@ template&lt;int alignment&gt; </div>
 
 </div>
 </div>
+<a id="a318cee0a55a473f7c302fa5f98550a82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a318cee0a55a473f7c302fa5f98550a82">&#9670;&nbsp;</a></span>hash2Tuple() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t pcpp::hash2Tuple </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classpcpp_1_1_packet.html">Packet</a> &amp;&#160;</td>
+          <td class="paramname"><em>packet</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A method that is given a packet and calculates a hash value by the packet's 2-tuple (IP src + IP dst). Supports IPv4 and IPv6. For packets which aren't IPv4/6 the value of 0 will be returned </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">packet</td><td>The packet to calculate hash for </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The hash value calculated for this packet or 0 if the packet isn't IPv4/6 </dd></dl>
+
+</div>
+</div>
 <a id="a0e3e701e5f325548e218664e3cdfceda"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0e3e701e5f325548e218664e3cdfceda">&#9670;&nbsp;</a></span>hash2Tuple()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e3e701e5f325548e218664e3cdfceda">&#9670;&nbsp;</a></span>hash2Tuple() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -7446,8 +7581,44 @@ template&lt;int alignment&gt; </div>
 
 </div>
 </div>
+<a id="a7e4ba18a99fd3428a81fd4e8e55295ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e4ba18a99fd3428a81fd4e8e55295ae">&#9670;&nbsp;</a></span>hash5Tuple() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t pcpp::hash5Tuple </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classpcpp_1_1_packet.html">Packet</a> &amp;&#160;</td>
+          <td class="paramname"><em>packet</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>directionUnique</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A method that is given a packet and calculates a hash value by the packet's 5-tuple. Supports IPv4, IPv6, TCP and UDP. For packets which doesn't have 5-tuple (for example: packets which aren't IPv4/6 or aren't TCP/UDP) the value of 0 will be returned </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">packet</td><td>The packet to calculate hash for </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">directionUnique</td><td>Make hash value unique for each direction </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The hash value calculated for this packet or 0 if the packet doesn't contain 5-tuple </dd></dl>
+
+</div>
+</div>
 <a id="a1acb237e79d34017d41599b32b9fd78a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1acb237e79d34017d41599b32b9fd78a">&#9670;&nbsp;</a></span>hash5Tuple()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1acb237e79d34017d41599b32b9fd78a">&#9670;&nbsp;</a></span>hash5Tuple() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8439,7 +8610,7 @@ template&lt;int alignment&gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li>
-    <li class="footer">Generated on Fri Nov 27 2026 22:25:46 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sat Nov 28 2026 22:54:47 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

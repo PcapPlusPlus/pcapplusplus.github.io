@@ -1,5 +1,6 @@
 var classpcpp_1_1_do_ip_vehicle_announcement_message =
 [
+    [ "SerializedFields", "structpcpp_1_1_do_ip_vehicle_announcement_message_1_1_serialized_fields.html", null ],
     [ "DoIpVehicleAnnouncementMessage", "classpcpp_1_1_do_ip_vehicle_announcement_message.html#ae5d84b1b93ee8cd77f6119a31415d70a", null ],
     [ "DoIpVehicleAnnouncementMessage", "classpcpp_1_1_do_ip_vehicle_announcement_message.html#a316086dcbc73ef2f0c9984b34b3ed3b1", null ],
     [ "clearSyncStatus", "classpcpp_1_1_do_ip_vehicle_announcement_message.html#ac0bb3a452a45ef1e518a45ea8797f6bf", null ],
@@ -12,6 +13,7 @@ var classpcpp_1_1_do_ip_vehicle_announcement_message =
     [ "getSyncStatus", "classpcpp_1_1_do_ip_vehicle_announcement_message.html#a8c1f2ae5ff8098a0ca2148d11abd7b3d", null ],
     [ "getVIN", "classpcpp_1_1_do_ip_vehicle_announcement_message.html#aae52766b5f7b81bdbbcec71d1104f9ab", null ],
     [ "hasSyncStatus", "classpcpp_1_1_do_ip_vehicle_announcement_message.html#a464687c9db5726f397c8783d0bad74fa", null ],
+    [ "serializeLayer", "classpcpp_1_1_do_ip_vehicle_announcement_message.html#ad086af5e337088afc09a2d1568920d20", null ],
     [ "setEID", "classpcpp_1_1_do_ip_vehicle_announcement_message.html#a60f707964999a39ccb779ec1c1d25837", null ],
     [ "setFurtherActionRequired", "classpcpp_1_1_do_ip_vehicle_announcement_message.html#ab790dd7f2e0d0d1c334c84aee71e1b8c", null ],
     [ "setGID", "classpcpp_1_1_do_ip_vehicle_announcement_message.html#a359b547b2997a99e5b3cbab48d509a63", null ],
