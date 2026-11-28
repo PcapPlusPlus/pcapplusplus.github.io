@@ -654,6 +654,21 @@ var hierarchy =
       [ "pcpp::DnsLayer::SerializedFields", "structpcpp_1_1_dns_layer_1_1_serialized_fields.html", [
         [ "pcpp::DnsOverTcpLayer::SerializedFields", "structpcpp_1_1_dns_over_tcp_layer_1_1_serialized_fields.html", null ]
       ] ],
+      [ "pcpp::DoIpLayer::SerializedFields", "structpcpp_1_1_do_ip_layer_1_1_serialized_fields.html", [
+        [ "pcpp::DoIpAliveCheckResponse::SerializedFields", "structpcpp_1_1_do_ip_alive_check_response_1_1_serialized_fields.html", null ],
+        [ "pcpp::DoIpDiagnosticBase::SerializedFields", "structpcpp_1_1_do_ip_diagnostic_base_1_1_serialized_fields.html", [
+          [ "pcpp::DoIpDiagnosticMessageAck::SerializedFields", "structpcpp_1_1_do_ip_diagnostic_message_ack_1_1_serialized_fields.html", null ],
+          [ "pcpp::DoIpDiagnosticMessageNack::SerializedFields", "structpcpp_1_1_do_ip_diagnostic_message_nack_1_1_serialized_fields.html", null ]
+        ] ],
+        [ "pcpp::DoIpDiagnosticPowerModeResponse::SerializedFields", "structpcpp_1_1_do_ip_diagnostic_power_mode_response_1_1_serialized_fields.html", null ],
+        [ "pcpp::DoIpEntityStatusResponse::SerializedFields", "structpcpp_1_1_do_ip_entity_status_response_1_1_serialized_fields.html", null ],
+        [ "pcpp::DoIpGenericHeaderNack::SerializedFields", "structpcpp_1_1_do_ip_generic_header_nack_1_1_serialized_fields.html", null ],
+        [ "pcpp::DoIpRoutingActivationRequest::SerializedFields", "structpcpp_1_1_do_ip_routing_activation_request_1_1_serialized_fields.html", null ],
+        [ "pcpp::DoIpRoutingActivationResponse::SerializedFields", "structpcpp_1_1_do_ip_routing_activation_response_1_1_serialized_fields.html", null ],
+        [ "pcpp::DoIpVehicleAnnouncementMessage::SerializedFields", "structpcpp_1_1_do_ip_vehicle_announcement_message_1_1_serialized_fields.html", null ],
+        [ "pcpp::DoIpVehicleIdentificationRequestWithEID::SerializedFields", "structpcpp_1_1_do_ip_vehicle_identification_request_with_e_i_d_1_1_serialized_fields.html", null ],
+        [ "pcpp::DoIpVehicleIdentificationRequestWithVIN::SerializedFields", "structpcpp_1_1_do_ip_vehicle_identification_request_with_v_i_n_1_1_serialized_fields.html", null ]
+      ] ],
       [ "pcpp::ESPLayer::SerializedFields", "structpcpp_1_1_e_s_p_layer_1_1_serialized_fields.html", null ],
       [ "pcpp::EthDot3Layer::SerializedFields", "structpcpp_1_1_eth_dot3_layer_1_1_serialized_fields.html", null ],
       [ "pcpp::EthLayer::SerializedFields", "structpcpp_1_1_eth_layer_1_1_serialized_fields.html", null ],

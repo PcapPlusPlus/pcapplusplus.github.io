@@ -92,8 +92,10 @@ $(document).ready(function(){initNavTree('_do_ip_layer_8h.html',''); initResizab
 <div class="title">DoIpLayer.h File Reference</div>  </div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;vector&gt;</code><br />
+<div class="textblock"><code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;cstring&gt;</code><br />
+<code>#include &lt;iterator&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
 <code>#include &quot;<a class="el" href="_layer_8h_source.html">Layer.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_logger_8h_source.html">Logger.h</a>&quot;</code><br />
 </div>
@@ -105,8 +107,12 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_layer.html">pcpp::DoIpLayer</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_layer_1_1_serialized_fields.html">pcpp::DoIpLayer::SerializedFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_generic_header_nack.html">pcpp::DoIpGenericHeaderNack</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a DoIP Generic Header Negative Acknowledgement message.  <a href="classpcpp_1_1_do_ip_generic_header_nack.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_generic_header_nack_1_1_serialized_fields.html">pcpp::DoIpGenericHeaderNack::SerializedFields</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_vehicle_identification_request.html">pcpp::DoIpVehicleIdentificationRequest</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a Vehicle Identification Request message in the DoIP protocol.  <a href="classpcpp_1_1_do_ip_vehicle_identification_request.html#details">More...</a><br /></td></tr>
@@ -114,17 +120,27 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_vehicle_identification_request_with_e_i_d.html">pcpp::DoIpVehicleIdentificationRequestWithEID</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a DoIP Vehicle Identification Request with EID.  <a href="classpcpp_1_1_do_ip_vehicle_identification_request_with_e_i_d.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_vehicle_identification_request_with_e_i_d_1_1_serialized_fields.html">pcpp::DoIpVehicleIdentificationRequestWithEID::SerializedFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_vehicle_identification_request_with_v_i_n.html">pcpp::DoIpVehicleIdentificationRequestWithVIN</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a DoIP Vehicle Identification Request with VIN.  <a href="classpcpp_1_1_do_ip_vehicle_identification_request_with_v_i_n.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_vehicle_identification_request_with_v_i_n_1_1_serialized_fields.html">pcpp::DoIpVehicleIdentificationRequestWithVIN::SerializedFields</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_vehicle_announcement_message.html">pcpp::DoIpVehicleAnnouncementMessage</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a DoIP Vehicle Announcement message.  <a href="classpcpp_1_1_do_ip_vehicle_announcement_message.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_vehicle_announcement_message_1_1_serialized_fields.html">pcpp::DoIpVehicleAnnouncementMessage::SerializedFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_routing_activation_request.html">pcpp::DoIpRoutingActivationRequest</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a DoIP Routing Activation Request message.  <a href="classpcpp_1_1_do_ip_routing_activation_request.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_routing_activation_request_1_1_serialized_fields.html">pcpp::DoIpRoutingActivationRequest::SerializedFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_routing_activation_response.html">pcpp::DoIpRoutingActivationResponse</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a DoIP Routing Activation Response message.  <a href="classpcpp_1_1_do_ip_routing_activation_response.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_routing_activation_response_1_1_serialized_fields.html">pcpp::DoIpRoutingActivationResponse::SerializedFields</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_alive_check_request.html">pcpp::DoIpAliveCheckRequest</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents an Alive Check Request message in the DoIP protocol.  <a href="classpcpp_1_1_do_ip_alive_check_request.html#details">More...</a><br /></td></tr>
@@ -132,11 +148,15 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_alive_check_response.html">pcpp::DoIpAliveCheckResponse</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a DoIP Alive Check Response message.  <a href="classpcpp_1_1_do_ip_alive_check_response.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_alive_check_response_1_1_serialized_fields.html">pcpp::DoIpAliveCheckResponse::SerializedFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_entity_status_request.html">pcpp::DoIpEntityStatusRequest</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents an Entity Status Request message in the DoIP protocol.  <a href="classpcpp_1_1_do_ip_entity_status_request.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_entity_status_response.html">pcpp::DoIpEntityStatusResponse</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a DoIP Entity Status Response message.  <a href="classpcpp_1_1_do_ip_entity_status_response.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_entity_status_response_1_1_serialized_fields.html">pcpp::DoIpEntityStatusResponse::SerializedFields</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_diagnostic_power_mode_request.html">pcpp::DoIpDiagnosticPowerModeRequest</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a Diagnostic Power Mode Request message in the DoIP protocol.  <a href="classpcpp_1_1_do_ip_diagnostic_power_mode_request.html#details">More...</a><br /></td></tr>
@@ -144,8 +164,12 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_diagnostic_power_mode_response.html">pcpp::DoIpDiagnosticPowerModeResponse</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a DoIP Diagnostic Power Mode Response message.  <a href="classpcpp_1_1_do_ip_diagnostic_power_mode_response.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_diagnostic_power_mode_response_1_1_serialized_fields.html">pcpp::DoIpDiagnosticPowerModeResponse::SerializedFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_diagnostic_base.html">pcpp::DoIpDiagnosticBase</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a DoIP Diagnostic Message sent between tester and ECU. This class includes source and target addresses.  <a href="classpcpp_1_1_do_ip_diagnostic_base.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_diagnostic_base_1_1_serialized_fields.html">pcpp::DoIpDiagnosticBase::SerializedFields</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_diagnostic_base_1_1common__diagnostic__header.html">pcpp::DoIpDiagnosticBase::common_diagnostic_header</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An internal structure representing the common diagnostic header.  <a href="structpcpp_1_1_do_ip_diagnostic_base_1_1common__diagnostic__header.html#details">More...</a><br /></td></tr>
@@ -159,8 +183,12 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_diagnostic_message_ack.html">pcpp::DoIpDiagnosticMessageAck</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a positive acknowledgment message in response to a DiagnosticMessage.  <a href="classpcpp_1_1_do_ip_diagnostic_message_ack.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_diagnostic_message_ack_1_1_serialized_fields.html">pcpp::DoIpDiagnosticMessageAck::SerializedFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_diagnostic_message_nack.html">pcpp::DoIpDiagnosticMessageNack</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a negative acknowledgment message in response to a DiagnosticMessage.  <a href="classpcpp_1_1_do_ip_diagnostic_message_nack.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_diagnostic_message_nack_1_1_serialized_fields.html">pcpp::DoIpDiagnosticMessageNack::SerializedFields</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="namespaces"></a>
@@ -356,7 +384,7 @@ Enumerations</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_a0102b96c48c4cdcedcedf8f364687c5.html">Packet++</a></li><li class="navelem"><a class="el" href="dir_fe1d50cd56397826e8c67fd39e5ee46e.html">header</a></li><li class="navelem"><a class="el" href="_do_ip_layer_8h.html">DoIpLayer.h</a></li>
-    <li class="footer">Generated on Fri Nov 27 2026 22:25:46 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sat Nov 28 2026 22:54:47 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

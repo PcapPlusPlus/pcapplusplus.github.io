@@ -85,7 +85,9 @@ $(document).ready(function(){initNavTree('classpcpp_1_1_do_ip_diagnostic_message
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="classpcpp_1_1_do_ip_diagnostic_message_nack-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">pcpp::DoIpDiagnosticMessageNack Class Reference</div>  </div>
@@ -110,6 +112,11 @@ Inheritance diagram for pcpp::DoIpDiagnosticMessageNack:</div>
   </map>
 </div></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_do_ip_diagnostic_message_nack_1_1_serialized_fields.html">SerializedFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:af929882564ea6709c73df496e00f64a9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_diagnostic_message_nack.html#af929882564ea6709c73df496e00f64a9">DoIpDiagnosticMessageNack</a> (uint8_t *data, size_t dataLen, <a class="el" href="classpcpp_1_1_layer.html">Layer</a> *prevLayer, <a class="el" href="classpcpp_1_1_packet.html">Packet</a> *packet)</td></tr>
@@ -230,19 +237,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 <tr class="memitem:a4c5d6f648a6878895a714004f937830d inherit pub_methods_classpcpp_1_1_layer"><td class="memItemLeft" align="right" valign="top">uint8_t *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_layer.html#a4c5d6f648a6878895a714004f937830d">getDataPtr</a> (size_t offset=0) const override</td></tr>
 <tr class="separator:a4c5d6f648a6878895a714004f937830d inherit pub_methods_classpcpp_1_1_layer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="inherited"></a>
-Additional Inherited Members</h2></td></tr>
-<tr class="inherit_header pub_static_methods_classpcpp_1_1_do_ip_diagnostic_response_message_base"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classpcpp_1_1_do_ip_diagnostic_response_message_base')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="classpcpp_1_1_do_ip_diagnostic_response_message_base.html">pcpp::DoIpDiagnosticResponseMessageBase</a></td></tr>
-<tr class="memitem:aa275fbf7476e465c4416581527709f69 inherit pub_static_methods_classpcpp_1_1_do_ip_diagnostic_response_message_base"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_diagnostic_response_message_base.html#aa275fbf7476e465c4416581527709f69">isDataLenValid</a> (size_t dataLen)</td></tr>
-<tr class="memdesc:aa275fbf7476e465c4416581527709f69 inherit pub_static_methods_classpcpp_1_1_do_ip_diagnostic_response_message_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if data length is valid.  <a href="classpcpp_1_1_do_ip_diagnostic_response_message_base.html#aa275fbf7476e465c4416581527709f69">More...</a><br /></td></tr>
-<tr class="separator:aa275fbf7476e465c4416581527709f69 inherit pub_static_methods_classpcpp_1_1_do_ip_diagnostic_response_message_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pub_static_methods_classpcpp_1_1_do_ip_layer"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classpcpp_1_1_do_ip_layer')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="classpcpp_1_1_do_ip_layer.html">pcpp::DoIpLayer</a></td></tr>
-<tr class="memitem:a218b93e090d9ee816192b24e67403fc9 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classpcpp_1_1_do_ip_layer.html">DoIpLayer</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_layer.html#a218b93e090d9ee816192b24e67403fc9">parseDoIpLayer</a> (uint8_t *data, size_t dataLen, <a class="el" href="classpcpp_1_1_layer.html">Layer</a> *prevLayer, <a class="el" href="classpcpp_1_1_packet.html">Packet</a> *packet)</td></tr>
-<tr class="separator:a218b93e090d9ee816192b24e67403fc9 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a597f16528bc65c7ab5f0753030d8de39 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_layer.html#a597f16528bc65c7ab5f0753030d8de39">isDoIpPort</a> (uint16_t port)</td></tr>
-<tr class="separator:a597f16528bc65c7ab5f0753030d8de39 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac77f42b00c109a2e74e7690fd52fcdb2 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_layer.html#ac77f42b00c109a2e74e7690fd52fcdb2">isDataValid</a> (uint8_t *data, size_t dataLen)</td></tr>
-<tr class="separator:ac77f42b00c109a2e74e7690fd52fcdb2 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a816f1e6ba0b6f7db20f64cb0ea53c657"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_diagnostic_message_nack.html#a816f1e6ba0b6f7db20f64cb0ea53c657">serializeLayer</a> (<a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;serializer) const override</td></tr>
+<tr class="separator:a816f1e6ba0b6f7db20f64cb0ea53c657"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_classpcpp_1_1_layer"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classpcpp_1_1_layer')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="classpcpp_1_1_layer.html">pcpp::Layer</a></td></tr>
 <tr class="memitem:a92fb19d907170b212986262074418b09 inherit pro_methods_classpcpp_1_1_layer"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_packet.html">Packet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_layer.html#a92fb19d907170b212986262074418b09">getAttachedPacket</a> ()</td></tr>
 <tr class="memdesc:a92fb19d907170b212986262074418b09 inherit pro_methods_classpcpp_1_1_layer"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a pointer to the <a class="el" href="classpcpp_1_1_packet.html">Packet</a> this layer is attached to (if any).  <a href="classpcpp_1_1_layer.html#a92fb19d907170b212986262074418b09">More...</a><br /></td></tr>
@@ -289,8 +287,20 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a06c29d3fe229518514ef483b153a0775 inherit pro_methods_classpcpp_1_1_layer"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_layer.html">Layer</a> *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_layer.html#a06c29d3fe229518514ef483b153a0775">tryConstructNextLayerFromFactoryWithFallback</a> (TFactory factoryFn, uint8_t *data, size_t dataLen, <a class="el" href="classpcpp_1_1_packet.html">Packet</a> *packet, Args &amp;&amp;... extraArgs)</td></tr>
 <tr class="memdesc:a06c29d3fe229518514ef483b153a0775 inherit pro_methods_classpcpp_1_1_layer"><td class="mdescLeft">&#160;</td><td class="mdescRight">Try to construct the next layer in the protocol stack using a factory functor with a fallback option.  <a href="classpcpp_1_1_layer.html#a06c29d3fe229518514ef483b153a0775">More...</a><br /></td></tr>
 <tr class="separator:a06c29d3fe229518514ef483b153a0775 inherit pro_methods_classpcpp_1_1_layer"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8392ededd5fe3a5ab1c315e5ed53496f inherit pro_methods_classpcpp_1_1_layer"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_layer.html#a8392ededd5fe3a5ab1c315e5ed53496f">serializeLayer</a> (<a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;serializer) const</td></tr>
-<tr class="separator:a8392ededd5fe3a5ab1c315e5ed53496f inherit pro_methods_classpcpp_1_1_layer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pub_static_methods_classpcpp_1_1_do_ip_diagnostic_response_message_base"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classpcpp_1_1_do_ip_diagnostic_response_message_base')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="classpcpp_1_1_do_ip_diagnostic_response_message_base.html">pcpp::DoIpDiagnosticResponseMessageBase</a></td></tr>
+<tr class="memitem:aa275fbf7476e465c4416581527709f69 inherit pub_static_methods_classpcpp_1_1_do_ip_diagnostic_response_message_base"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_diagnostic_response_message_base.html#aa275fbf7476e465c4416581527709f69">isDataLenValid</a> (size_t dataLen)</td></tr>
+<tr class="memdesc:aa275fbf7476e465c4416581527709f69 inherit pub_static_methods_classpcpp_1_1_do_ip_diagnostic_response_message_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if data length is valid.  <a href="classpcpp_1_1_do_ip_diagnostic_response_message_base.html#aa275fbf7476e465c4416581527709f69">More...</a><br /></td></tr>
+<tr class="separator:aa275fbf7476e465c4416581527709f69 inherit pub_static_methods_classpcpp_1_1_do_ip_diagnostic_response_message_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_static_methods_classpcpp_1_1_do_ip_layer"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classpcpp_1_1_do_ip_layer')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="classpcpp_1_1_do_ip_layer.html">pcpp::DoIpLayer</a></td></tr>
+<tr class="memitem:a218b93e090d9ee816192b24e67403fc9 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classpcpp_1_1_do_ip_layer.html">DoIpLayer</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_layer.html#a218b93e090d9ee816192b24e67403fc9">parseDoIpLayer</a> (uint8_t *data, size_t dataLen, <a class="el" href="classpcpp_1_1_layer.html">Layer</a> *prevLayer, <a class="el" href="classpcpp_1_1_packet.html">Packet</a> *packet)</td></tr>
+<tr class="separator:a218b93e090d9ee816192b24e67403fc9 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a597f16528bc65c7ab5f0753030d8de39 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_layer.html#a597f16528bc65c7ab5f0753030d8de39">isDoIpPort</a> (uint16_t port)</td></tr>
+<tr class="separator:a597f16528bc65c7ab5f0753030d8de39 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac77f42b00c109a2e74e7690fd52fcdb2 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_do_ip_layer.html#ac77f42b00c109a2e74e7690fd52fcdb2">isDataValid</a> (uint8_t *data, size_t dataLen)</td></tr>
+<tr class="separator:ac77f42b00c109a2e74e7690fd52fcdb2 inherit pub_static_methods_classpcpp_1_1_do_ip_layer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_static_methods_classpcpp_1_1_layer"><td colspan="2" onclick="javascript:toggleInherit('pro_static_methods_classpcpp_1_1_layer')"><img src="closed.png" alt="-"/>&#160;Static Protected Member Functions inherited from <a class="el" href="classpcpp_1_1_layer.html">pcpp::Layer</a></td></tr>
 <tr class="memitem:acb031e00ee13b0c299cc6c0458a61a18 inherit pro_static_methods_classpcpp_1_1_layer"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
 <tr class="memitem:acb031e00ee13b0c299cc6c0458a61a18 inherit pro_static_methods_classpcpp_1_1_layer"><td class="memTemplItemLeft" align="right" valign="top">static bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_layer.html#acb031e00ee13b0c299cc6c0458a61a18">canReinterpretAs</a> (const uint8_t *data, size_t dataLen)</td></tr>
@@ -417,6 +427,41 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a816f1e6ba0b6f7db20f64cb0ea53c657"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a816f1e6ba0b6f7db20f64cb0ea53c657">&#9670;&nbsp;</a></span>serializeLayer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::DoIpDiagnosticMessageNack::serializeLayer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;&#160;</td>
+          <td class="paramname"><em>serializer</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. This method should be overridden by derived layers to provide specific serialization logic.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">serializer</td><td>The object scope serializer to which the layer details should be written. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="classpcpp_1_1_do_ip_diagnostic_base.html#ab1c4982dd7a7be67ef56f9bce07d13a7">pcpp::DoIpDiagnosticBase</a>.</p>
+
+</div>
+</div>
 <a id="aa39845319bd03cc51449ddcde0b4ea5f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa39845319bd03cc51449ddcde0b4ea5f">&#9670;&nbsp;</a></span>setNackCode()</h2>
 
@@ -449,7 +494,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_do_ip_diagnostic_message_nack.html">DoIpDiagnosticMessageNack</a></li>
-    <li class="footer">Generated on Fri Nov 27 2026 22:25:46 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sat Nov 28 2026 22:54:47 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

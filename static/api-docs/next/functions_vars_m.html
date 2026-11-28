@@ -143,8 +143,14 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>maxAge
 : <a class="el" href="structpcpp_1_1stp__conf__bpdu.html#ad8ecfc4f8195a11280c841f399f4be6c">pcpp::stp_conf_bpdu</a>
 </li>
+<li>MaxConcurrentSockets
+: <a class="el" href="structpcpp_1_1_do_ip_entity_status_response_1_1_serialized_fields.html#a05ebfab28abec5806f1fedc3b402641c">pcpp::DoIpEntityStatusResponse::SerializedFields</a>
+</li>
 <li>MaxConfigurationFieldID
 : <a class="el" href="structpcpp_1_1_stp_configuration_b_p_d_u_layer_1_1_serialized_fields.html#a45742ed2ea77e9ac09ac27f8e3cba461">pcpp::StpConfigurationBPDULayer::SerializedFields</a>
+</li>
+<li>MaxDataSize
+: <a class="el" href="structpcpp_1_1_do_ip_entity_status_response_1_1_serialized_fields.html#a67cf2c0e25aea119ec87843ccc9508b0">pcpp::DoIpEntityStatusResponse::SerializedFields</a>
 </li>
 <li>MaxID
 : <a class="el" href="structpcpp_1_1_bgp_keepalive_message_layer_1_1_serialized_fields.html#ab2fd92af4c45f84ca6cb8ebb2f39405a">pcpp::BgpKeepaliveMessageLayer::SerializedFields</a>
@@ -154,6 +160,19 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 , <a class="el" href="structpcpp_1_1_bgp_route_refresh_message_layer_1_1_serialized_fields.html#a884f6a3ff5286fccfd1a299fe52c8d40">pcpp::BgpRouteRefreshMessageLayer::SerializedFields</a>
 , <a class="el" href="structpcpp_1_1_bgp_update_message_layer_1_1_serialized_fields.html#a8898077728aebb4303ec1613c302480a">pcpp::BgpUpdateMessageLayer::SerializedFields</a>
 , <a class="el" href="structpcpp_1_1_dns_layer_1_1_serialized_fields.html#a3c6ddbadd7f685f636e96eeac18d3381">pcpp::DnsLayer::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_alive_check_response_1_1_serialized_fields.html#a8324e390ea094e690ff80c1a84c68b4d">pcpp::DoIpAliveCheckResponse::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_diagnostic_base_1_1_serialized_fields.html#aa3fe3849f21743264e79899f8a7b2b09">pcpp::DoIpDiagnosticBase::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_diagnostic_message_ack_1_1_serialized_fields.html#ac6a047ae06ea141cf8f923341a46c1ee">pcpp::DoIpDiagnosticMessageAck::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_diagnostic_message_nack_1_1_serialized_fields.html#ae2b9c3c9033993c6d7e5669a43900d69">pcpp::DoIpDiagnosticMessageNack::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_diagnostic_power_mode_response_1_1_serialized_fields.html#a2f98f646824d965b17e14e00c1077e95">pcpp::DoIpDiagnosticPowerModeResponse::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_entity_status_response_1_1_serialized_fields.html#a2de14fe18b589d242b7c23f29cd68cb1">pcpp::DoIpEntityStatusResponse::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_generic_header_nack_1_1_serialized_fields.html#a38995251207b8c9055f4f490ff44ed9b">pcpp::DoIpGenericHeaderNack::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_layer_1_1_serialized_fields.html#a61b93e6cbdec3e4922fd1cfeadec2830">pcpp::DoIpLayer::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_routing_activation_request_1_1_serialized_fields.html#a7512168bf19324e509a8cfd090f2a2fe">pcpp::DoIpRoutingActivationRequest::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_routing_activation_response_1_1_serialized_fields.html#a83200301523583f1322fbce36a3bed97">pcpp::DoIpRoutingActivationResponse::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_vehicle_announcement_message_1_1_serialized_fields.html#a0748580de802143df24f976bb4e9d054">pcpp::DoIpVehicleAnnouncementMessage::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_vehicle_identification_request_with_e_i_d_1_1_serialized_fields.html#ac22597becf0abf06cfb6c11357d0425e">pcpp::DoIpVehicleIdentificationRequestWithEID::SerializedFields</a>
+, <a class="el" href="structpcpp_1_1_do_ip_vehicle_identification_request_with_v_i_n_1_1_serialized_fields.html#a1c5c2f8445f094c2b6b715aeb1333381">pcpp::DoIpVehicleIdentificationRequestWithVIN::SerializedFields</a>
 , <a class="el" href="structpcpp_1_1_gre_layer_1_1_serialized_fields.html#a4ee67fd1da344e783219e759304cd464">pcpp::GreLayer::SerializedFields</a>
 , <a class="el" href="structpcpp_1_1_g_r_ev0_layer_1_1_serialized_fields.html#ad8d48cbe7390bf4430183cfc2a90a736">pcpp::GREv0Layer::SerializedFields</a>
 , <a class="el" href="structpcpp_1_1_g_r_ev1_layer_1_1_serialized_fields.html#a62d11b971c6794e7e40ba71e078fdda3">pcpp::GREv1Layer::SerializedFields</a>
@@ -351,7 +370,7 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Fri Nov 27 2026 22:25:47 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sat Nov 28 2026 22:54:49 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>
