@@ -1,5 +1,6 @@
 var classpcpp_1_1_igmp_v3_query_layer =
 [
+    [ "SerializedFields", "structpcpp_1_1_igmp_v3_query_layer_1_1_serialized_fields.html", null ],
     [ "IgmpV3QueryLayer", "classpcpp_1_1_igmp_v3_query_layer.html#a7b55459a995707aee9f7fbf2fbf6cc3f", null ],
     [ "IgmpV3QueryLayer", "classpcpp_1_1_igmp_v3_query_layer.html#ac7086c9ccec0db9e0742fe970234441e", null ],
     [ "addSourceAddress", "classpcpp_1_1_igmp_v3_query_layer.html#a5a899abed0005e7be97fcad24dfe50d8", null ],
@@ -10,5 +11,6 @@ var classpcpp_1_1_igmp_v3_query_layer =
     [ "getSourceAddressAtIndex", "classpcpp_1_1_igmp_v3_query_layer.html#a8cedb31bd6a34119d1ee6eccae6bf002", null ],
     [ "getSourceAddressCount", "classpcpp_1_1_igmp_v3_query_layer.html#a10f7b5191404e7557e05d17b5addd543", null ],
     [ "removeAllSourceAddresses", "classpcpp_1_1_igmp_v3_query_layer.html#ae1b34e7244184be1f41470665913b7e1", null ],
-    [ "removeSourceAddressAtIndex", "classpcpp_1_1_igmp_v3_query_layer.html#a87009d34db619dcfd3a54e40f696fece", null ]
+    [ "removeSourceAddressAtIndex", "classpcpp_1_1_igmp_v3_query_layer.html#a87009d34db619dcfd3a54e40f696fece", null ],
+    [ "serializeLayer", "classpcpp_1_1_igmp_v3_query_layer.html#afc0c8c1057ae5a4083d1de9f1cf05bbc", null ]
 ];

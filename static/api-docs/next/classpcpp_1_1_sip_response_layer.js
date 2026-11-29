@@ -1,5 +1,6 @@
 var classpcpp_1_1_sip_response_layer =
 [
+    [ "SerializedFields", "structpcpp_1_1_sip_response_layer_1_1_serialized_fields.html", null ],
     [ "SipResponseStatusCode", "classpcpp_1_1_sip_response_layer.html#a05536b7d8719b76e84ea4c539cb9e5b6", [
       [ "Sip100Trying", "classpcpp_1_1_sip_response_layer.html#a05536b7d8719b76e84ea4c539cb9e5b6a96fc4a93acb6b9736711961cf07fc15a", null ],
       [ "Sip180Ringing", "classpcpp_1_1_sip_response_layer.html#a05536b7d8719b76e84ea4c539cb9e5b6a5028fc80cf42980e3a7044e77e702a77", null ],
@@ -85,5 +86,6 @@ var classpcpp_1_1_sip_response_layer =
     [ "SipResponseLayer", "classpcpp_1_1_sip_response_layer.html#ae0b7532023025c817ea94945da762021", null ],
     [ "getFirstLine", "classpcpp_1_1_sip_response_layer.html#ac04800e83e355ac857353e60deb93c69", null ],
     [ "operator=", "classpcpp_1_1_sip_response_layer.html#ab167a19a948e7e0cde9697c65682e45a", null ],
+    [ "serializeLayer", "classpcpp_1_1_sip_response_layer.html#a9dd8050a6e7c023d35ef825339776384", null ],
     [ "toString", "classpcpp_1_1_sip_response_layer.html#a430cf1c43c23095f60e61c463346e2dc", null ]
 ];

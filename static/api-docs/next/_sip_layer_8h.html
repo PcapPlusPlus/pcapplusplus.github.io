@@ -100,9 +100,21 @@ $(document).ready(function(){initNavTree('_sip_layer_8h.html',''); initResizable
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_sip_layer.html">pcpp::SipLayer</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_sip_layer_1_1_serialized_fields.html">pcpp::SipLayer::SerializedFields</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fields shared by <a class="el" href="classpcpp_1_1_sip_request_layer.html">SipRequestLayer</a> and <a class="el" href="classpcpp_1_1_sip_response_layer.html">SipResponseLayer</a>. They're written after the first line fields, which use IDs <a class="el" href="structpcpp_1_1_layer_1_1_serialized_fields.html#aa4c22a5920ef5517a22dfb7d165a9303" title="Maximum field ID used by the layer.">Layer::SerializedFields::MaxID</a> + 1 to <a class="el" href="structpcpp_1_1_layer_1_1_serialized_fields.html#aa4c22a5920ef5517a22dfb7d165a9303" title="Maximum field ID used by the layer.">Layer::SerializedFields::MaxID</a> + 3.  <a href="structpcpp_1_1_sip_layer_1_1_serialized_fields.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_sip_layer_1_1_serialized_fields_1_1_header_field_object.html">pcpp::SipLayer::SerializedFields::HeaderFieldObject</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fields describing one element of the HeaderFields array of <a class="el" href="classpcpp_1_1_sip_request_layer.html">SipRequestLayer</a> and <a class="el" href="classpcpp_1_1_sip_response_layer.html">SipResponseLayer</a>.  <a href="structpcpp_1_1_sip_layer_1_1_serialized_fields_1_1_header_field_object.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_sip_request_layer.html">pcpp::SipRequestLayer</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_sip_request_layer_1_1_serialized_fields.html">pcpp::SipRequestLayer::SerializedFields</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fields written by <a class="el" href="classpcpp_1_1_sip_request_layer.html">SipRequestLayer</a>'s <a class="el" href="classpcpp_1_1_sip_request_layer.html#af45376b500ed8701d8df36e439593405">serializeLayer()</a>, in addition to <a class="el" href="structpcpp_1_1_sip_layer_1_1_serialized_fields.html" title="Fields shared by SipRequestLayer and SipResponseLayer. They&#39;re written after the first line fields,...">SipLayer::SerializedFields</a>.  <a href="structpcpp_1_1_sip_request_layer_1_1_serialized_fields.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_sip_response_layer.html">pcpp::SipResponseLayer</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_sip_response_layer_1_1_serialized_fields.html">pcpp::SipResponseLayer::SerializedFields</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fields written by <a class="el" href="classpcpp_1_1_sip_response_layer.html">SipResponseLayer</a>'s <a class="el" href="classpcpp_1_1_sip_response_layer.html#a9dd8050a6e7c023d35ef825339776384">serializeLayer()</a>, in addition to <a class="el" href="structpcpp_1_1_sip_layer_1_1_serialized_fields.html" title="Fields shared by SipRequestLayer and SipResponseLayer. They&#39;re written after the first line fields,...">SipLayer::SerializedFields</a>.  <a href="structpcpp_1_1_sip_response_layer_1_1_serialized_fields.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_sip_request_first_line.html">pcpp::SipRequestFirstLine</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -237,7 +249,7 @@ Macros</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_a0102b96c48c4cdcedcedf8f364687c5.html">Packet++</a></li><li class="navelem"><a class="el" href="dir_fe1d50cd56397826e8c67fd39e5ee46e.html">header</a></li><li class="navelem"><a class="el" href="_sip_layer_8h.html">SipLayer.h</a></li>
-    <li class="footer">Generated on Sat Nov 28 2026 22:54:47 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sun Nov 29 2026 22:40:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>
