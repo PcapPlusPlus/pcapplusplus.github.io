@@ -1,8 +1,12 @@
 var _sip_layer_8h =
 [
     [ "SipLayer", "classpcpp_1_1_sip_layer.html", "classpcpp_1_1_sip_layer" ],
+    [ "SerializedFields", "structpcpp_1_1_sip_layer_1_1_serialized_fields.html", "structpcpp_1_1_sip_layer_1_1_serialized_fields" ],
+    [ "HeaderFieldObject", "structpcpp_1_1_sip_layer_1_1_serialized_fields_1_1_header_field_object.html", "structpcpp_1_1_sip_layer_1_1_serialized_fields_1_1_header_field_object" ],
     [ "SipRequestLayer", "classpcpp_1_1_sip_request_layer.html", "classpcpp_1_1_sip_request_layer" ],
+    [ "SerializedFields", "structpcpp_1_1_sip_request_layer_1_1_serialized_fields.html", null ],
     [ "SipResponseLayer", "classpcpp_1_1_sip_response_layer.html", "classpcpp_1_1_sip_response_layer" ],
+    [ "SerializedFields", "structpcpp_1_1_sip_response_layer_1_1_serialized_fields.html", null ],
     [ "SipRequestFirstLine", "classpcpp_1_1_sip_request_first_line.html", "classpcpp_1_1_sip_request_first_line" ],
     [ "SipFirstLineData", "structpcpp_1_1_sip_request_first_line_1_1_sip_first_line_data.html", "structpcpp_1_1_sip_request_first_line_1_1_sip_first_line_data" ],
     [ "SipRequestFirstLineException", "classpcpp_1_1_sip_request_first_line_1_1_sip_request_first_line_exception.html", null ],

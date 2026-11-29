@@ -135,8 +135,13 @@ var hierarchy =
     ] ],
     [ "pcpp::FieldDescriptor", "structpcpp_1_1_field_descriptor.html", [
       [ "pcpp::ObjectFieldDescriptor< pcpp::StpConfigurationBPDULayer::BridgeIdSerializedFields >", "structpcpp_1_1_object_field_descriptor.html", null ],
+      [ "pcpp::ObjectFieldDescriptor< GroupRecordObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::IgmpV3ReportLayer::SerializedFields::GroupRecordObject", "structpcpp_1_1_igmp_v3_report_layer_1_1_serialized_fields_1_1_group_record_object.html", null ]
+      ] ],
       [ "pcpp::ObjectFieldDescriptor< HeaderFieldObject >", "structpcpp_1_1_object_field_descriptor.html", [
-        [ "pcpp::HttpMessage::SerializedFields::HeaderFieldObject", "structpcpp_1_1_http_message_1_1_serialized_fields_1_1_header_field_object.html", null ]
+        [ "pcpp::HttpMessage::SerializedFields::HeaderFieldObject", "structpcpp_1_1_http_message_1_1_serialized_fields_1_1_header_field_object.html", null ],
+        [ "pcpp::SdpLayer::SerializedFields::HeaderFieldObject", "structpcpp_1_1_sdp_layer_1_1_serialized_fields_1_1_header_field_object.html", null ],
+        [ "pcpp::SipLayer::SerializedFields::HeaderFieldObject", "structpcpp_1_1_sip_layer_1_1_serialized_fields_1_1_header_field_object.html", null ]
       ] ],
       [ "pcpp::ObjectFieldDescriptor< CommandObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::TelnetLayer::SerializedFields::CommandObject", "structpcpp_1_1_telnet_layer_1_1_serialized_fields_1_1_command_object.html", null ]
@@ -704,6 +709,10 @@ var hierarchy =
           [ "pcpp::NDPNeighborSolicitationLayer::SerializedFields", "structpcpp_1_1_n_d_p_neighbor_solicitation_layer_1_1_serialized_fields.html", null ]
         ] ]
       ] ],
+      [ "pcpp::IgmpLayer::SerializedFields", "structpcpp_1_1_igmp_layer_1_1_serialized_fields.html", [
+        [ "pcpp::IgmpV3QueryLayer::SerializedFields", "structpcpp_1_1_igmp_v3_query_layer_1_1_serialized_fields.html", null ],
+        [ "pcpp::IgmpV3ReportLayer::SerializedFields", "structpcpp_1_1_igmp_v3_report_layer_1_1_serialized_fields.html", null ]
+      ] ],
       [ "pcpp::LLCLayer::SerializedFields", "structpcpp_1_1_l_l_c_layer_1_1_serialized_fields.html", null ],
       [ "pcpp::ModbusLayer::SerializedFields", "structpcpp_1_1_modbus_layer_1_1_serialized_fields.html", null ],
       [ "pcpp::MplsLayer::SerializedFields", "structpcpp_1_1_mpls_layer_1_1_serialized_fields.html", null ],
@@ -732,6 +741,11 @@ var hierarchy =
           [ "pcpp::SSHKeyExchangeInitMessage::SerializedFields", "structpcpp_1_1_s_s_h_key_exchange_init_message_1_1_serialized_fields.html", null ]
         ] ],
         [ "pcpp::SSHIdentificationMessage::SerializedFields", "structpcpp_1_1_s_s_h_identification_message_1_1_serialized_fields.html", null ]
+      ] ],
+      [ "pcpp::SdpLayer::SerializedFields", "structpcpp_1_1_sdp_layer_1_1_serialized_fields.html", null ],
+      [ "pcpp::SipLayer::SerializedFields", "structpcpp_1_1_sip_layer_1_1_serialized_fields.html", [
+        [ "pcpp::SipRequestLayer::SerializedFields", "structpcpp_1_1_sip_request_layer_1_1_serialized_fields.html", null ],
+        [ "pcpp::SipResponseLayer::SerializedFields", "structpcpp_1_1_sip_response_layer_1_1_serialized_fields.html", null ]
       ] ],
       [ "pcpp::Sll2Layer::SerializedFields", "structpcpp_1_1_sll2_layer_1_1_serialized_fields.html", null ],
       [ "pcpp::SllLayer::SerializedFields", "structpcpp_1_1_sll_layer_1_1_serialized_fields.html", null ],

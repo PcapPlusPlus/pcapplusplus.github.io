@@ -1,5 +1,6 @@
 var classpcpp_1_1_sip_request_layer =
 [
+    [ "SerializedFields", "structpcpp_1_1_sip_request_layer_1_1_serialized_fields.html", null ],
     [ "SipMethod", "classpcpp_1_1_sip_request_layer.html#abbc7896e37db434028fd612a74fd8c4d", [
       [ "SipINVITE", "classpcpp_1_1_sip_request_layer.html#abbc7896e37db434028fd612a74fd8c4da57b2d993a09cb299a29b9e709fdd9b47", null ],
       [ "SipACK", "classpcpp_1_1_sip_request_layer.html#abbc7896e37db434028fd612a74fd8c4daced41b888c3fca246f5bc1649dff2180", null ],
@@ -22,5 +23,6 @@ var classpcpp_1_1_sip_request_layer =
     [ "SipRequestLayer", "classpcpp_1_1_sip_request_layer.html#a036c1d63f22e5ae3553d38c1fe6845ff", null ],
     [ "getFirstLine", "classpcpp_1_1_sip_request_layer.html#a215b72e61160a0e2a50a111f2c4d9da9", null ],
     [ "operator=", "classpcpp_1_1_sip_request_layer.html#a1c5141318308e0903ac11bd568f3496e", null ],
+    [ "serializeLayer", "classpcpp_1_1_sip_request_layer.html#af45376b500ed8701d8df36e439593405", null ],
     [ "toString", "classpcpp_1_1_sip_request_layer.html#a6b125a1d87f00c8995e4157595423ba5", null ]
 ];

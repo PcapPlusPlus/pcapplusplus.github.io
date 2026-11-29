@@ -1,5 +1,11 @@
 var NAVTREEINDEX28 =
 {
+"globals.html":[5,1,0,0],
+"globals.html":[5,1,0],
+"globals_defs.html":[5,1,2,0],
+"globals_defs.html":[5,1,2],
+"globals_func.html":[5,1,1],
+"globals_p.html":[5,1,0,1],
 "group___protocol_types.html":[2,0],
 "group___protocol_types.html#ga058312702b3e3b1a4b0feec23f6c6249":[2,0,21],
 "group___protocol_types.html#ga136e4aac56cb58fee399e02bf12bc720":[2,0,68],
@@ -88,8 +94,8 @@ var NAVTREEINDEX28 =
 "index.html#api_reference_sec":[0,1],
 "index.html#intro_sec":[0,0],
 "modules.html":[2],
-"namespacemembers.html":[3,0],
 "namespacemembers.html":[3,0,0],
+"namespacemembers.html":[3,0],
 "namespacemembers_b.html":[3,0,1],
 "namespacemembers_c.html":[3,0,2],
 "namespacemembers_d.html":[3,0,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX28 =
 "structpcpp_1_1_dpdk_device_1_1_dpdk_device_stats.html#aa5ea1d3127ed22b2d1b8b886b6851f3d":[4,0,0,397,1,1],
 "structpcpp_1_1_dpdk_device_1_1_dpdk_device_stats.html#abfb9e3e7e4370993c9a28a67402e70a8":[4,0,0,397,1,6],
 "structpcpp_1_1_dpdk_device_1_1_dpdk_device_stats.html#aea2ad4acf3b506d68fdf608c8666942e":[4,0,0,397,1,3],
-"structpcpp_1_1_dpdk_device_1_1_link_status.html":[4,0,0,397,2],
-"structpcpp_1_1_dpdk_device_1_1_link_status.html#a6177ed98446f18d57be88d8c2411a473":[4,0,0,397,2,2],
-"structpcpp_1_1_dpdk_device_1_1_link_status.html#a64cfc43e13a80ba49369288ad220bd1b":[4,0,0,397,2,1],
-"structpcpp_1_1_dpdk_device_1_1_link_status.html#a67ef869fa855fbe7c29add4e9d6ac45b":[4,0,0,397,2,0],
-"structpcpp_1_1_dpdk_device_1_1_link_status.html#a67ef869fa855fbe7c29add4e9d6ac45bab1bd6b662c271f72d4a3a9c3c95e9947":[4,0,0,397,2,0,0],
-"structpcpp_1_1_dpdk_device_1_1_link_status.html#a67ef869fa855fbe7c29add4e9d6ac45babfef29ba9e52e5596eff0235d8e69a14":[4,0,0,397,2,0,1],
-"structpcpp_1_1_dpdk_device_1_1_link_status.html#ac71de439a1f9d3f7c95aadd5b20b0469":[4,0,0,397,2,3]
+"structpcpp_1_1_dpdk_device_1_1_link_status.html":[4,0,0,397,2]
 };
