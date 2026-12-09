@@ -133,8 +133,18 @@ var hierarchy =
         [ "pcpp::internal::AssertionError", "classpcpp_1_1internal_1_1_assertion_error.html", null ]
       ] ]
     ] ],
+    [ "pcpp::SSLHandshakeLayer::SerializedFields::ExtensionFields", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_extension_fields.html", [
+      [ "pcpp::SSLHandshakeLayer::SerializedFields::ECPointFormatExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_e_c_point_format_extension_object.html", null ],
+      [ "pcpp::SSLHandshakeLayer::SerializedFields::ExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_extension_object.html", null ],
+      [ "pcpp::SSLHandshakeLayer::SerializedFields::ServerNameIndicationExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_server_name_indication_extension_object.html", null ],
+      [ "pcpp::SSLHandshakeLayer::SerializedFields::SupportedGroupsExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_supported_groups_extension_object.html", null ],
+      [ "pcpp::SSLHandshakeLayer::SerializedFields::SupportedVersionsExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_supported_versions_extension_object.html", null ]
+    ] ],
     [ "pcpp::FieldDescriptor", "structpcpp_1_1_field_descriptor.html", [
       [ "pcpp::ObjectFieldDescriptor< pcpp::StpConfigurationBPDULayer::BridgeIdSerializedFields >", "structpcpp_1_1_object_field_descriptor.html", null ],
+      [ "pcpp::ObjectFieldDescriptor< AuthenticationObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::LdapBindRequestLayer::SerializedFields::AuthenticationObject", "structpcpp_1_1_ldap_bind_request_layer_1_1_serialized_fields_1_1_authentication_object.html", null ]
+      ] ],
       [ "pcpp::ObjectFieldDescriptor< GroupRecordObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::IgmpV3ReportLayer::SerializedFields::GroupRecordObject", "structpcpp_1_1_igmp_v3_report_layer_1_1_serialized_fields_1_1_group_record_object.html", null ]
       ] ],
@@ -143,14 +153,35 @@ var hierarchy =
         [ "pcpp::SdpLayer::SerializedFields::HeaderFieldObject", "structpcpp_1_1_sdp_layer_1_1_serialized_fields_1_1_header_field_object.html", null ],
         [ "pcpp::SipLayer::SerializedFields::HeaderFieldObject", "structpcpp_1_1_sip_layer_1_1_serialized_fields_1_1_header_field_object.html", null ]
       ] ],
+      [ "pcpp::ObjectFieldDescriptor< SupportedGroupsExtensionObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::SSLHandshakeLayer::SerializedFields::SupportedGroupsExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_supported_groups_extension_object.html", null ]
+      ] ],
+      [ "pcpp::ObjectFieldDescriptor< ExtensionObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::SSLHandshakeLayer::SerializedFields::ExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_extension_object.html", null ]
+      ] ],
+      [ "pcpp::ObjectFieldDescriptor< ControlObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::LdapLayer::SerializedFields::ControlObject", "structpcpp_1_1_ldap_layer_1_1_serialized_fields_1_1_control_object.html", null ]
+      ] ],
       [ "pcpp::ObjectFieldDescriptor< CommandObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::TelnetLayer::SerializedFields::CommandObject", "structpcpp_1_1_telnet_layer_1_1_serialized_fields_1_1_command_object.html", null ]
+      ] ],
+      [ "pcpp::ObjectFieldDescriptor< ClientHelloMessageObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::SSLHandshakeLayer::SerializedFields::ClientHelloMessageObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_client_hello_message_object.html", null ]
       ] ],
       [ "pcpp::ObjectFieldDescriptor< PathAttributeObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::BgpUpdateMessageLayer::SerializedFields::PathAttributeObject", "structpcpp_1_1_bgp_update_message_layer_1_1_serialized_fields_1_1_path_attribute_object.html", null ]
       ] ],
       [ "pcpp::ObjectFieldDescriptor< ErrorMessageObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::MySqlLayer::SerializedFields::ErrorMessageObject", "structpcpp_1_1_my_sql_layer_1_1_serialized_fields_1_1_error_message_object.html", null ]
+      ] ],
+      [ "pcpp::ObjectFieldDescriptor< AttributeObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::LdapSearchResultEntryLayer::SerializedFields::AttributeObject", "structpcpp_1_1_ldap_search_result_entry_layer_1_1_serialized_fields_1_1_attribute_object.html", null ]
+      ] ],
+      [ "pcpp::ObjectFieldDescriptor< CertificateMessageObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::SSLHandshakeLayer::SerializedFields::CertificateMessageObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_certificate_message_object.html", null ]
+      ] ],
+      [ "pcpp::ObjectFieldDescriptor< ECPointFormatExtensionObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::SSLHandshakeLayer::SerializedFields::ECPointFormatExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_e_c_point_format_extension_object.html", null ]
       ] ],
       [ "pcpp::ObjectFieldDescriptor< TimestampObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::Packet::SerializedFields::TimestampObject", "structpcpp_1_1_packet_1_1_serialized_fields_1_1_timestamp_object.html", null ]
@@ -163,7 +194,8 @@ var hierarchy =
       ] ],
       [ "pcpp::ObjectFieldDescriptor< BridgeIdSerializedFields >", "structpcpp_1_1_object_field_descriptor.html", null ],
       [ "pcpp::ObjectFieldDescriptor< MessageObject >", "structpcpp_1_1_object_field_descriptor.html", [
-        [ "pcpp::MySqlLayer::SerializedFields::MessageObject", "structpcpp_1_1_my_sql_layer_1_1_serialized_fields_1_1_message_object.html", null ]
+        [ "pcpp::MySqlLayer::SerializedFields::MessageObject", "structpcpp_1_1_my_sql_layer_1_1_serialized_fields_1_1_message_object.html", null ],
+        [ "pcpp::SSLHandshakeLayer::SerializedFields::MessageObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_message_object.html", null ]
       ] ],
       [ "pcpp::ObjectFieldDescriptor< QueryObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::DnsLayer::SerializedFields::QueryObject", "structpcpp_1_1_dns_layer_1_1_serialized_fields_1_1_query_object.html", null ]
@@ -175,14 +207,26 @@ var hierarchy =
       [ "pcpp::ObjectFieldDescriptor< OptionalParameterObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::BgpOpenMessageLayer::SerializedFields::OptionalParameterObject", "structpcpp_1_1_bgp_open_message_layer_1_1_serialized_fields_1_1_optional_parameter_object.html", null ]
       ] ],
+      [ "pcpp::ObjectFieldDescriptor< SupportedVersionsExtensionObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::SSLHandshakeLayer::SerializedFields::SupportedVersionsExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_supported_versions_extension_object.html", null ]
+      ] ],
       [ "pcpp::ObjectFieldDescriptor< QueryMessageObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::MySqlLayer::SerializedFields::QueryMessageObject", "structpcpp_1_1_my_sql_layer_1_1_serialized_fields_1_1_query_message_object.html", null ]
       ] ],
       [ "pcpp::ObjectFieldDescriptor< EntryObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::SomeIpSdLayer::SerializedFields::EntryObject", "structpcpp_1_1_some_ip_sd_layer_1_1_serialized_fields_1_1_entry_object.html", null ]
       ] ],
+      [ "pcpp::ObjectFieldDescriptor< ServerNameIndicationExtensionObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::SSLHandshakeLayer::SerializedFields::ServerNameIndicationExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_server_name_indication_extension_object.html", null ]
+      ] ],
       [ "pcpp::ObjectFieldDescriptor< PrefixAndIpObject >", "structpcpp_1_1_object_field_descriptor.html", [
         [ "pcpp::BgpUpdateMessageLayer::SerializedFields::PrefixAndIpObject", "structpcpp_1_1_bgp_update_message_layer_1_1_serialized_fields_1_1_prefix_and_ip_object.html", null ]
+      ] ],
+      [ "pcpp::ObjectFieldDescriptor< ServerHelloMessageObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::SSLHandshakeLayer::SerializedFields::ServerHelloMessageObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_server_hello_message_object.html", null ]
+      ] ],
+      [ "pcpp::ObjectFieldDescriptor< CertificateRequestMessageObject >", "structpcpp_1_1_object_field_descriptor.html", [
+        [ "pcpp::SSLHandshakeLayer::SerializedFields::CertificateRequestMessageObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_certificate_request_message_object.html", null ]
       ] ],
       [ "pcpp::ObjectFieldDescriptor< Derived >", "structpcpp_1_1_object_field_descriptor.html", null ]
     ] ],
@@ -549,6 +593,13 @@ var hierarchy =
       [ "pcpp::MySqlLayer::SerializedFields::MessageObject", "structpcpp_1_1_my_sql_layer_1_1_serialized_fields_1_1_message_object.html", null ],
       [ "pcpp::MySqlLayer::SerializedFields::QueryMessageObject", "structpcpp_1_1_my_sql_layer_1_1_serialized_fields_1_1_query_message_object.html", null ]
     ] ],
+    [ "pcpp::SSLHandshakeLayer::SerializedFields::MessageFields", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_message_fields.html", [
+      [ "pcpp::SSLHandshakeLayer::SerializedFields::CertificateMessageObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_certificate_message_object.html", null ],
+      [ "pcpp::SSLHandshakeLayer::SerializedFields::CertificateRequestMessageObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_certificate_request_message_object.html", null ],
+      [ "pcpp::SSLHandshakeLayer::SerializedFields::ClientHelloMessageObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_client_hello_message_object.html", null ],
+      [ "pcpp::SSLHandshakeLayer::SerializedFields::MessageObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_message_object.html", null ],
+      [ "pcpp::SSLHandshakeLayer::SerializedFields::ServerHelloMessageObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_server_hello_message_object.html", null ]
+    ] ],
     [ "pcpp::modbus_header", "structpcpp_1_1modbus__header.html", null ],
     [ "pcpp::ModbusLayer::ModbusReadInputRegisters", "structpcpp_1_1_modbus_layer_1_1_modbus_read_input_registers.html", null ],
     [ "pcpp::msti_conf_msg", "structpcpp_1_1msti__conf__msg.html", null ],
@@ -714,6 +765,12 @@ var hierarchy =
         [ "pcpp::IgmpV3ReportLayer::SerializedFields", "structpcpp_1_1_igmp_v3_report_layer_1_1_serialized_fields.html", null ]
       ] ],
       [ "pcpp::LLCLayer::SerializedFields", "structpcpp_1_1_l_l_c_layer_1_1_serialized_fields.html", null ],
+      [ "pcpp::LdapLayer::SerializedFields", "structpcpp_1_1_ldap_layer_1_1_serialized_fields.html", [
+        [ "pcpp::LdapBindRequestLayer::SerializedFields", "structpcpp_1_1_ldap_bind_request_layer_1_1_serialized_fields.html", null ],
+        [ "pcpp::LdapResponseLayer::SerializedFields", "structpcpp_1_1_ldap_response_layer_1_1_serialized_fields.html", null ],
+        [ "pcpp::LdapSearchRequestLayer::SerializedFields", "structpcpp_1_1_ldap_search_request_layer_1_1_serialized_fields.html", null ],
+        [ "pcpp::LdapSearchResultEntryLayer::SerializedFields", "structpcpp_1_1_ldap_search_result_entry_layer_1_1_serialized_fields.html", null ]
+      ] ],
       [ "pcpp::ModbusLayer::SerializedFields", "structpcpp_1_1_modbus_layer_1_1_serialized_fields.html", null ],
       [ "pcpp::MplsLayer::SerializedFields", "structpcpp_1_1_mpls_layer_1_1_serialized_fields.html", null ],
       [ "pcpp::MySqlLayer::SerializedFields", "structpcpp_1_1_my_sql_layer_1_1_serialized_fields.html", null ],
@@ -741,6 +798,10 @@ var hierarchy =
           [ "pcpp::SSHKeyExchangeInitMessage::SerializedFields", "structpcpp_1_1_s_s_h_key_exchange_init_message_1_1_serialized_fields.html", null ]
         ] ],
         [ "pcpp::SSHIdentificationMessage::SerializedFields", "structpcpp_1_1_s_s_h_identification_message_1_1_serialized_fields.html", null ]
+      ] ],
+      [ "pcpp::SSLLayer::SerializedFields", "structpcpp_1_1_s_s_l_layer_1_1_serialized_fields.html", [
+        [ "pcpp::SSLAlertLayer::SerializedFields", "structpcpp_1_1_s_s_l_alert_layer_1_1_serialized_fields.html", null ],
+        [ "pcpp::SSLHandshakeLayer::SerializedFields", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields.html", null ]
       ] ],
       [ "pcpp::SdpLayer::SerializedFields", "structpcpp_1_1_sdp_layer_1_1_serialized_fields.html", null ],
       [ "pcpp::SipLayer::SerializedFields", "structpcpp_1_1_sip_layer_1_1_serialized_fields.html", [

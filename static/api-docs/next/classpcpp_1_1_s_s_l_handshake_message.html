@@ -87,6 +87,8 @@ $(document).ready(function(){initNavTree('classpcpp_1_1_s_s_l_handshake_message.
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
+<a href="#pro-static-methods">Static Protected Member Functions</a> &#124;
 <a href="classpcpp_1_1_s_s_l_handshake_message-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">pcpp::SSLHandshakeMessage Class Reference<span class="mlabels"><span class="mlabel">abstract</span></span></div>  </div>
@@ -132,6 +134,18 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a022d9e50d583cd620bc5756174122174"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html">SSLHandshakeMessage</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html#a022d9e50d583cd620bc5756174122174">createHandshakeMessage</a> (uint8_t *data, size_t dataLen, <a class="el" href="classpcpp_1_1_s_s_l_handshake_layer.html">SSLHandshakeLayer</a> *container)</td></tr>
 <tr class="separator:a022d9e50d583cd620bc5756174122174"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a75d95ca40a76ae0e75558b8104a75cf3"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html#a75d95ca40a76ae0e75558b8104a75cf3">getSerializedObjectDescriptor</a> () const</td></tr>
+<tr class="separator:a75d95ca40a76ae0e75558b8104a75cf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a96f861c6c9f7a3381ba7d11517768a55"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html#a96f861c6c9f7a3381ba7d11517768a55">serializeMessage</a> (<a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;object) const</td></tr>
+<tr class="separator:a96f861c6c9f7a3381ba7d11517768a55"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-static-methods"></a>
+Static Protected Member Functions</h2></td></tr>
+<tr class="memitem:a6e2ef4b757f6bbc78e5cf1debe2f0c85"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html#a6e2ef4b757f6bbc78e5cf1debe2f0c85">serializeExtensions</a> (<a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;object, const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;field, const <a class="el" href="classpcpp_1_1_pointer_vector.html">PointerVector</a>&lt; <a class="el" href="classpcpp_1_1_s_s_l_extension.html">SSLExtension</a> &gt; &amp;extensions)</td></tr>
+<tr class="separator:a6e2ef4b757f6bbc78e5cf1debe2f0c85"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A base class for SSL/TLS handshake messages. This is an abstract class and cannot be instantiated. SSL/TLS handshake messages are contained in <a class="el" href="classpcpp_1_1_s_s_l_handshake_layer.html">SSLHandshakeLayer</a>, meaning a <a class="el" href="classpcpp_1_1_s_s_l_handshake_layer.html">SSLHandshakeLayer</a> instance can contain one or more <a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html">SSLHandshakeMessage</a> instances. For example: one <a class="el" href="classpcpp_1_1_s_s_l_handshake_layer.html">SSLHandshakeLayer</a> may contain a server-hello, certificate, server-key-exchange, and server-hello-done messages (although it's not such a common case, most handshake layers contain 1 handshake message only) </p>
@@ -268,6 +282,34 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a75d95ca40a76ae0e75558b8104a75cf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75d95ca40a76ae0e75558b8104a75cf3">&#9670;&nbsp;</a></span>getSerializedObjectDescriptor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a>&amp; pcpp::SSLHandshakeMessage::getSerializedObjectDescriptor </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The descriptor of the object this message is serialized as, in <a class="el" href="classpcpp_1_1_s_s_l_handshake_layer.html">SSLHandshakeLayer</a>'s messages array. The default implementation returns <a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields.html#a509503b8c397102604d17da24f2ede18" title="Array element for a message with no type-specific fields.">SSLHandshakeLayer::SerializedFields::Message</a>. Derived classes that have additional fields override it </dd></dl>
+
+<p>Reimplemented in <a class="el" href="classpcpp_1_1_s_s_l_certificate_request_message.html#a602cf01d166e7d3b0faa921f37a59182">pcpp::SSLCertificateRequestMessage</a>, <a class="el" href="classpcpp_1_1_s_s_l_certificate_message.html#a6b4b64ef92da3f6107a7665f0088eba6">pcpp::SSLCertificateMessage</a>, <a class="el" href="classpcpp_1_1_s_s_l_server_hello_message.html#a4781953e504c39a780bfb9a7dab9b18c">pcpp::SSLServerHelloMessage</a>, and <a class="el" href="classpcpp_1_1_s_s_l_client_hello_message.html#a1b961c91ff978f80b4f8e370f49ecab1">pcpp::SSLClientHelloMessage</a>.</p>
+
+</div>
+</div>
 <a id="aaa26b1077f88aa38a539ee803ac8360c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aaa26b1077f88aa38a539ee803ac8360c">&#9670;&nbsp;</a></span>isMessageComplete()</h2>
 
@@ -291,6 +333,90 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>True if current packet contains the entire message or false otherwise. This method is important because sometimes handshake messages are divided in consequent packets (happens a lot in certificate messages which usually contain several KB of data which is larger than standard packet size, so the message is divided between several packets) </dd></dl>
+
+</div>
+</div>
+<a id="a6e2ef4b757f6bbc78e5cf1debe2f0c85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e2ef4b757f6bbc78e5cf1debe2f0c85">&#9670;&nbsp;</a></span>serializeExtensions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void pcpp::SSLHandshakeMessage::serializeExtensions </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;&#160;</td>
+          <td class="paramname"><em>object</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;&#160;</td>
+          <td class="paramname"><em>field</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classpcpp_1_1_pointer_vector.html">PointerVector</a>&lt; <a class="el" href="classpcpp_1_1_s_s_l_extension.html">SSLExtension</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>extensions</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Serialize a list of extensions as an array of extension objects </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">object</td><td>The message object scope to write the array into </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>The descriptor of the extensions array field </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">extensions</td><td>The extensions to serialize </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a96f861c6c9f7a3381ba7d11517768a55"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96f861c6c9f7a3381ba7d11517768a55">&#9670;&nbsp;</a></span>serializeMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void pcpp::SSLHandshakeMessage::serializeMessage </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;&#160;</td>
+          <td class="paramname"><em>object</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Serialize the message fields into the provided object. The default implementation writes the fields common to all handshake messages. Derived classes that have additional fields override it and call the base implementation first </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">object</td><td>The message object scope to write into </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented in <a class="el" href="classpcpp_1_1_s_s_l_certificate_request_message.html#a9e6d2efd9e5ae61ce1425e06848d0ca5">pcpp::SSLCertificateRequestMessage</a>, <a class="el" href="classpcpp_1_1_s_s_l_certificate_message.html#a67b77f5a1aabaeab7b7c557bbca0d1f6">pcpp::SSLCertificateMessage</a>, <a class="el" href="classpcpp_1_1_s_s_l_server_hello_message.html#aaf22904b8fb83e68e0152ff6c29e6d90">pcpp::SSLServerHelloMessage</a>, and <a class="el" href="classpcpp_1_1_s_s_l_client_hello_message.html#a39e51400fa17d5b0f1cfff14b19b0ba3">pcpp::SSLClientHelloMessage</a>.</p>
 
 </div>
 </div>
@@ -328,7 +454,7 @@ Static Public Member Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html">SSLHandshakeMessage</a></li>
-    <li class="footer">Generated on Sun Dec 6 2026 05:00:45 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Wed Dec 9 2026 02:37:28 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

@@ -95,6 +95,10 @@ $(document).ready(function(){initNavTree('_s_s_l_layer_8h.html',''); initResizab
 <code>#include &quot;<a class="el" href="_layer_8h_source.html">Layer.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_s_s_l_common_8h_source.html">SSLCommon.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_s_s_l_handshake_8h_source.html">SSLHandshake.h</a>&quot;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;initializer_list&gt;</code><br />
+<code>#include &lt;iterator&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="_s_s_l_layer_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -102,11 +106,41 @@ $(document).ready(function(){initNavTree('_s_s_l_layer_8h.html',''); initResizab
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_layer.html">pcpp::SSLLayer</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_layer_1_1_serialized_fields.html">pcpp::SSLLayer::SerializedFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_handshake_layer.html">pcpp::SSLHandshakeLayer</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields.html">pcpp::SSLHandshakeLayer::SerializedFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_message_fields.html">pcpp::SSLHandshakeLayer::SerializedFields::MessageFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_extension_fields.html">pcpp::SSLHandshakeLayer::SerializedFields::ExtensionFields</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_extension_object.html">pcpp::SSLHandshakeLayer::SerializedFields::ExtensionObject</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_server_name_indication_extension_object.html">pcpp::SSLHandshakeLayer::SerializedFields::ServerNameIndicationExtensionObject</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_supported_versions_extension_object.html">pcpp::SSLHandshakeLayer::SerializedFields::SupportedVersionsExtensionObject</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_supported_groups_extension_object.html">pcpp::SSLHandshakeLayer::SerializedFields::SupportedGroupsExtensionObject</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_e_c_point_format_extension_object.html">pcpp::SSLHandshakeLayer::SerializedFields::ECPointFormatExtensionObject</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_message_object.html">pcpp::SSLHandshakeLayer::SerializedFields::MessageObject</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_client_hello_message_object.html">pcpp::SSLHandshakeLayer::SerializedFields::ClientHelloMessageObject</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_server_hello_message_object.html">pcpp::SSLHandshakeLayer::SerializedFields::ServerHelloMessageObject</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_certificate_message_object.html">pcpp::SSLHandshakeLayer::SerializedFields::CertificateMessageObject</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_certificate_request_message_object.html">pcpp::SSLHandshakeLayer::SerializedFields::CertificateRequestMessageObject</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_change_cipher_spec_layer.html">pcpp::SSLChangeCipherSpecLayer</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_alert_layer.html">pcpp::SSLAlertLayer</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1_s_s_l_alert_layer_1_1_serialized_fields.html">pcpp::SSLAlertLayer::SerializedFields</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_application_data_layer.html">pcpp::SSLApplicationDataLayer</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -226,7 +260,7 @@ Namespaces</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_a0102b96c48c4cdcedcedf8f364687c5.html">Packet++</a></li><li class="navelem"><a class="el" href="dir_fe1d50cd56397826e8c67fd39e5ee46e.html">header</a></li><li class="navelem"><a class="el" href="_s_s_l_layer_8h.html">SSLLayer.h</a></li>
-    <li class="footer">Generated on Sun Dec 6 2026 05:00:43 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Wed Dec 9 2026 02:37:27 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

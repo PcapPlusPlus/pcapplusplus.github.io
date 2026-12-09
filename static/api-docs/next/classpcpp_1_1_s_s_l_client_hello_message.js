@@ -15,7 +15,9 @@ var classpcpp_1_1_s_s_l_client_hello_message =
     [ "getExtensionOfType", "classpcpp_1_1_s_s_l_client_hello_message.html#a177e655f17ab866e9130f40cc695ee40", null ],
     [ "getExtensionsLength", "classpcpp_1_1_s_s_l_client_hello_message.html#a1306ce8fb9d5e7009c1a5a8ab91cc63e", null ],
     [ "getHandshakeVersion", "classpcpp_1_1_s_s_l_client_hello_message.html#af5f4d9f80f81d819a4f0e41d80598cf3", null ],
+    [ "getSerializedObjectDescriptor", "classpcpp_1_1_s_s_l_client_hello_message.html#a1b961c91ff978f80b4f8e370f49ecab1", null ],
     [ "getSessionID", "classpcpp_1_1_s_s_l_client_hello_message.html#a9aac61a2ed89ec4b40d84bbd3e06e3f5", null ],
     [ "getSessionIDLength", "classpcpp_1_1_s_s_l_client_hello_message.html#a871a6783721bf75e35d02e3db29d239f", null ],
+    [ "serializeMessage", "classpcpp_1_1_s_s_l_client_hello_message.html#a39e51400fa17d5b0f1cfff14b19b0ba3", null ],
     [ "toString", "classpcpp_1_1_s_s_l_client_hello_message.html#a3dc85c0962b61867ea1dc9ac809b36c2", null ]
 ];
