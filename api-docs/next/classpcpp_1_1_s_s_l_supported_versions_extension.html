@@ -86,6 +86,7 @@ $(document).ready(function(){initNavTree('classpcpp_1_1_s_s_l_supported_versions
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="classpcpp_1_1_s_s_l_supported_versions_extension-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">pcpp::SSLSupportedVersionsExtension Class Reference</div>  </div>
@@ -129,6 +130,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac9f760bf400ea59ec50e81309f381a9b inherit pub_methods_classpcpp_1_1_s_s_l_extension"><td class="memItemLeft" align="right" valign="top">uint8_t *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_extension.html#ac9f760bf400ea59ec50e81309f381a9b">getData</a> () const</td></tr>
 <tr class="separator:ac9f760bf400ea59ec50e81309f381a9b inherit pub_methods_classpcpp_1_1_s_s_l_extension"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a5ab31dc903de0c4640effc092d5f780d"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_supported_versions_extension.html#a5ab31dc903de0c4640effc092d5f780d">getSerializedObjectDescriptor</a> () const override</td></tr>
+<tr class="separator:a5ab31dc903de0c4640effc092d5f780d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acdbe264f10b34dda35b8da16f22c7a4b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_supported_versions_extension.html#acdbe264f10b34dda35b8da16f22c7a4b">serializeExtension</a> (<a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;object) const override</td></tr>
+<tr class="separator:acdbe264f10b34dda35b8da16f22c7a4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pub_static_methods_classpcpp_1_1_s_s_l_extension"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classpcpp_1_1_s_s_l_extension')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="classpcpp_1_1_s_s_l_extension.html">pcpp::SSLExtension</a></td></tr>
@@ -140,6 +148,34 @@ Additional Inherited Members</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Represents TLS Supported Versions extension. Inherits from <a class="el" href="classpcpp_1_1_s_s_l_extension.html">SSLExtension</a> and adds parsing of the list of supported versions mentioned in the extension data </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
+<a id="a5ab31dc903de0c4640effc092d5f780d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ab31dc903de0c4640effc092d5f780d">&#9670;&nbsp;</a></span>getSerializedObjectDescriptor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a>&amp; pcpp::SSLSupportedVersionsExtension::getSerializedObjectDescriptor </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The descriptor of the object this extension is serialized as, in the hello message's extensions array. The default implementation returns <a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields.html#a686264bc8c7dd437ffcba4bf3a4d3a09" title="Array element for an extension with no type-specific fields, in the client-hello and server-hello Ext...">SSLHandshakeLayer::SerializedFields::Extension</a>. Derived classes that parse additional data override it </dd></dl>
+
+<p>Reimplemented from <a class="el" href="classpcpp_1_1_s_s_l_extension.html#a97e6080e3bff06ec030e294d5425eec9">pcpp::SSLExtension</a>.</p>
+
+</div>
+</div>
 <a id="a81a690a525ebe42dc00c239a08d13550"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a81a690a525ebe42dc00c239a08d13550">&#9670;&nbsp;</a></span>getSupportedVersions()</h2>
 
@@ -155,6 +191,40 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>The list of supported versions mentioned in the extension data </dd></dl>
+
+</div>
+</div>
+<a id="acdbe264f10b34dda35b8da16f22c7a4b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdbe264f10b34dda35b8da16f22c7a4b">&#9670;&nbsp;</a></span>serializeExtension()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::SSLSupportedVersionsExtension::serializeExtension </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;&#160;</td>
+          <td class="paramname"><em>object</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Serialize the extension fields into the provided object. The default implementation writes the fields common to all extensions. Derived classes that parse additional data override it and call the base implementation first </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">object</td><td>The extension object scope to write into </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="classpcpp_1_1_s_s_l_extension.html#a9983baff6a205d0a3d44787b04b9f8bc">pcpp::SSLExtension</a>.</p>
 
 </div>
 </div>
@@ -224,7 +294,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_s_s_l_supported_versions_extension.html">SSLSupportedVersionsExtension</a></li>
-    <li class="footer">Generated on Sun Dec 6 2026 05:00:45 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Wed Dec 9 2026 02:37:28 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

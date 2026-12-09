@@ -87,6 +87,7 @@ $(document).ready(function(){initNavTree('classpcpp_1_1_s_s_l_server_hello_messa
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="classpcpp_1_1_s_s_l_server_hello_message-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">pcpp::SSLServerHelloMessage Class Reference</div>  </div>
@@ -154,11 +155,21 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa4eed9673ffcd3192583cbe1706bc9bc inherit pub_methods_classpcpp_1_1_s_s_l_handshake_message"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_s_s_l_handshake_layer.html">SSLHandshakeLayer</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html#aa4eed9673ffcd3192583cbe1706bc9bc">getContainingLayer</a> () const</td></tr>
 <tr class="separator:aa4eed9673ffcd3192583cbe1706bc9bc inherit pub_methods_classpcpp_1_1_s_s_l_handshake_message"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a4781953e504c39a780bfb9a7dab9b18c"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_server_hello_message.html#a4781953e504c39a780bfb9a7dab9b18c">getSerializedObjectDescriptor</a> () const override</td></tr>
+<tr class="separator:a4781953e504c39a780bfb9a7dab9b18c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf22904b8fb83e68e0152ff6c29e6d90"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_server_hello_message.html#aaf22904b8fb83e68e0152ff6c29e6d90">serializeMessage</a> (<a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;object) const override</td></tr>
+<tr class="separator:aaf22904b8fb83e68e0152ff6c29e6d90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pub_static_methods_classpcpp_1_1_s_s_l_handshake_message"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classpcpp_1_1_s_s_l_handshake_message')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html">pcpp::SSLHandshakeMessage</a></td></tr>
 <tr class="memitem:a022d9e50d583cd620bc5756174122174 inherit pub_static_methods_classpcpp_1_1_s_s_l_handshake_message"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html">SSLHandshakeMessage</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html#a022d9e50d583cd620bc5756174122174">createHandshakeMessage</a> (uint8_t *data, size_t dataLen, <a class="el" href="classpcpp_1_1_s_s_l_handshake_layer.html">SSLHandshakeLayer</a> *container)</td></tr>
 <tr class="separator:a022d9e50d583cd620bc5756174122174 inherit pub_static_methods_classpcpp_1_1_s_s_l_handshake_message"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_static_methods_classpcpp_1_1_s_s_l_handshake_message"><td colspan="2" onclick="javascript:toggleInherit('pro_static_methods_classpcpp_1_1_s_s_l_handshake_message')"><img src="closed.png" alt="-"/>&#160;Static Protected Member Functions inherited from <a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html">pcpp::SSLHandshakeMessage</a></td></tr>
+<tr class="memitem:a6e2ef4b757f6bbc78e5cf1debe2f0c85 inherit pro_static_methods_classpcpp_1_1_s_s_l_handshake_message"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html#a6e2ef4b757f6bbc78e5cf1debe2f0c85">serializeExtensions</a> (<a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;object, const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;field, const <a class="el" href="classpcpp_1_1_pointer_vector.html">PointerVector</a>&lt; <a class="el" href="classpcpp_1_1_s_s_l_extension.html">SSLExtension</a> &gt; &amp;extensions)</td></tr>
+<tr class="separator:a6e2ef4b757f6bbc78e5cf1debe2f0c85 inherit pro_static_methods_classpcpp_1_1_s_s_l_handshake_message"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Represents SSL/TLS server-hello message (type 2). Inherits from <a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html">SSLHandshakeMessage</a> and adds parsing of all fields of this message including the message extensions, cipher-suite, etc. </p>
@@ -432,6 +443,34 @@ template&lt;class TExtension &gt; </div>
 
 </div>
 </div>
+<a id="a4781953e504c39a780bfb9a7dab9b18c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4781953e504c39a780bfb9a7dab9b18c">&#9670;&nbsp;</a></span>getSerializedObjectDescriptor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a>&amp; pcpp::SSLServerHelloMessage::getSerializedObjectDescriptor </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The descriptor of the object this message is serialized as, in <a class="el" href="classpcpp_1_1_s_s_l_handshake_layer.html">SSLHandshakeLayer</a>'s messages array. The default implementation returns <a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields.html#a509503b8c397102604d17da24f2ede18" title="Array element for a message with no type-specific fields.">SSLHandshakeLayer::SerializedFields::Message</a>. Derived classes that have additional fields override it </dd></dl>
+
+<p>Reimplemented from <a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html#a75d95ca40a76ae0e75558b8104a75cf3">pcpp::SSLHandshakeMessage</a>.</p>
+
+</div>
+</div>
 <a id="a310c7220ee866b64f6c0c06c4deb09e4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a310c7220ee866b64f6c0c06c4deb09e4">&#9670;&nbsp;</a></span>getServerHelloHeader()</h2>
 
@@ -494,6 +533,40 @@ template&lt;class TExtension &gt; </div>
 
 </div>
 </div>
+<a id="aaf22904b8fb83e68e0152ff6c29e6d90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf22904b8fb83e68e0152ff6c29e6d90">&#9670;&nbsp;</a></span>serializeMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::SSLServerHelloMessage::serializeMessage </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;&#160;</td>
+          <td class="paramname"><em>object</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Serialize the message fields into the provided object. The default implementation writes the fields common to all handshake messages. Derived classes that have additional fields override it and call the base implementation first </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">object</td><td>The message object scope to write into </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="classpcpp_1_1_s_s_l_handshake_message.html#a96f861c6c9f7a3381ba7d11517768a55">pcpp::SSLHandshakeMessage</a>.</p>
+
+</div>
+</div>
 <a id="a1fdafa03578ac1cda92ce0a81aae3275"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1fdafa03578ac1cda92ce0a81aae3275">&#9670;&nbsp;</a></span>toString()</h2>
 
@@ -528,7 +601,7 @@ template&lt;class TExtension &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_s_s_l_server_hello_message.html">SSLServerHelloMessage</a></li>
-    <li class="footer">Generated on Sun Dec 6 2026 05:00:45 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Wed Dec 9 2026 02:37:28 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

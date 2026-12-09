@@ -88,6 +88,7 @@ $(document).ready(function(){initNavTree('classpcpp_1_1_s_s_l_extension.html',''
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="classpcpp_1_1_s_s_l_extension-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">pcpp::SSLExtension Class Reference</div>  </div>
@@ -137,6 +138,13 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a8fb93454308e2554d9ccc8e9c23cf48c"><td class="memTemplItemLeft" align="right" valign="top">static std::unique_ptr&lt; T &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_extension.html#a8fb93454308e2554d9ccc8e9c23cf48c">tryCreateExtension</a> (uint8_t *data, size_t dataLen)</td></tr>
 <tr class="memdesc:a8fb93454308e2554d9ccc8e9c23cf48c"><td class="mdescLeft">&#160;</td><td class="mdescRight">A static method that tries to create an instance of a specific extension type.  <a href="classpcpp_1_1_s_s_l_extension.html#a8fb93454308e2554d9ccc8e9c23cf48c">More...</a><br /></td></tr>
 <tr class="separator:a8fb93454308e2554d9ccc8e9c23cf48c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a97e6080e3bff06ec030e294d5425eec9"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_extension.html#a97e6080e3bff06ec030e294d5425eec9">getSerializedObjectDescriptor</a> () const</td></tr>
+<tr class="separator:a97e6080e3bff06ec030e294d5425eec9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9983baff6a205d0a3d44787b04b9f8bc"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_s_s_l_extension.html#a9983baff6a205d0a3d44787b04b9f8bc">serializeExtension</a> (<a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;object) const</td></tr>
+<tr class="separator:a9983baff6a205d0a3d44787b04b9f8bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Represents a SSL/TLS extension. This is a base class that can represent any type of extension. Inherited classes may contain parsing logic for specific extensions. This class provides capabilities such as getting the extension type, length and viewing the extension data as raw (byte array) </p>
@@ -256,6 +264,34 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a97e6080e3bff06ec030e294d5425eec9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97e6080e3bff06ec030e294d5425eec9">&#9670;&nbsp;</a></span>getSerializedObjectDescriptor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a>&amp; pcpp::SSLExtension::getSerializedObjectDescriptor </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The descriptor of the object this extension is serialized as, in the hello message's extensions array. The default implementation returns <a class="el" href="structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields.html#a686264bc8c7dd437ffcba4bf3a4d3a09" title="Array element for an extension with no type-specific fields, in the client-hello and server-hello Ext...">SSLHandshakeLayer::SerializedFields::Extension</a>. Derived classes that parse additional data override it </dd></dl>
+
+<p>Reimplemented in <a class="el" href="classpcpp_1_1_t_l_s_e_c_point_format_extension.html#a1198917458472ec0b9d6a7862c23da25">pcpp::TLSECPointFormatExtension</a>, <a class="el" href="classpcpp_1_1_t_l_s_supported_groups_extension.html#a012c2643bdcbc24afc075fb85fc9296a">pcpp::TLSSupportedGroupsExtension</a>, <a class="el" href="classpcpp_1_1_s_s_l_supported_versions_extension.html#a5ab31dc903de0c4640effc092d5f780d">pcpp::SSLSupportedVersionsExtension</a>, and <a class="el" href="classpcpp_1_1_s_s_l_server_name_indication_extension.html#a1eb0e32bf1243318ddf4d618b4a7100c">pcpp::SSLServerNameIndicationExtension</a>.</p>
+
+</div>
+</div>
 <a id="a5fae5281f41daf4372936a66bb7de2bb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5fae5281f41daf4372936a66bb7de2bb">&#9670;&nbsp;</a></span>getTotalLength()</h2>
 
@@ -307,6 +343,40 @@ Static Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>The type of the extension as a numeric value </dd></dl>
+
+</div>
+</div>
+<a id="a9983baff6a205d0a3d44787b04b9f8bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9983baff6a205d0a3d44787b04b9f8bc">&#9670;&nbsp;</a></span>serializeExtension()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void pcpp::SSLExtension::serializeExtension </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a> &amp;&#160;</td>
+          <td class="paramname"><em>object</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Serialize the extension fields into the provided object. The default implementation writes the fields common to all extensions. Derived classes that parse additional data override it and call the base implementation first </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">object</td><td>The extension object scope to write into </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented in <a class="el" href="classpcpp_1_1_t_l_s_e_c_point_format_extension.html#a799be1c8dac362849416bccad2296453">pcpp::TLSECPointFormatExtension</a>, <a class="el" href="classpcpp_1_1_t_l_s_supported_groups_extension.html#a1e3adc160ad2e84235f99c79756906ad">pcpp::TLSSupportedGroupsExtension</a>, <a class="el" href="classpcpp_1_1_s_s_l_supported_versions_extension.html#acdbe264f10b34dda35b8da16f22c7a4b">pcpp::SSLSupportedVersionsExtension</a>, and <a class="el" href="classpcpp_1_1_s_s_l_server_name_indication_extension.html#a5a5db6c0311ac500dbc640720ee37622">pcpp::SSLServerNameIndicationExtension</a>.</p>
 
 </div>
 </div>
@@ -371,7 +441,7 @@ template&lt;typename T , typename std::enable_if_t&lt; std::is_base_of&lt; SSLEx
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_s_s_l_extension.html">SSLExtension</a></li>
-    <li class="footer">Generated on Sun Dec 6 2026 05:00:45 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Wed Dec 9 2026 02:37:28 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>
