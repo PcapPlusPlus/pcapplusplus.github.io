@@ -45,6 +45,7 @@ var hierarchy =
       [ "pcpp::BgpOpenMessageLayer::bgp_open_message", "structpcpp_1_1_bgp_open_message_layer_1_1bgp__open__message.html", null ],
       [ "pcpp::BgpRouteRefreshMessageLayer::bgp_route_refresh_message", "structpcpp_1_1_bgp_route_refresh_message_layer_1_1bgp__route__refresh__message.html", null ]
     ] ],
+    [ "pcpp::internal::BoolPack<... >", "structpcpp_1_1internal_1_1_bool_pack.html", null ],
     [ "pcpp::BpfFilterWrapper", "classpcpp_1_1_bpf_filter_wrapper.html", null ],
     [ "pcpp::internal::BpfProgramDeleter", "structpcpp_1_1internal_1_1_bpf_program_deleter.html", null ],
     [ "pcpp::StpConfigurationBPDULayer::BridgeIdSerializedFields", "structpcpp_1_1_stp_configuration_b_p_d_u_layer_1_1_bridge_id_serialized_fields.html", null ],
@@ -139,6 +140,9 @@ var hierarchy =
       [ "pcpp::SSLHandshakeLayer::SerializedFields::ServerNameIndicationExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_server_name_indication_extension_object.html", null ],
       [ "pcpp::SSLHandshakeLayer::SerializedFields::SupportedGroupsExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_supported_groups_extension_object.html", null ],
       [ "pcpp::SSLHandshakeLayer::SerializedFields::SupportedVersionsExtensionObject", "structpcpp_1_1_s_s_l_handshake_layer_1_1_serialized_fields_1_1_supported_versions_extension_object.html", null ]
+    ] ],
+    [ "std::false_type", null, [
+      [ "pcpp::internal::IsSingleComposite< Ts >", "structpcpp_1_1internal_1_1_is_single_composite.html", null ]
     ] ],
     [ "pcpp::FieldDescriptor", "structpcpp_1_1_field_descriptor.html", [
       [ "pcpp::ObjectFieldDescriptor< pcpp::StpConfigurationBPDULayer::BridgeIdSerializedFields >", "structpcpp_1_1_object_field_descriptor.html", null ],
@@ -559,6 +563,9 @@ var hierarchy =
       ] ]
     ] ],
     [ "pcpp::IPv6Network", "classpcpp_1_1_i_pv6_network.html", null ],
+    [ "std::is_base_of", null, [
+      [ "pcpp::internal::IsSingleComposite< T >", "structpcpp_1_1internal_1_1_is_single_composite_3_01_t_01_4.html", null ]
+    ] ],
     [ "pcpp::ISerializer", "classpcpp_1_1_i_serializer.html", [
       [ "pcpp::JsonSerializer", "classpcpp_1_1_json_serializer.html", null ],
       [ "pcpp::ScopeBase", "classpcpp_1_1_scope_base.html", [

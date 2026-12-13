@@ -102,6 +102,8 @@ $(document).ready(function(){initNavTree('_pcap_filter_8h.html',''); initResizab
 <code>#include &quot;<a class="el" href="_arp_layer_8h_source.html">ArpLayer.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_raw_packet_8h_source.html">RawPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="_deprecation_utils_8h_source.html">DeprecationUtils.h</a>&quot;</code><br />
+<code>#include &lt;utility&gt;</code><br />
+<code>#include &lt;type_traits&gt;</code><br />
 </div>
 <p><a href="_pcap_filter_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -133,6 +135,13 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_ether_type_filter.html">pcpp::EtherTypeFilter</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1internal_1_1_bool_pack.html">pcpp::internal::BoolPack&lt;... &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper for AllTrue.  <a href="structpcpp_1_1internal_1_1_bool_pack.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1internal_1_1_is_single_composite.html">pcpp::internal::IsSingleComposite&lt; Ts &gt;</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1internal_1_1_is_single_composite_3_01_t_01_4.html">pcpp::internal::IsSingleComposite&lt; T &gt;</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_filter.html">pcpp::CompositeFilter</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_logic_filter.html">pcpp::CompositeLogicFilter&lt; op &gt;</a></td></tr>
@@ -160,6 +169,45 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="typedef-members"></a>
 Typedefs</h2></td></tr>
+<tr class="memitem:a4f63ffeddd3445b411da4c1f1a58384b"><td class="memTemplParams" colspan="2"><a id="a4f63ffeddd3445b411da4c1f1a58384b"></a>
+template&lt;typename T &gt; </td></tr>
+<tr class="memitem:a4f63ffeddd3445b411da4c1f1a58384b"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="_pcap_filter_8h.html#a4f63ffeddd3445b411da4c1f1a58384b">pcpp::internal::IsFilter</a> = std::is_base_of&lt; GeneralFilter, std::decay_t&lt; T &gt; &gt;</td></tr>
+<tr class="memdesc:a4f63ffeddd3445b411da4c1f1a58384b"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if T, after removing references and cv-qualifiers, is derived from <a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a>. <br /></td></tr>
+<tr class="separator:a4f63ffeddd3445b411da4c1f1a58384b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0856fafa2c4e0247b1af838a1c969517"><td class="memTemplParams" colspan="2"><a id="a0856fafa2c4e0247b1af838a1c969517"></a>
+template&lt;bool... Bs&gt; </td></tr>
+<tr class="memitem:a0856fafa2c4e0247b1af838a1c969517"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="_pcap_filter_8h.html#a0856fafa2c4e0247b1af838a1c969517">pcpp::internal::AllTrue</a> = std::is_same&lt; BoolPack&lt; true, Bs... &gt;, BoolPack&lt; Bs..., true &gt; &gt;</td></tr>
+<tr class="memdesc:a0856fafa2c4e0247b1af838a1c969517"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if all the given booleans are true (C++14 replacement for a C++17 fold expression) <br /></td></tr>
+<tr class="separator:a0856fafa2c4e0247b1af838a1c969517"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66c25e675cc75a5440b91c24075b1c00"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:a66c25e675cc75a5440b91c24075b1c00"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="_pcap_filter_8h.html#a66c25e675cc75a5440b91c24075b1c00">pcpp::internal::IsNonNotFilter</a> = std::integral_constant&lt; bool, IsFilter&lt; T &gt;::value &amp;&amp;!std::is_base_of&lt; NotFilter, std::decay_t&lt; T &gt; &gt;::value &gt;</td></tr>
+<tr class="separator:a66c25e675cc75a5440b91c24075b1c00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53fa63554afb27f7836ae4757eb31ffe"><td class="memTemplParams" colspan="2"><a id="a53fa63554afb27f7836ae4757eb31ffe"></a>
+template&lt;typename TFilter &gt; </td></tr>
+<tr class="memitem:a53fa63554afb27f7836ae4757eb31ffe"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="_pcap_filter_8h.html#a53fa63554afb27f7836ae4757eb31ffe">pcpp::internal::EnableIfNonNotFilter</a> = std::enable_if_t&lt; IsNonNotFilter&lt; TFilter &gt;::value &gt;</td></tr>
+<tr class="memdesc:a53fa63554afb27f7836ae4757eb31ffe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables a function template only if TFilter is a filter type other than <a class="el" href="classpcpp_1_1_not_filter.html">NotFilter</a>. <br /></td></tr>
+<tr class="separator:a53fa63554afb27f7836ae4757eb31ffe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd2627fe43fd578ac358d55dc7f749df"><td class="memTemplParams" colspan="2"><a id="abd2627fe43fd578ac358d55dc7f749df"></a>
+template&lt;typename... TFilters&gt; </td></tr>
+<tr class="memitem:abd2627fe43fd578ac358d55dc7f749df"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="_pcap_filter_8h.html#abd2627fe43fd578ac358d55dc7f749df">pcpp::internal::IsFilterList</a> = std::integral_constant&lt; bool,(sizeof...(TFilters) &gt; 0) &amp;&amp;AllTrue&lt; IsFilter&lt; TFilters &gt;::value... &gt;::value &gt;</td></tr>
+<tr class="memdesc:abd2627fe43fd578ac358d55dc7f749df"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if TFilters is a non-empty list of filter types. <br /></td></tr>
+<tr class="separator:abd2627fe43fd578ac358d55dc7f749df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa614923050dfb3822ab3895356d89274"><td class="memTemplParams" colspan="2">template&lt;typename... TFilters&gt; </td></tr>
+<tr class="memitem:aa614923050dfb3822ab3895356d89274"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="_pcap_filter_8h.html#aa614923050dfb3822ab3895356d89274">pcpp::internal::IsConstructibleFilterList</a> = std::integral_constant&lt; bool, IsFilterList&lt; TFilters... &gt;::value &amp;&amp;!IsSingleComposite&lt; TFilters... &gt;::value &gt;</td></tr>
+<tr class="separator:aa614923050dfb3822ab3895356d89274"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff1415931f6bb7c31bc1391e480176c2"><td class="memTemplParams" colspan="2"><a id="aff1415931f6bb7c31bc1391e480176c2"></a>
+template&lt;typename TFilter &gt; </td></tr>
+<tr class="memitem:aff1415931f6bb7c31bc1391e480176c2"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="_pcap_filter_8h.html#aff1415931f6bb7c31bc1391e480176c2">pcpp::internal::EnableIfFilter</a> = std::enable_if_t&lt; IsFilter&lt; TFilter &gt;::value &gt;</td></tr>
+<tr class="memdesc:aff1415931f6bb7c31bc1391e480176c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables a function template only if TFilter is a filter type. <br /></td></tr>
+<tr class="separator:aff1415931f6bb7c31bc1391e480176c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a663fc7912134dc96521e2670271f7d98"><td class="memTemplParams" colspan="2"><a id="a663fc7912134dc96521e2670271f7d98"></a>
+template&lt;typename... TFilters&gt; </td></tr>
+<tr class="memitem:a663fc7912134dc96521e2670271f7d98"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="_pcap_filter_8h.html#a663fc7912134dc96521e2670271f7d98">pcpp::internal::EnableIfFilterList</a> = std::enable_if_t&lt; IsFilterList&lt; TFilters... &gt;::value &gt;</td></tr>
+<tr class="memdesc:a663fc7912134dc96521e2670271f7d98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables a function template only if TFilters is a list of filter types (see IsFilterList) <br /></td></tr>
+<tr class="separator:a663fc7912134dc96521e2670271f7d98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2640bc67c0f9d8cf92a6f9de79864bda"><td class="memTemplParams" colspan="2">template&lt;typename... TFilters&gt; </td></tr>
+<tr class="memitem:a2640bc67c0f9d8cf92a6f9de79864bda"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="_pcap_filter_8h.html#a2640bc67c0f9d8cf92a6f9de79864bda">pcpp::internal::EnableIfConstructibleFilterList</a> = std::enable_if_t&lt; IsConstructibleFilterList&lt; TFilters... &gt;::value &gt;</td></tr>
+<tr class="separator:a2640bc67c0f9d8cf92a6f9de79864bda"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a32759b78f540d917ac9e24b8559ea463"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a32759b78f540d917ac9e24b8559ea463">pcpp::AndFilter</a> = CompositeLogicFilter&lt; CompositeLogicFilterOp::AND &gt;</td></tr>
 <tr class="separator:a32759b78f540d917ac9e24b8559ea463"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad80d920337291d98e1eac2c990b0ad16"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#ad80d920337291d98e1eac2c990b0ad16">pcpp::OrFilter</a> = CompositeLogicFilter&lt; CompositeLogicFilterOp::OR &gt;</td></tr>
@@ -200,7 +248,59 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Most packet capture engines contain packet filtering capabilities. In order to set the filters there should be a known syntax user can use. The most popular syntax is Berkeley Packet Filter (BPF) - see more in here: <a href="http://en.wikipedia.org/wiki/Berkeley_Packet_Filter">http://en.wikipedia.org/wiki/Berkeley_Packet_Filter</a>. Detailed explanation of the syntax can be found here: <a href="http://www.tcpdump.org/manpages/pcap-filter.7.html">http://www.tcpdump.org/manpages/pcap-filter.7.html</a>.</p>
 <p>The problem with BPF is that, for my opinion, the syntax is too complicated and too poorly documented. In addition the BPF filter compilers may output syntax errors that are hard to understand. My experience with BPF was not good, so I decided to make the filters mechanism more structured, easier to understand and less error-prone by creating classes that represent filters. Each possible filter phrase is represented by a class. The filter, at the end, is that class. For example: the filter "src net 1.1.1.1" will be represented by IPFilter instance; "dst port 80" will be represented by PortFilter, and so on. So what about complex filters that involve "and", "or"? There are also 2 classes: AndFilter and OrFilter that can store more filters (in a composite idea) and connect them by "and" or "or". For example: "src host 1.1.1.1 and dst port 80" will be represented by an AndFilter that holds IPFilter and PortFilter inside it </p>
-</div><h2 class="groupheader">Function Documentation</h2>
+</div><h2 class="groupheader">Typedef Documentation</h2>
+<a id="a2640bc67c0f9d8cf92a6f9de79864bda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2640bc67c0f9d8cf92a6f9de79864bda">&#9670;&nbsp;</a></span>EnableIfConstructibleFilterList</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... TFilters&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="_pcap_filter_8h.html#a2640bc67c0f9d8cf92a6f9de79864bda">pcpp::internal::EnableIfConstructibleFilterList</a> = typedef std::enable_if_t&lt;IsConstructibleFilterList&lt;TFilters...&gt;::value&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Enables a function template only if TFilters is a list of filter types that CompositeFilter can be constructed from (see IsConstructibleFilterList) </p>
+
+</div>
+</div>
+<a id="aa614923050dfb3822ab3895356d89274"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa614923050dfb3822ab3895356d89274">&#9670;&nbsp;</a></span>IsConstructibleFilterList</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... TFilters&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="_pcap_filter_8h.html#aa614923050dfb3822ab3895356d89274">pcpp::internal::IsConstructibleFilterList</a> = typedef std::integral_constant&lt;bool, IsFilterList&lt;TFilters...&gt;::value &amp;&amp; !IsSingleComposite&lt;TFilters...&gt;::value&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>True if TFilters is a non-empty list of filter types, excluding a single CompositeFilter (the copy/move case). Excluding a single CompositeFilter is necessary to avoid copy constructor hijacking. </p>
+
+</div>
+</div>
+<a id="a66c25e675cc75a5440b91c24075b1c00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66c25e675cc75a5440b91c24075b1c00">&#9670;&nbsp;</a></span>IsNonNotFilter</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="_pcap_filter_8h.html#a66c25e675cc75a5440b91c24075b1c00">pcpp::internal::IsNonNotFilter</a> = typedef std::integral_constant&lt;bool, IsFilter&lt;T&gt;::value &amp;&amp; !std::is_base_of&lt;NotFilter, std::decay_t&lt;T&gt; &gt;::value&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>True if T is a filter type that is not a NotFilter. Used to stop NotFilter's by-value constructor from hijacking its copy/move constructor. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Function Documentation</h2>
 <a id="afde4f38619acafdb96187a31c42042c2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afde4f38619acafdb96187a31c42042c2">&#9670;&nbsp;</a></span>getCompositeLogicOpDelimiter()</h2>
 
@@ -235,7 +335,7 @@ template&lt;CompositeLogicFilterOp op&gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_1d5e652a4f74c687a1a254f16a4c3d59.html">Pcap++</a></li><li class="navelem"><a class="el" href="dir_24675e680cc699690f9ab00f0f74b528.html">header</a></li><li class="navelem"><a class="el" href="_pcap_filter_8h.html">PcapFilter.h</a></li>
-    <li class="footer">Generated on Thu Dec 10 2026 09:12:50 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 03:35:37 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

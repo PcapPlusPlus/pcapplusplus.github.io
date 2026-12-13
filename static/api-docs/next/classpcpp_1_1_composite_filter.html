@@ -112,12 +112,23 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a19e005284233d44b1efa81d76b512bc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a95688bbd5b2fbfbcda6d39e6e77f3992"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_filter.html#a95688bbd5b2fbfbcda6d39e6e77f3992">CompositeFilter</a> (const std::vector&lt; <a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a> * &gt; &amp;filters)</td></tr>
 <tr class="separator:a95688bbd5b2fbfbcda6d39e6e77f3992"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d37ab61f84a03a1724e4ea601c7cc2e"><td class="memTemplParams" colspan="2">template&lt;typename... TFilters, typename  = internal::EnableIfConstructibleFilterList&lt;TFilters...&gt;&gt; </td></tr>
+<tr class="memitem:a5d37ab61f84a03a1724e4ea601c7cc2e"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_filter.html#a5d37ab61f84a03a1724e4ea601c7cc2e">CompositeFilter</a> (TFilters &amp;&amp;... filters)</td></tr>
+<tr class="separator:a5d37ab61f84a03a1724e4ea601c7cc2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a87e762b7d74844350e39ae625853e729"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_filter.html#a87e762b7d74844350e39ae625853e729">addFilter</a> (<a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a> *filter)</td></tr>
 <tr class="separator:a87e762b7d74844350e39ae625853e729"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa875d7d512086ae918cd184c23422b3c"><td class="memTemplParams" colspan="2">template&lt;typename TFilter , typename  = internal::EnableIfFilter&lt;TFilter&gt;&gt; </td></tr>
+<tr class="memitem:aa875d7d512086ae918cd184c23422b3c"><td class="memTemplItemLeft" align="right" valign="top">const <a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a> *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_filter.html#aa875d7d512086ae918cd184c23422b3c">addFilter</a> (TFilter &amp;&amp;filter)</td></tr>
+<tr class="separator:aa875d7d512086ae918cd184c23422b3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a599bc7676adb522308816ea4896ef781"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_filter.html#a599bc7676adb522308816ea4896ef781">removeFilter</a> (<a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a> *filter)</td></tr>
 <tr class="separator:a599bc7676adb522308816ea4896ef781"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a62d36d3a24dbb13bfb4fdaee74b34086"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_filter.html#a62d36d3a24dbb13bfb4fdaee74b34086">removeFilter</a> (const <a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a> *filter)</td></tr>
+<tr class="separator:a62d36d3a24dbb13bfb4fdaee74b34086"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac134af2670dec4725ae4a25aed36c731"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_filter.html#ac134af2670dec4725ae4a25aed36c731">setFilters</a> (const std::vector&lt; <a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a> * &gt; &amp;filters)</td></tr>
 <tr class="separator:ac134af2670dec4725ae4a25aed36c731"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac1cf3e339782fd148d07c32cf450bc3f"><td class="memTemplParams" colspan="2">template&lt;typename... TFilters, typename  = internal::EnableIfFilterList&lt;TFilters...&gt;&gt; </td></tr>
+<tr class="memitem:ac1cf3e339782fd148d07c32cf450bc3f"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_filter.html#ac1cf3e339782fd148d07c32cf450bc3f">setFilters</a> (TFilters &amp;&amp;... filters)</td></tr>
+<tr class="separator:ac1cf3e339782fd148d07c32cf450bc3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad2725f51fb8294784bd50a91972f9eef"><td class="memItemLeft" align="right" valign="top"><a id="ad2725f51fb8294784bd50a91972f9eef"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_composite_filter.html#ad2725f51fb8294784bd50a91972f9eef">clearAllFilters</a> ()</td></tr>
 <tr class="memdesc:ad2725f51fb8294784bd50a91972f9eef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all filters from the composite filter. <br /></td></tr>
@@ -151,7 +162,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 <p>For deeper understanding of the filter concept please refer to <a class="el" href="_pcap_filter_8h.html">PcapFilter.h</a> </p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a95688bbd5b2fbfbcda6d39e6e77f3992"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a95688bbd5b2fbfbcda6d39e6e77f3992">&#9670;&nbsp;</a></span>CompositeFilter()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a95688bbd5b2fbfbcda6d39e6e77f3992">&#9670;&nbsp;</a></span>CompositeFilter() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -173,18 +184,60 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A constructor that gets a list of pointers to filters and creates one filter from all filters </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Constructs a composite filter from a list of pointers to filters without taking ownership of them </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">filters</td><td>The list of pointers to filters </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">filters</td><td>The filters to set. The composite keeps a reference to each entry in <code>filters</code> itself rather than a copy, so the caller must keep those objects alive for as long as the composite may use them. </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000031">Deprecated:</a></b></dt><dd>Use the <a class="el" href="classpcpp_1_1_composite_filter.html#a5d37ab61f84a03a1724e4ea601c7cc2e">CompositeFilter(TFilters&amp;&amp;... filters)</a> overload. This one does not take ownership. </dd></dl>
+
+</div>
+</div>
+<a id="a5d37ab61f84a03a1724e4ea601c7cc2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d37ab61f84a03a1724e4ea601c7cc2e">&#9670;&nbsp;</a></span>CompositeFilter() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... TFilters, typename  = internal::EnableIfConstructibleFilterList&lt;TFilters...&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">pcpp::CompositeFilter::CompositeFilter </td>
+          <td>(</td>
+          <td class="paramtype">TFilters &amp;&amp;...&#160;</td>
+          <td class="paramname"><em>filters</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Constructs a composite filter from one or more filter objects. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">TFilters</td><td>The types of the filters to add. Each type, after removing references and cv-qualifiers, must be derived from <a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a>. The concrete type must be copy/move constructible and non-abstract. At least one filter must be provided. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">filters</td><td>The filters to add. Each one is copied (lvalues) or moved (rvalues) into an instance owned by this composite, so the originals do not need to outlive it. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>Construction from a single composite filter is disallowed. </dd></dl>
 
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
 <a id="a87e762b7d74844350e39ae625853e729"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a87e762b7d74844350e39ae625853e729">&#9670;&nbsp;</a></span>addFilter()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a87e762b7d74844350e39ae625853e729">&#9670;&nbsp;</a></span>addFilter() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -206,17 +259,91 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Add filter to the composite filter </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Add filter to the composite filter without taking ownership The composite keeps a reference to <code>filter</code> itself rather than a copy, so the caller must keep the object alive for as long as the composite may use it. To remove it later, pass the same pointer to <a class="el" href="classpcpp_1_1_composite_filter.html#a599bc7676adb522308816ea4896ef781">removeFilter()</a>. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">filter</td><td>The filter to add </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000032">Deprecated:</a></b></dt><dd>Use the <a class="el" href="classpcpp_1_1_composite_filter.html#aa875d7d512086ae918cd184c23422b3c">addFilter(TFilter&amp;&amp; filter)</a> overload. This one does not take ownership. </dd></dl>
+
+</div>
+</div>
+<a id="aa875d7d512086ae918cd184c23422b3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa875d7d512086ae918cd184c23422b3c">&#9670;&nbsp;</a></span>addFilter() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename TFilter , typename  = internal::EnableIfFilter&lt;TFilter&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a>* pcpp::CompositeFilter::addFilter </td>
+          <td>(</td>
+          <td class="paramtype">TFilter &amp;&amp;&#160;</td>
+          <td class="paramname"><em>filter</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Add filter to the composite filter </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">TFilter</td><td>The type of the filter to add. This type, after removing references and cv-qualifiers, must be derived from <a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a>. The concrete type must be copy/move constructible and non-abstract. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">filter</td><td>The filter to add. It is copied (lvalue) or moved (rvalue) into an instance owned by the composite, so the original do not need to outlive it. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A pointer to the filter instance stored inside this composite. It remains valid until that filter is removed (via <a class="el" href="classpcpp_1_1_composite_filter.html#a599bc7676adb522308816ea4896ef781">removeFilter()</a>, <a class="el" href="classpcpp_1_1_composite_filter.html#ac134af2670dec4725ae4a25aed36c731">setFilters()</a>, or similar) or the composite is destroyed. Do not delete it. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>The returned pointer identifies the stored copy, not the object you passed in. To remove this filter later, pass the returned pointer to <a class="el" href="classpcpp_1_1_composite_filter.html#a599bc7676adb522308816ea4896ef781">removeFilter()</a>. Passing the address of the original object (for example <code>removeFilter(&amp;myFilter)</code>) will not match anything, because the composite holds a different object. </dd></dl>
+
+</div>
+</div>
+<a id="a62d36d3a24dbb13bfb4fdaee74b34086"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62d36d3a24dbb13bfb4fdaee74b34086">&#9670;&nbsp;</a></span>removeFilter() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool pcpp::CompositeFilter::removeFilter </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a> *&#160;</td>
+          <td class="paramname"><em>filter</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Removes the first matching filter from the composite filter Filters are matched by identity (address), not by value. The pointer must be one of:</p><ul>
+<li>a pointer returned by <a class="el" href="classpcpp_1_1_composite_filter.html#aa875d7d512086ae918cd184c23422b3c">addFilter(TFilter&amp;&amp;)</a>, which identifies a filter stored by this composite, or</li>
+<li>the same raw pointer that was previously passed to <a class="el" href="classpcpp_1_1_composite_filter.html#a87e762b7d74844350e39ae625853e729">addFilter(GeneralFilter*)</a>, which is stored non-owning.</li>
+</ul>
+<p>Passing the address of an object that was added by value will not match, because the composite stores a copy at a different address. Only direct children are searched; nested composites are not searched recursively.</p>
+<dl class="section warning"><dt>Warning</dt><dd>Removing a filter that the composite owns destroys it, so any pointer to it obtained earlier from <a class="el" href="classpcpp_1_1_composite_filter.html#a87e762b7d74844350e39ae625853e729">addFilter()</a> becomes dangling. </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">filter</td><td>The filter to remove </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>True if a filter was found and removed, false otherwise. </dd></dl>
 
 </div>
 </div>
 <a id="a599bc7676adb522308816ea4896ef781"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a599bc7676adb522308816ea4896ef781">&#9670;&nbsp;</a></span>removeFilter()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a599bc7676adb522308816ea4896ef781">&#9670;&nbsp;</a></span>removeFilter() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -230,17 +357,24 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Removes the first matching filter from the composite filter </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Removes the first matching filter from the composite filter Filters are matched by identity (address), not by value. The pointer must be one of:</p><ul>
+<li>a pointer returned by <a class="el" href="classpcpp_1_1_composite_filter.html#aa875d7d512086ae918cd184c23422b3c">addFilter(TFilter&amp;&amp;)</a>, which identifies a filter stored by this composite, or</li>
+<li>the same raw pointer that was previously passed to <a class="el" href="classpcpp_1_1_composite_filter.html#a87e762b7d74844350e39ae625853e729">addFilter(GeneralFilter*)</a>, which is stored non-owning.</li>
+</ul>
+<p>Passing the address of an object that was added by value will not match, because the composite stores a copy at a different address. Only direct children are searched; nested composites are not searched recursively.</p>
+<dl class="section warning"><dt>Warning</dt><dd>Removing a filter that the composite owns destroys it, so any pointer to it obtained earlier from <a class="el" href="classpcpp_1_1_composite_filter.html#a87e762b7d74844350e39ae625853e729">addFilter()</a> becomes dangling. </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">filter</td><td>The filter to remove </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000033">Deprecated:</a></b></dt><dd>Use the <a class="el" href="classpcpp_1_1_composite_filter.html#a62d36d3a24dbb13bfb4fdaee74b34086">removeFilter(const GeneralFilter*)</a> overload </dd></dl>
 
 </div>
 </div>
 <a id="ac134af2670dec4725ae4a25aed36c731"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac134af2670dec4725ae4a25aed36c731">&#9670;&nbsp;</a></span>setFilters()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac134af2670dec4725ae4a25aed36c731">&#9670;&nbsp;</a></span>setFilters() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254,9 +388,50 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Remove the current filters and set new ones </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Remove the current filters and set new ones without taking ownership </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">filters</td><td>The new filters to set. The previous ones will be removed </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">filters</td><td>The new filters to set. The previous ones will be removed. The composite keeps a reference to each entry in <code>filters</code> itself rather than a copy, so the caller must keep those objects alive for as long as the composite may use them. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000034">Deprecated:</a></b></dt><dd>Use the <a class="el" href="classpcpp_1_1_composite_filter.html#ac1cf3e339782fd148d07c32cf450bc3f">setFilters(TFilters&amp;&amp;... filters)</a> overload. This one does not take ownership. </dd></dl>
+
+</div>
+</div>
+<a id="ac1cf3e339782fd148d07c32cf450bc3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac1cf3e339782fd148d07c32cf450bc3f">&#9670;&nbsp;</a></span>setFilters() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename... TFilters, typename  = internal::EnableIfFilterList&lt;TFilters...&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::CompositeFilter::setFilters </td>
+          <td>(</td>
+          <td class="paramtype">TFilters &amp;&amp;...&#160;</td>
+          <td class="paramname"><em>filters</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Remove the current filters and set new ones </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">TFilters</td><td>The types of the filters to add. Each type, after removing references and cv-qualifiers, must be derived from <a class="el" href="classpcpp_1_1_general_filter.html">GeneralFilter</a>. The concrete type must be copy/move constructible and non-abstract. At least one filter must be provided. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">filters</td><td>The new filters to set. The previous ones will be removed. Each one is copied (lvalues) or moved (rvalues) into an instance owned by this composite, so the originals do not need to outlive it. </td></tr>
   </table>
   </dd>
 </dl>
@@ -269,7 +444,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_composite_filter.html">CompositeFilter</a></li>
-    <li class="footer">Generated on Thu Dec 10 2026 09:12:52 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 03:35:39 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>
