@@ -1,5 +1,6 @@
 var NAVTREEINDEX28 =
 {
+"functions_h.html":[4,3,0,7],
 "functions_i.html":[4,3,0,8],
 "functions_j.html":[4,3,0,9],
 "functions_k.html":[4,3,0,10],
@@ -16,8 +17,8 @@ var NAVTREEINDEX28 =
 "functions_type.html":[4,3,3],
 "functions_u.html":[4,3,0,20],
 "functions_v.html":[4,3,0,21],
-"functions_vars.html":[4,3,2],
 "functions_vars.html":[4,3,2,0],
+"functions_vars.html":[4,3,2],
 "functions_vars_b.html":[4,3,2,1],
 "functions_vars_c.html":[4,3,2,2],
 "functions_vars_d.html":[4,3,2,3],
@@ -46,10 +47,10 @@ var NAVTREEINDEX28 =
 "functions_y.html":[4,3,0,24],
 "functions_z.html":[4,3,0,25],
 "functions_~.html":[4,3,0,26],
-"globals.html":[5,1,0],
 "globals.html":[5,1,0,0],
-"globals_defs.html":[5,1,2,0],
+"globals.html":[5,1,0],
 "globals_defs.html":[5,1,2],
+"globals_defs.html":[5,1,2,0],
 "globals_func.html":[5,1,1],
 "globals_p.html":[5,1,0,1],
 "group___protocol_types.html":[2,0],
@@ -140,8 +141,8 @@ var NAVTREEINDEX28 =
 "index.html#api_reference_sec":[0,1],
 "index.html#intro_sec":[0,0],
 "modules.html":[2],
-"namespacemembers.html":[3,0,0],
 "namespacemembers.html":[3,0],
+"namespacemembers.html":[3,0,0],
 "namespacemembers_b.html":[3,0,1],
 "namespacemembers_c.html":[3,0,2],
 "namespacemembers_d.html":[3,0,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX28 =
 "structpcpp_1_1_connection_data.html#a5747f1d8a060ec528720d051431a0aa5":[4,0,0,352,10],
 "structpcpp_1_1_connection_data.html#a765cdc07ca96b417c2d31b9b98ea251a":[4,0,0,352,2],
 "structpcpp_1_1_connection_data.html#a78600d10b369aac613306af96090440e":[4,0,0,352,6],
-"structpcpp_1_1_connection_data.html#a93e7eaf0f9955cb083b5884fdbe4c0e5":[4,0,0,352,4],
-"structpcpp_1_1_connection_data.html#a9515866f4c9faa9648cbc192d28eb885":[4,0,0,352,9]
+"structpcpp_1_1_connection_data.html#a93e7eaf0f9955cb083b5884fdbe4c0e5":[4,0,0,352,4]
 };

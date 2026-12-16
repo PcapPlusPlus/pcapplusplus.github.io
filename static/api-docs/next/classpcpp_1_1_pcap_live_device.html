@@ -163,21 +163,37 @@ Public Member Functions</h2></td></tr>
 &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a841eda2bc4582ad8f71e68f140aca064">~PcapLiveDevice</a> () override</td></tr>
 <tr class="memdesc:a841eda2bc4582ad8f71e68f140aca064"><td class="mdescLeft">&#160;</td><td class="mdescRight">A destructor for this class. <br /></td></tr>
 <tr class="separator:a841eda2bc4582ad8f71e68f140aca064"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a76bd1af9e2079c71a790834e2f14baa7"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classpcpp_1_1_pcap_live_device.html#a0e343585711ee4e02d4b9507467135ab">LiveDeviceType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a76bd1af9e2079c71a790834e2f14baa7">getDeviceType</a> () const</td></tr>
+<tr class="memitem:a76bd1af9e2079c71a790834e2f14baa7"><td class="memItemLeft" align="right" valign="top"><a id="a76bd1af9e2079c71a790834e2f14baa7"></a>
+virtual <a class="el" href="classpcpp_1_1_pcap_live_device.html#a0e343585711ee4e02d4b9507467135ab">LiveDeviceType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a76bd1af9e2079c71a790834e2f14baa7">getDeviceType</a> () const</td></tr>
+<tr class="memdesc:a76bd1af9e2079c71a790834e2f14baa7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The type of the device (libPcap, WinPcap/Npcap or a remote device) <br /></td></tr>
 <tr class="separator:a76bd1af9e2079c71a790834e2f14baa7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8b4bf1bc2bed7dfcbadd30ace0bc84bf"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a8b4bf1bc2bed7dfcbadd30ace0bc84bf">getName</a> () const</td></tr>
+<tr class="memitem:a8b4bf1bc2bed7dfcbadd30ace0bc84bf"><td class="memItemLeft" align="right" valign="top"><a id="a8b4bf1bc2bed7dfcbadd30ace0bc84bf"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a8b4bf1bc2bed7dfcbadd30ace0bc84bf">getName</a> () const</td></tr>
+<tr class="memdesc:a8b4bf1bc2bed7dfcbadd30ace0bc84bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">The name of the device (e.g eth0), taken from pcap_if_t-&gt;name. <br /></td></tr>
 <tr class="separator:a8b4bf1bc2bed7dfcbadd30ace0bc84bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a54ee9e8c709de885bdb738844fca76b3"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a54ee9e8c709de885bdb738844fca76b3">getDesc</a> () const</td></tr>
+<tr class="memitem:a54ee9e8c709de885bdb738844fca76b3"><td class="memItemLeft" align="right" valign="top"><a id="a54ee9e8c709de885bdb738844fca76b3"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a54ee9e8c709de885bdb738844fca76b3">getDesc</a> () const</td></tr>
+<tr class="memdesc:a54ee9e8c709de885bdb738844fca76b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">A human-readable description of the device, taken from pcap_if_t-&gt;description. May be empty string in some interfaces. <br /></td></tr>
 <tr class="separator:a54ee9e8c709de885bdb738844fca76b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acafca8ced5f590d537f1aed6fc94fcfe"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#acafca8ced5f590d537f1aed6fc94fcfe">getLoopback</a> () const</td></tr>
+<tr class="memitem:acafca8ced5f590d537f1aed6fc94fcfe"><td class="memItemLeft" align="right" valign="top"><a id="acafca8ced5f590d537f1aed6fc94fcfe"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#acafca8ced5f590d537f1aed6fc94fcfe">getLoopback</a> () const</td></tr>
+<tr class="memdesc:acafca8ced5f590d537f1aed6fc94fcfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if this interface is a loopback interface, false otherwise. <br /></td></tr>
 <tr class="separator:acafca8ced5f590d537f1aed6fc94fcfe"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2eeadb33b0e5097213752a76d1e71ba7"><td class="memItemLeft" align="right" valign="top">virtual uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a2eeadb33b0e5097213752a76d1e71ba7">getMtu</a> () const</td></tr>
+<tr class="memitem:a2eeadb33b0e5097213752a76d1e71ba7"><td class="memItemLeft" align="right" valign="top"><a id="a2eeadb33b0e5097213752a76d1e71ba7"></a>
+virtual uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a2eeadb33b0e5097213752a76d1e71ba7">getMtu</a> () const</td></tr>
+<tr class="memdesc:a2eeadb33b0e5097213752a76d1e71ba7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The device's maximum transmission unit (MTU) in bytes. <br /></td></tr>
 <tr class="separator:a2eeadb33b0e5097213752a76d1e71ba7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab80a7d9e829f0b0a4c7eddeb746a69be"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="namespacepcpp.html#ab3f43dd3ccd8c93acac8b67909be02be">LinkLayerType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#ab80a7d9e829f0b0a4c7eddeb746a69be">getLinkType</a> () const</td></tr>
+<tr class="memitem:ab80a7d9e829f0b0a4c7eddeb746a69be"><td class="memItemLeft" align="right" valign="top"><a id="ab80a7d9e829f0b0a4c7eddeb746a69be"></a>
+virtual <a class="el" href="namespacepcpp.html#ab3f43dd3ccd8c93acac8b67909be02be">LinkLayerType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#ab80a7d9e829f0b0a4c7eddeb746a69be">getLinkType</a> () const</td></tr>
+<tr class="memdesc:ab80a7d9e829f0b0a4c7eddeb746a69be"><td class="mdescLeft">&#160;</td><td class="mdescRight">The device's link layer type. <br /></td></tr>
 <tr class="separator:ab80a7d9e829f0b0a4c7eddeb746a69be"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af2e91ef6742fdcbbf2f41dc35266c99d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#af2e91ef6742fdcbbf2f41dc35266c99d">getIPAddresses</a> () const</td></tr>
+<tr class="memitem:af2e91ef6742fdcbbf2f41dc35266c99d"><td class="memItemLeft" align="right" valign="top"><a id="af2e91ef6742fdcbbf2f41dc35266c99d"></a>
+std::vector&lt; <a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#af2e91ef6742fdcbbf2f41dc35266c99d">getIPAddresses</a> () const</td></tr>
+<tr class="memdesc:af2e91ef6742fdcbbf2f41dc35266c99d"><td class="mdescLeft">&#160;</td><td class="mdescRight">A vector containing all IP addresses defined for this interface. <br /></td></tr>
 <tr class="separator:af2e91ef6742fdcbbf2f41dc35266c99d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4bc13ec8552ffbf5ae2fe281c4d0905b"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a4bc13ec8552ffbf5ae2fe281c4d0905b">getMacAddress</a> () const</td></tr>
+<tr class="memitem:a4bc13ec8552ffbf5ae2fe281c4d0905b"><td class="memItemLeft" align="right" valign="top"><a id="a4bc13ec8552ffbf5ae2fe281c4d0905b"></a>
+virtual <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a4bc13ec8552ffbf5ae2fe281c4d0905b">getMacAddress</a> () const</td></tr>
+<tr class="memdesc:a4bc13ec8552ffbf5ae2fe281c4d0905b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The MAC address for this interface. <br /></td></tr>
 <tr class="separator:a4bc13ec8552ffbf5ae2fe281c4d0905b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9a3915b20de33f61dd40e434688fa63c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_pcap_live_device.html#a9a3915b20de33f61dd40e434688fa63c">getIPv4Address</a> () const</td></tr>
 <tr class="separator:a9a3915b20de33f61dd40e434688fa63c"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -532,60 +548,6 @@ Protected Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a54ee9e8c709de885bdb738844fca76b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a54ee9e8c709de885bdb738844fca76b3">&#9670;&nbsp;</a></span>getDesc()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::string pcpp::PcapLiveDevice::getDesc </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>A human-readable description of the device, taken from pcap_if_t-&gt;description. May be empty string in some interfaces </dd></dl>
-
-</div>
-</div>
-<a id="a76bd1af9e2079c71a790834e2f14baa7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a76bd1af9e2079c71a790834e2f14baa7">&#9670;&nbsp;</a></span>getDeviceType()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual <a class="el" href="classpcpp_1_1_pcap_live_device.html#a0e343585711ee4e02d4b9507467135ab">LiveDeviceType</a> pcpp::PcapLiveDevice::getDeviceType </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The type of the device (libPcap, WinPcap/Npcap or a remote device) </dd></dl>
-
-<p>Reimplemented in <a class="el" href="classpcpp_1_1_win_pcap_live_device.html#aa447e59136942fd86f21933b85d901a3">pcpp::WinPcapLiveDevice</a>, and <a class="el" href="classpcpp_1_1_pcap_remote_device.html#acec79d2c4dd6842632485fa6d9fd78aa">pcpp::PcapRemoteDevice</a>.</p>
-
-</div>
-</div>
 <a id="a6b173d2702c2e33c05eec8f5676affd8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6b173d2702c2e33c05eec8f5676affd8">&#9670;&nbsp;</a></span>getDnsServers()</h2>
 
@@ -601,32 +563,6 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>A list of all DNS servers defined for this machine. If this list is empty it means no DNS servers were defined or they couldn't be extracted from some reason. This list is created in <a class="el" href="classpcpp_1_1_pcap_live_device_list.html">PcapLiveDeviceList</a> class and can be also retrieved from there. This method exists for convenience - so it'll be possible to get this list from <a class="el" href="classpcpp_1_1_pcap_live_device.html">PcapLiveDevice</a> as well </dd></dl>
-
-</div>
-</div>
-<a id="af2e91ef6742fdcbbf2f41dc35266c99d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af2e91ef6742fdcbbf2f41dc35266c99d">&#9670;&nbsp;</a></span>getIPAddresses()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a>&gt; pcpp::PcapLiveDevice::getIPAddresses </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>A vector containing all IP addresses defined for this interface. </dd></dl>
 
 </div>
 </div>
@@ -663,140 +599,6 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd>The IPv6 address for this interface. If multiple IPv6 addresses are defined for this interface, the first will be picked. If no IPv6 addresses are defined, a zeroed IPv6 address (<a class="el" href="classpcpp_1_1_i_pv6_address.html#a4a55ced93d845d18f36b01805811c93d">IPv6Address::Zero</a>) will be returned </dd></dl>
-
-</div>
-</div>
-<a id="ab80a7d9e829f0b0a4c7eddeb746a69be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab80a7d9e829f0b0a4c7eddeb746a69be">&#9670;&nbsp;</a></span>getLinkType()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual <a class="el" href="namespacepcpp.html#ab3f43dd3ccd8c93acac8b67909be02be">LinkLayerType</a> pcpp::PcapLiveDevice::getLinkType </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The device's link layer type </dd></dl>
-
-</div>
-</div>
-<a id="acafca8ced5f590d537f1aed6fc94fcfe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acafca8ced5f590d537f1aed6fc94fcfe">&#9670;&nbsp;</a></span>getLoopback()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool pcpp::PcapLiveDevice::getLoopback </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>True if this interface is a loopback interface, false otherwise </dd></dl>
-
-</div>
-</div>
-<a id="a4bc13ec8552ffbf5ae2fe281c4d0905b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4bc13ec8552ffbf5ae2fe281c4d0905b">&#9670;&nbsp;</a></span>getMacAddress()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a> pcpp::PcapLiveDevice::getMacAddress </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The MAC address for this interface </dd></dl>
-
-<p>Reimplemented in <a class="el" href="classpcpp_1_1_pcap_remote_device.html#a84ef0acd04879b3ef4dd0c90fe7d901f">pcpp::PcapRemoteDevice</a>.</p>
-
-</div>
-</div>
-<a id="a2eeadb33b0e5097213752a76d1e71ba7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2eeadb33b0e5097213752a76d1e71ba7">&#9670;&nbsp;</a></span>getMtu()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual uint32_t pcpp::PcapLiveDevice::getMtu </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The device's maximum transmission unit (MTU) in bytes </dd></dl>
-
-<p>Reimplemented in <a class="el" href="classpcpp_1_1_pcap_remote_device.html#a575d0d6348053f6063ac90a156bdfd6d">pcpp::PcapRemoteDevice</a>.</p>
-
-</div>
-</div>
-<a id="a8b4bf1bc2bed7dfcbadd30ace0bc84bf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8b4bf1bc2bed7dfcbadd30ace0bc84bf">&#9670;&nbsp;</a></span>getName()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::string pcpp::PcapLiveDevice::getName </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The name of the device (e.g eth0), taken from pcap_if_t-&gt;name </dd></dl>
 
 </div>
 </div>
@@ -1949,7 +1751,7 @@ Protected Member Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_pcap_live_device.html">PcapLiveDevice</a></li>
-    <li class="footer">Generated on Tue Dec 15 2026 07:51:21 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Wed Dec 16 2026 07:16:13 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

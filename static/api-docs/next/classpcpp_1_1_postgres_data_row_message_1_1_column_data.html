@@ -96,8 +96,8 @@ $(document).ready(function(){initNavTree('classpcpp_1_1_postgres_data_row_messag
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a26397950a791779ce426f8f8efc7ed9c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_postgres_data_row_message_1_1_column_data.html#a26397950a791779ce426f8f8efc7ed9c">ColumnData</a> (const uint8_t *data, size_t dataLen)</td></tr>
-<tr class="separator:a26397950a791779ce426f8f8efc7ed9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2dbe454c5e26bf97a111bee1fc4378e4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_postgres_data_row_message_1_1_column_data.html#a2dbe454c5e26bf97a111bee1fc4378e4">ColumnData</a> (const uint8_t *data, size_t dataLen, bool <a class="el" href="classpcpp_1_1_postgres_data_row_message_1_1_column_data.html#ab30be03c2bf97a770bf9e7f8afb5ad41">isNull</a>=false)</td></tr>
+<tr class="separator:a2dbe454c5e26bf97a111bee1fc4378e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a91efd1f412b96f4abe575dd672335863"><td class="memItemLeft" align="right" valign="top">std::vector&lt; uint8_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_postgres_data_row_message_1_1_column_data.html#a91efd1f412b96f4abe575dd672335863">getData</a> () const</td></tr>
 <tr class="separator:a91efd1f412b96f4abe575dd672335863"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a53c9f009dfae5fe0aa25af9d3d5d571a"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_postgres_data_row_message_1_1_column_data.html#a53c9f009dfae5fe0aa25af9d3d5d571a">toHexString</a> () const</td></tr>
@@ -110,8 +110,8 @@ Public Member Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Represents raw column data in a PostgreSQL DataRow message </p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a26397950a791779ce426f8f8efc7ed9c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a26397950a791779ce426f8f8efc7ed9c">&#9670;&nbsp;</a></span>ColumnData()</h2>
+<a id="a2dbe454c5e26bf97a111bee1fc4378e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2dbe454c5e26bf97a111bee1fc4378e4">&#9670;&nbsp;</a></span>ColumnData()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -129,7 +129,13 @@ Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">size_t&#160;</td>
-          <td class="paramname"><em>dataLen</em>&#160;</td>
+          <td class="paramname"><em>dataLen</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>isNull</em> = <code>false</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -147,6 +153,7 @@ Public Member Functions</h2></td></tr>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>A pointer to the raw column data </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">dataLen</td><td>Size of the data in bytes </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">isNull</td><td>Whether the value is SQL NULL </td></tr>
   </table>
   </dd>
 </dl>
@@ -202,7 +209,7 @@ Public Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>True if the column value is NULL </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>True if the column value is SQL NULL </dd></dl>
 
 </div>
 </div>
@@ -238,7 +245,7 @@ Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The column data as a UTF-8 string (empty if conversion fails) </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The column data as a string (empty for NULL or zero-length values) </dd></dl>
 
 </div>
 </div>
@@ -248,7 +255,7 @@ Public Member Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_postgres_data_row_message.html">PostgresDataRowMessage</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_postgres_data_row_message_1_1_column_data.html">ColumnData</a></li>
-    <li class="footer">Generated on Tue Dec 15 2026 07:51:21 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Wed Dec 16 2026 07:16:12 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

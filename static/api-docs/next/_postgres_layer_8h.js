@@ -11,5 +11,17 @@ var _postgres_layer_8h =
     [ "ColumnData", "classpcpp_1_1_postgres_data_row_message_1_1_column_data.html", "classpcpp_1_1_postgres_data_row_message_1_1_column_data" ],
     [ "PostgresErrorResponseMessage", "classpcpp_1_1_postgres_error_response_message.html", "classpcpp_1_1_postgres_error_response_message" ],
     [ "PostgresLayer", "classpcpp_1_1_postgres_layer.html", "classpcpp_1_1_postgres_layer" ],
+    [ "SerializedFields", "structpcpp_1_1_postgres_layer_1_1_serialized_fields.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields" ],
+    [ "MessageFields", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_message_fields.html", null ],
+    [ "ParameterObject", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_parameter_object.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_parameter_object" ],
+    [ "ColumnInfoObject", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_column_info_object.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_column_info_object" ],
+    [ "ColumnDataObject", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_column_data_object.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_column_data_object" ],
+    [ "MessageObject", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_message_object.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_message_object" ],
+    [ "StartupMessageObject", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_startup_message_object.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_startup_message_object" ],
+    [ "ParameterStatusObject", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_parameter_status_object.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_parameter_status_object" ],
+    [ "QueryMessageObject", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_query_message_object.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_query_message_object" ],
+    [ "RowDescriptionObject", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_row_description_object.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_row_description_object" ],
+    [ "DataRowObject", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_data_row_object.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_data_row_object" ],
+    [ "ErrorResponseObject", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_error_response_object.html", "structpcpp_1_1_postgres_layer_1_1_serialized_fields_1_1_error_response_object" ],
     [ "PostgresMessageOrigin", "_postgres_layer_8h.html#a5363bf34c267b6618c93a2e5c435712a", null ]
 ];
