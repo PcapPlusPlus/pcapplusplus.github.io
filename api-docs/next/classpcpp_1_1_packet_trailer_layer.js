@@ -8,5 +8,6 @@ var classpcpp_1_1_packet_trailer_layer =
     [ "getTrailerDataAsHexString", "classpcpp_1_1_packet_trailer_layer.html#ae09baf2e2392c86dd9d97cf33183ce59", null ],
     [ "getTrailerLen", "classpcpp_1_1_packet_trailer_layer.html#a4e9bfd6cb271dca77c21cb3f6e292fe8", null ],
     [ "parseNextLayer", "classpcpp_1_1_packet_trailer_layer.html#a5964605f415cd211664362366632d82d", null ],
+    [ "serializeLayer", "classpcpp_1_1_packet_trailer_layer.html#a13ded63347124251d9cbed413403436c", null ],
     [ "toString", "classpcpp_1_1_packet_trailer_layer.html#a65404678aadf393d024490d9e7352bd1", null ]
 ];

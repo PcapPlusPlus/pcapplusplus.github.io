@@ -1,5 +1,7 @@
 var NAVTREEINDEX31 =
 {
+"structpcpp_1_1_wire_guard_transport_data_layer_1_1_serialized_fields.html":[4,0,0,379,0],
+"structpcpp_1_1_x509_name_1_1_r_d_n.html":[4,0,0,386,0],
 "structpcpp_1_1_x509_name_1_1_r_d_n.html#a1ddecc208a2175484a52c3e2ce9e1f1e":[4,0,0,386,0,1],
 "structpcpp_1_1_x509_name_1_1_r_d_n.html#a3c6f6b54d339bd369633b7097df67ec9":[4,0,0,386,0,3],
 "structpcpp_1_1_x509_name_1_1_r_d_n.html#a4017b04b9717679630d11c293ca8a8ab":[4,0,0,386,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX31 =
 "structpcpp_1_1internal_1_1_i_win_divert_driver_1_1_network_interface.html#af47ff442a5b64348641690e5305eef42":[4,0,0,0,20,0,1],
 "structpcpp_1_1internal_1_1_is_single_composite.html":[4,0,0,0,14],
 "structpcpp_1_1internal_1_1_is_single_composite_3_01_t_01_4.html":[4,0,0,0,15],
-"structpcpp_1_1internal_1_1_layer_allocation_info.html":[4,0,0,0,10],
-"structpcpp_1_1internal_1_1_layer_allocation_info.html#a1647a1f5723eb91d24b8439fd114ac70":[4,0,0,0,10,2],
-"structpcpp_1_1internal_1_1_layer_allocation_info.html#a236a7779d087208615efa726d912b3a6":[4,0,0,0,10,3]
+"structpcpp_1_1internal_1_1_layer_allocation_info.html":[4,0,0,0,10]
 };

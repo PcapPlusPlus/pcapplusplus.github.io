@@ -145,15 +145,21 @@ $(document).ready(function(){initNavTree('_payload_layer_8h_source.html',''); in
 <div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;            <span class="comment">// PayloadLayer is special as it can be empty. So, it&#39;s valid if data is nullptr and dataLen is 0.</span></div>
 <div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;            <span class="keywordflow">return</span> (data == <span class="keyword">nullptr</span>) != (dataLen != 0);  <span class="comment">// XOR</span></div>
 <div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;        };</div>
-<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;    };</div>
-<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;}  <span class="comment">// namespace pcpp</span></div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160; </div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;    <span class="keyword">protected</span>:</div>
+<div class="line"><a name="l00097"></a><span class="lineno"><a class="line" href="classpcpp_1_1_payload_layer.html#a28b87251d3420a52f40daf6fe9b14174">   97</a></span>&#160;        <span class="keywordtype">void</span> <a class="code" href="classpcpp_1_1_payload_layer.html#a28b87251d3420a52f40daf6fe9b14174">serializeLayer</a>(<a class="code" href="classpcpp_1_1_object_scope.html">ObjectScope</a>&amp; serializer)<span class="keyword"> const override</span></div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;<span class="keyword">        </span>{}</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    };</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;}  <span class="comment">// namespace pcpp</span></div>
 <div class="ttc" id="a_layer_8h_html"><div class="ttname"><a href="_layer_8h.html">Layer.h</a></div></div>
 <div class="ttc" id="aclasspcpp_1_1_layer_html"><div class="ttname"><a href="classpcpp_1_1_layer.html">pcpp::Layer</a></div><div class="ttdef"><b>Definition:</b> Layer.h:117</div></div>
+<div class="ttc" id="aclasspcpp_1_1_object_scope_html"><div class="ttname"><a href="classpcpp_1_1_object_scope.html">pcpp::ObjectScope</a></div><div class="ttdef"><b>Definition:</b> Serializers.h:230</div></div>
 <div class="ttc" id="aclasspcpp_1_1_packet_html"><div class="ttname"><a href="classpcpp_1_1_packet.html">pcpp::Packet</a></div><div class="ttdef"><b>Definition:</b> Packet.h:49</div></div>
 <div class="ttc" id="aclasspcpp_1_1_payload_layer_html"><div class="ttname"><a href="classpcpp_1_1_payload_layer.html">pcpp::PayloadLayer</a></div><div class="ttdef"><b>Definition:</b> PayloadLayer.h:14</div></div>
 <div class="ttc" id="aclasspcpp_1_1_payload_layer_html_a0883f46fee516b697d6c44997b6f775a"><div class="ttname"><a href="classpcpp_1_1_payload_layer.html#a0883f46fee516b697d6c44997b6f775a">pcpp::PayloadLayer::getPayload</a></div><div class="ttdeci">uint8_t * getPayload() const</div><div class="ttdef"><b>Definition:</b> PayloadLayer.h:43</div></div>
 <div class="ttc" id="aclasspcpp_1_1_payload_layer_html_a0a336b0a3d5ba1aa4d770d32261067f4"><div class="ttname"><a href="classpcpp_1_1_payload_layer.html#a0a336b0a3d5ba1aa4d770d32261067f4">pcpp::PayloadLayer::getOsiModelLayer</a></div><div class="ttdeci">OsiModelLayer getOsiModelLayer() const override</div><div class="ttdef"><b>Definition:</b> PayloadLayer.h:80</div></div>
 <div class="ttc" id="aclasspcpp_1_1_payload_layer_html_a1a8b02882ddccf4ebf6459331fe7750d"><div class="ttname"><a href="classpcpp_1_1_payload_layer.html#a1a8b02882ddccf4ebf6459331fe7750d">pcpp::PayloadLayer::parseNextLayer</a></div><div class="ttdeci">void parseNextLayer() override</div><div class="ttdoc">Does nothing for this layer (PayloadLayer is always last)</div><div class="ttdef"><b>Definition:</b> PayloadLayer.h:58</div></div>
+<div class="ttc" id="aclasspcpp_1_1_payload_layer_html_a28b87251d3420a52f40daf6fe9b14174"><div class="ttname"><a href="classpcpp_1_1_payload_layer.html#a28b87251d3420a52f40daf6fe9b14174">pcpp::PayloadLayer::serializeLayer</a></div><div class="ttdeci">void serializeLayer(ObjectScope &amp;serializer) const override</div><div class="ttdoc">This layer has no fields to serialize beyond the common fields written by Layer.</div><div class="ttdef"><b>Definition:</b> PayloadLayer.h:97</div></div>
 <div class="ttc" id="aclasspcpp_1_1_payload_layer_html_a3a6a5605ccb387f94fe3c6cad88c099d"><div class="ttname"><a href="classpcpp_1_1_payload_layer.html#a3a6a5605ccb387f94fe3c6cad88c099d">pcpp::PayloadLayer::computeCalculateFields</a></div><div class="ttdeci">void computeCalculateFields() override</div><div class="ttdoc">Does nothing for this layer.</div><div class="ttdef"><b>Definition:</b> PayloadLayer.h:68</div></div>
 <div class="ttc" id="aclasspcpp_1_1_payload_layer_html_a3c34b57a284fe6e3180eb7cc79da9f24"><div class="ttname"><a href="classpcpp_1_1_payload_layer.html#a3c34b57a284fe6e3180eb7cc79da9f24">pcpp::PayloadLayer::PayloadLayer</a></div><div class="ttdeci">PayloadLayer(uint8_t *data, size_t dataLen, Layer *prevLayer, Packet *packet)</div><div class="ttdef"><b>Definition:</b> PayloadLayer.h:21</div></div>
 <div class="ttc" id="aclasspcpp_1_1_payload_layer_html_a3df428d65a506e7ffef4d48113bfcd95"><div class="ttname"><a href="classpcpp_1_1_payload_layer.html#a3df428d65a506e7ffef4d48113bfcd95">pcpp::PayloadLayer::PayloadLayer</a></div><div class="ttdeci">PayloadLayer(const std::string &amp;payloadAsHexStream)</div></div>
@@ -173,7 +179,7 @@ $(document).ready(function(){initNavTree('_payload_layer_8h_source.html',''); in
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_a0102b96c48c4cdcedcedf8f364687c5.html">Packet++</a></li><li class="navelem"><a class="el" href="dir_fe1d50cd56397826e8c67fd39e5ee46e.html">header</a></li><li class="navelem"><a class="el" href="_payload_layer_8h.html">PayloadLayer.h</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 07:17:41 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 06:55:13 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

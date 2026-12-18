@@ -569,7 +569,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. This method should be overridden by derived layers to provide specific serialization logic.</p>
+<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. Every derived layer must implement this method to provide its specific serialization logic.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">serializer</td><td>The object scope serializer to which the layer details should be written. </td></tr>
@@ -577,7 +577,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p>Reimplemented from <a class="el" href="classpcpp_1_1_layer.html#a8392ededd5fe3a5ab1c315e5ed53496f">pcpp::Layer</a>.</p>
+<p>Implements <a class="el" href="classpcpp_1_1_layer.html#a4a2d07d16590d4f107c720d19e0866a0">pcpp::Layer</a>.</p>
 
 <p>Reimplemented in <a class="el" href="classpcpp_1_1_quic_v1_one_rtt_layer.html#a9218b22422aa861fd32e029ef5c09fd5">pcpp::QuicV1OneRttLayer</a>, <a class="el" href="classpcpp_1_1_quic_v1_version_negotiation_layer.html#acd323e7da65790809f7ee1228f754d6b">pcpp::QuicV1VersionNegotiationLayer</a>, <a class="el" href="classpcpp_1_1_quic_v1_retry_layer.html#a8dc7ed82ed7372d0a0e8c14a582587b5">pcpp::QuicV1RetryLayer</a>, <a class="el" href="classpcpp_1_1_quic_v1_initial_layer.html#a6085ac7152846f41294dc20ba644cd3d">pcpp::QuicV1InitialLayer</a>, <a class="el" href="classpcpp_1_1_quic_v1_establishment_layer.html#a598848e3b9b22ba147bbb90e4a6849bc">pcpp::QuicV1EstablishmentLayer</a>, and <a class="el" href="classpcpp_1_1_quic_v1_long_header_layer.html#a7fd08795f7eec2b5988abd7840299748">pcpp::QuicV1LongHeaderLayer</a>.</p>
 
@@ -617,7 +617,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_quic_v1_layer.html">QuicV1Layer</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 07:17:42 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 06:55:14 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

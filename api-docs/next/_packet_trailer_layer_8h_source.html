@@ -135,14 +135,20 @@ $(document).ready(function(){initNavTree('_packet_trailer_layer_8h_source.html',
 <div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;<span class="keyword">        </span>{</div>
 <div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;            <span class="keywordflow">return</span> <a class="code" href="namespacepcpp.html#a69e2ee6a9dc68797612cf8dc38461025a585981311c60726970e4991365720cb2">OsiModelDataLinkLayer</a>;</div>
 <div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;        }</div>
-<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;    };</div>
-<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160; </div>
-<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;}  <span class="comment">// namespace pcpp</span></div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160; </div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;    <span class="keyword">protected</span>:</div>
+<div class="line"><a name="l00087"></a><span class="lineno"><a class="line" href="classpcpp_1_1_packet_trailer_layer.html#a13ded63347124251d9cbed413403436c">   87</a></span>&#160;        <span class="keywordtype">void</span> <a class="code" href="classpcpp_1_1_packet_trailer_layer.html#a13ded63347124251d9cbed413403436c">serializeLayer</a>(<a class="code" href="classpcpp_1_1_object_scope.html">ObjectScope</a>&amp; serializer)<span class="keyword"> const override</span></div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;<span class="keyword">        </span>{}</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    };</div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160; </div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;}  <span class="comment">// namespace pcpp</span></div>
 <div class="ttc" id="a_layer_8h_html"><div class="ttname"><a href="_layer_8h.html">Layer.h</a></div></div>
 <div class="ttc" id="aclasspcpp_1_1_layer_html"><div class="ttname"><a href="classpcpp_1_1_layer.html">pcpp::Layer</a></div><div class="ttdef"><b>Definition:</b> Layer.h:117</div></div>
+<div class="ttc" id="aclasspcpp_1_1_object_scope_html"><div class="ttname"><a href="classpcpp_1_1_object_scope.html">pcpp::ObjectScope</a></div><div class="ttdef"><b>Definition:</b> Serializers.h:230</div></div>
 <div class="ttc" id="aclasspcpp_1_1_packet_html"><div class="ttname"><a href="classpcpp_1_1_packet.html">pcpp::Packet</a></div><div class="ttdef"><b>Definition:</b> Packet.h:49</div></div>
 <div class="ttc" id="aclasspcpp_1_1_packet_trailer_layer_html"><div class="ttname"><a href="classpcpp_1_1_packet_trailer_layer.html">pcpp::PacketTrailerLayer</a></div><div class="ttdef"><b>Definition:</b> PacketTrailerLayer.h:32</div></div>
 <div class="ttc" id="aclasspcpp_1_1_packet_trailer_layer_html_a0d39b2d0e4e0836e0015bb8489855f06"><div class="ttname"><a href="classpcpp_1_1_packet_trailer_layer.html#a0d39b2d0e4e0836e0015bb8489855f06">pcpp::PacketTrailerLayer::getOsiModelLayer</a></div><div class="ttdeci">OsiModelLayer getOsiModelLayer() const override</div><div class="ttdef"><b>Definition:</b> PacketTrailerLayer.h:80</div></div>
+<div class="ttc" id="aclasspcpp_1_1_packet_trailer_layer_html_a13ded63347124251d9cbed413403436c"><div class="ttname"><a href="classpcpp_1_1_packet_trailer_layer.html#a13ded63347124251d9cbed413403436c">pcpp::PacketTrailerLayer::serializeLayer</a></div><div class="ttdeci">void serializeLayer(ObjectScope &amp;serializer) const override</div><div class="ttdoc">This layer has no fields to serialize beyond the common fields written by Layer.</div><div class="ttdef"><b>Definition:</b> PacketTrailerLayer.h:87</div></div>
 <div class="ttc" id="aclasspcpp_1_1_packet_trailer_layer_html_a4e9bfd6cb271dca77c21cb3f6e292fe8"><div class="ttname"><a href="classpcpp_1_1_packet_trailer_layer.html#a4e9bfd6cb271dca77c21cb3f6e292fe8">pcpp::PacketTrailerLayer::getTrailerLen</a></div><div class="ttdeci">size_t getTrailerLen() const</div><div class="ttdef"><b>Definition:</b> PacketTrailerLayer.h:57</div></div>
 <div class="ttc" id="aclasspcpp_1_1_packet_trailer_layer_html_a5964605f415cd211664362366632d82d"><div class="ttname"><a href="classpcpp_1_1_packet_trailer_layer.html#a5964605f415cd211664362366632d82d">pcpp::PacketTrailerLayer::parseNextLayer</a></div><div class="ttdeci">void parseNextLayer() override</div><div class="ttdoc">Does nothing for this layer (PacketTrailerLayer is always last)</div><div class="ttdef"><b>Definition:</b> PacketTrailerLayer.h:65</div></div>
 <div class="ttc" id="aclasspcpp_1_1_packet_trailer_layer_html_a59e7f38f18b64960b9c3ad1ad63a0723"><div class="ttname"><a href="classpcpp_1_1_packet_trailer_layer.html#a59e7f38f18b64960b9c3ad1ad63a0723">pcpp::PacketTrailerLayer::computeCalculateFields</a></div><div class="ttdeci">void computeCalculateFields() override</div><div class="ttdoc">Does nothing for this layer.</div><div class="ttdef"><b>Definition:</b> PacketTrailerLayer.h:75</div></div>
@@ -161,7 +167,7 @@ $(document).ready(function(){initNavTree('_packet_trailer_layer_8h_source.html',
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_a0102b96c48c4cdcedcedf8f364687c5.html">Packet++</a></li><li class="navelem"><a class="el" href="dir_fe1d50cd56397826e8c67fd39e5ee46e.html">header</a></li><li class="navelem"><a class="el" href="_packet_trailer_layer_8h.html">PacketTrailerLayer.h</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 07:17:41 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 06:55:13 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

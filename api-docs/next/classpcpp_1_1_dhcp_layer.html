@@ -500,7 +500,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The client IPv4 address (as extracted from <a class="el" href="structpcpp_1_1dhcp__header.html#a9d8d81e0d19830b1c2f6a46d6a1570ba" title="Client IPv4 address.">dhcp_header::clientIpAddress</a> converted to <a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> object) </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The client IPv4 address (as extracted from <a class="el" href="structpcpp_1_1dhcp__header.html#a9d8d81e0d19830b1c2f6a46d6a1570ba" title="Client IPv4 address.">dhcp_header::clientIpAddress</a> converted to <a class="el" href="classpcpp_1_1_i_pv4_address.html" title="Represents an IPv4 address (of type XXX.XXX.XXX.XXX)">IPv4Address</a> object) </dd></dl>
 
 </div>
 </div>
@@ -570,7 +570,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>Gateway IPv4 address (as extracted from <a class="el" href="structpcpp_1_1dhcp__header.html#ade1ca44a5ac2e3dcbe6474100504c6c7" title="Gateway IPv4 address.">dhcp_header::gatewayIpAddress</a> converted to <a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> object) </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Gateway IPv4 address (as extracted from <a class="el" href="structpcpp_1_1dhcp__header.html#ade1ca44a5ac2e3dcbe6474100504c6c7" title="Gateway IPv4 address.">dhcp_header::gatewayIpAddress</a> converted to <a class="el" href="classpcpp_1_1_i_pv4_address.html" title="Represents an IPv4 address (of type XXX.XXX.XXX.XXX)">IPv4Address</a> object) </dd></dl>
 
 </div>
 </div>
@@ -764,7 +764,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The server IPv4 address (as extracted from <a class="el" href="structpcpp_1_1dhcp__header.html#ade1684e6b6b9f3f56ab9d021115b6fd2" title="Server IPv4 address.">dhcp_header::serverIpAddress</a> converted to <a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> object) </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The server IPv4 address (as extracted from <a class="el" href="structpcpp_1_1dhcp__header.html#ade1684e6b6b9f3f56ab9d021115b6fd2" title="Server IPv4 address.">dhcp_header::serverIpAddress</a> converted to <a class="el" href="classpcpp_1_1_i_pv4_address.html" title="Represents an IPv4 address (of type XXX.XXX.XXX.XXX)">IPv4Address</a> object) </dd></dl>
 
 </div>
 </div>
@@ -790,7 +790,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>Your IPv4 address (as extracted from <a class="el" href="structpcpp_1_1dhcp__header.html#a703af808aeef6a0fa2ad317d52df98f0" title="Your IPv4 address.">dhcp_header::yourIpAddress</a> converted to <a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> object) </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Your IPv4 address (as extracted from <a class="el" href="structpcpp_1_1dhcp__header.html#a703af808aeef6a0fa2ad317d52df98f0" title="Your IPv4 address.">dhcp_header::yourIpAddress</a> converted to <a class="el" href="classpcpp_1_1_i_pv4_address.html" title="Represents an IPv4 address (of type XXX.XXX.XXX.XXX)">IPv4Address</a> object) </dd></dl>
 
 </div>
 </div>
@@ -904,7 +904,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. This method should be overridden by derived layers to provide specific serialization logic.</p>
+<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. Every derived layer must implement this method to provide its specific serialization logic.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">serializer</td><td>The object scope serializer to which the layer details should be written. </td></tr>
@@ -912,7 +912,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p>Reimplemented from <a class="el" href="classpcpp_1_1_layer.html#a8392ededd5fe3a5ab1c315e5ed53496f">pcpp::Layer</a>.</p>
+<p>Implements <a class="el" href="classpcpp_1_1_layer.html#a4a2d07d16590d4f107c720d19e0866a0">pcpp::Layer</a>.</p>
 
 </div>
 </div>
@@ -1127,7 +1127,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_dhcp_layer.html">DhcpLayer</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 07:17:41 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 06:55:13 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>
