@@ -26,7 +26,7 @@ var classpcpp_1_1_layer =
     [ "isMemberOfProtocolFamily", "classpcpp_1_1_layer.html#a73339cf991e01301a34ec602ba9ec7d9", null ],
     [ "parseNextLayer", "classpcpp_1_1_layer.html#a6a8410015168a7fa42a7d71ac5b86673", null ],
     [ "serialize", "classpcpp_1_1_layer.html#a7b1ae47c27266a4540656f1bfe53aadc", null ],
-    [ "serializeLayer", "classpcpp_1_1_layer.html#a8392ededd5fe3a5ab1c315e5ed53496f", null ],
+    [ "serializeLayer", "classpcpp_1_1_layer.html#a4a2d07d16590d4f107c720d19e0866a0", null ],
     [ "toString", "classpcpp_1_1_layer.html#a1d07ea14d02b4a5cb383f89b3f40ed63", null ],
     [ "tryConstructNextLayer", "classpcpp_1_1_layer.html#ad462a78cb5312d473bdf851355ea6baa", null ],
     [ "tryConstructNextLayer", "classpcpp_1_1_layer.html#af6dea5accfe24c976a44ffccc953deed", null ],

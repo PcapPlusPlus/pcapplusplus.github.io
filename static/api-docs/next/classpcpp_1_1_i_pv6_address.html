@@ -94,40 +94,57 @@ $(document).ready(function(){initNavTree('classpcpp_1_1_i_pv6_address.html','');
 </div><!--header-->
 <div class="contents">
 
+<p>Represents an IPv6 address (of type xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx).  
+ <a href="classpcpp_1_1_i_pv6_address.html#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="_ip_address_8h_source.html">IpAddress.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:addbd49b493c2e31988023127ec4a7770"><td class="memItemLeft" align="right" valign="top"><a id="addbd49b493c2e31988023127ec4a7770"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#addbd49b493c2e31988023127ec4a7770">IPv6Address</a> ()=default</td></tr>
-<tr class="memdesc:addbd49b493c2e31988023127ec4a7770"><td class="mdescLeft">&#160;</td><td class="mdescRight">A default constructor that creates an instance of the class with the zero-initialized address. <br /></td></tr>
+<tr class="memdesc:addbd49b493c2e31988023127ec4a7770"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an instance of the class with the zero-initialized address. <br /></td></tr>
 <tr class="separator:addbd49b493c2e31988023127ec4a7770"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a280738419ab305ac526b3523e74a6694"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a280738419ab305ac526b3523e74a6694">IPv6Address</a> (const uint8_t bytes[16])</td></tr>
+<tr class="memdesc:a280738419ab305ac526b3523e74a6694"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an instance of the class out of 16-byte array.  <a href="classpcpp_1_1_i_pv6_address.html#a280738419ab305ac526b3523e74a6694">More...</a><br /></td></tr>
 <tr class="separator:a280738419ab305ac526b3523e74a6694"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3d0a503749a70a20feaae0a902e43c72"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a3d0a503749a70a20feaae0a902e43c72">IPv6Address</a> (const uint8_t *bytes, size_t size)</td></tr>
-<tr class="memdesc:a3d0a503749a70a20feaae0a902e43c72"><td class="mdescLeft">&#160;</td><td class="mdescRight">A constructor that creates an instance of the class out of a 16-byte array.  <a href="classpcpp_1_1_i_pv6_address.html#a3d0a503749a70a20feaae0a902e43c72">More...</a><br /></td></tr>
+<tr class="memdesc:a3d0a503749a70a20feaae0a902e43c72"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an instance of the class out of a 16-byte array.  <a href="classpcpp_1_1_i_pv6_address.html#a3d0a503749a70a20feaae0a902e43c72">More...</a><br /></td></tr>
 <tr class="separator:a3d0a503749a70a20feaae0a902e43c72"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afa3a8a8f1aa42607580bf8418619d8c6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#afa3a8a8f1aa42607580bf8418619d8c6">IPv6Address</a> (const std::array&lt; uint8_t, 16 &gt; &amp;bytes)</td></tr>
+<tr class="memdesc:afa3a8a8f1aa42607580bf8418619d8c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an instance of the class out of a 16-byte standard array.  <a href="classpcpp_1_1_i_pv6_address.html#afa3a8a8f1aa42607580bf8418619d8c6">More...</a><br /></td></tr>
 <tr class="separator:afa3a8a8f1aa42607580bf8418619d8c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa7a7bf99b8b750091094c89ba446545b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#aa7a7bf99b8b750091094c89ba446545b">IPv6Address</a> (const std::string &amp;addrAsString)</td></tr>
+<tr class="memdesc:aa7a7bf99b8b750091094c89ba446545b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an instance of the class out of std::string value.  <a href="classpcpp_1_1_i_pv6_address.html#aa7a7bf99b8b750091094c89ba446545b">More...</a><br /></td></tr>
 <tr class="separator:aa7a7bf99b8b750091094c89ba446545b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a071111967b79ee8df07cc54d3b294233"><td class="memItemLeft" align="right" valign="top">const uint8_t *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a071111967b79ee8df07cc54d3b294233">toBytes</a> () const</td></tr>
+<tr class="memdesc:a071111967b79ee8df07cc54d3b294233"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a view of the IPv6 address as a 16-byte raw C-style array.  <a href="classpcpp_1_1_i_pv6_address.html#a071111967b79ee8df07cc54d3b294233">More...</a><br /></td></tr>
 <tr class="separator:a071111967b79ee8df07cc54d3b294233"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9e776fe4c4b8a0b698083b5fe280c518"><td class="memItemLeft" align="right" valign="top">const std::array&lt; uint8_t, 16 &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a9e776fe4c4b8a0b698083b5fe280c518">toByteArray</a> () const</td></tr>
+<tr class="memdesc:a9e776fe4c4b8a0b698083b5fe280c518"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a view of the IPv6 address as a std::array of bytes.  <a href="classpcpp_1_1_i_pv6_address.html#a9e776fe4c4b8a0b698083b5fe280c518">More...</a><br /></td></tr>
 <tr class="separator:a9e776fe4c4b8a0b698083b5fe280c518"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af643ac254cde788ff54574f838197bd3"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#af643ac254cde788ff54574f838197bd3">toString</a> () const</td></tr>
+<tr class="memitem:af643ac254cde788ff54574f838197bd3"><td class="memItemLeft" align="right" valign="top"><a id="af643ac254cde788ff54574f838197bd3"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#af643ac254cde788ff54574f838197bd3">toString</a> () const</td></tr>
+<tr class="memdesc:af643ac254cde788ff54574f838197bd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a std::string representation of the address. <br /></td></tr>
 <tr class="separator:af643ac254cde788ff54574f838197bd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab84e4b17cc8a81b72d06be8387b1c98c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#ab84e4b17cc8a81b72d06be8387b1c98c">isMulticast</a> () const</td></tr>
+<tr class="memitem:ab84e4b17cc8a81b72d06be8387b1c98c"><td class="memItemLeft" align="right" valign="top"><a id="ab84e4b17cc8a81b72d06be8387b1c98c"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#ab84e4b17cc8a81b72d06be8387b1c98c">isMulticast</a> () const</td></tr>
+<tr class="memdesc:ab84e4b17cc8a81b72d06be8387b1c98c"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if an address is multicast, false otherwise. <br /></td></tr>
 <tr class="separator:ab84e4b17cc8a81b72d06be8387b1c98c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af8994593833bb1cd96c9c8d534adb1e6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#af8994593833bb1cd96c9c8d534adb1e6">operator==</a> (const <a class="el" href="classpcpp_1_1_i_pv6_address.html">IPv6Address</a> &amp;rhs) const</td></tr>
+<tr class="memdesc:af8994593833bb1cd96c9c8d534adb1e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares two <a class="el" href="classpcpp_1_1_i_pv6_address.html" title="Represents an IPv6 address (of type xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx).">IPv6Address</a> objects for equality.  <a href="classpcpp_1_1_i_pv6_address.html#af8994593833bb1cd96c9c8d534adb1e6">More...</a><br /></td></tr>
 <tr class="separator:af8994593833bb1cd96c9c8d534adb1e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a51ee994a215fc59678d42b615b0d9bb2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a51ee994a215fc59678d42b615b0d9bb2">operator&lt;</a> (const <a class="el" href="classpcpp_1_1_i_pv6_address.html">IPv6Address</a> &amp;rhs) const</td></tr>
+<tr class="memdesc:a51ee994a215fc59678d42b615b0d9bb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares two <a class="el" href="classpcpp_1_1_i_pv6_address.html" title="Represents an IPv6 address (of type xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx).">IPv6Address</a> objects for less-than relationship.  <a href="classpcpp_1_1_i_pv6_address.html#a51ee994a215fc59678d42b615b0d9bb2">More...</a><br /></td></tr>
 <tr class="separator:a51ee994a215fc59678d42b615b0d9bb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a66e7fbf148e8730df77d2aa9f4051b67"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a66e7fbf148e8730df77d2aa9f4051b67">operator!=</a> (const <a class="el" href="classpcpp_1_1_i_pv6_address.html">IPv6Address</a> &amp;rhs) const</td></tr>
+<tr class="memdesc:a66e7fbf148e8730df77d2aa9f4051b67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares two <a class="el" href="classpcpp_1_1_i_pv6_address.html" title="Represents an IPv6 address (of type xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx).">IPv6Address</a> objects for not-equal relationship.  <a href="classpcpp_1_1_i_pv6_address.html#a66e7fbf148e8730df77d2aa9f4051b67">More...</a><br /></td></tr>
 <tr class="separator:a66e7fbf148e8730df77d2aa9f4051b67"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0552d9f226b1aa7dd168deb3436a4f41"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a0552d9f226b1aa7dd168deb3436a4f41">copyTo</a> (uint8_t **arr, size_t &amp;length) const</td></tr>
+<tr class="memdesc:a0552d9f226b1aa7dd168deb3436a4f41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates a byte array and copies address value into it. Array deallocation is user responsibility.  <a href="classpcpp_1_1_i_pv6_address.html#a0552d9f226b1aa7dd168deb3436a4f41">More...</a><br /></td></tr>
 <tr class="separator:a0552d9f226b1aa7dd168deb3436a4f41"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a039182943235feb705b2ebd08052d075"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a039182943235feb705b2ebd08052d075">copyTo</a> (uint8_t *arr) const</td></tr>
+<tr class="memdesc:a039182943235feb705b2ebd08052d075"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a pointer to an already allocated byte array and copies the address value to it. This method assumes array allocated size is at least 16 (the size of an IPv6 address)  <a href="classpcpp_1_1_i_pv6_address.html#a039182943235feb705b2ebd08052d075">More...</a><br /></td></tr>
 <tr class="separator:a039182943235feb705b2ebd08052d075"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abff6c2e59eee5779f557c9a27a704d79"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#abff6c2e59eee5779f557c9a27a704d79">copyTo</a> (uint8_t *buffer, size_t size) const</td></tr>
 <tr class="memdesc:abff6c2e59eee5779f557c9a27a704d79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the address value to a user-provided buffer.  <a href="classpcpp_1_1_i_pv6_address.html#abff6c2e59eee5779f557c9a27a704d79">More...</a><br /></td></tr>
@@ -136,20 +153,27 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ab68bbfe22ff65c05a4504025c6d5e807"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates a new buffer and copies the address value to it. The user is responsible for deallocating the buffer.  <a href="classpcpp_1_1_i_pv6_address.html#ab68bbfe22ff65c05a4504025c6d5e807">More...</a><br /></td></tr>
 <tr class="separator:ab68bbfe22ff65c05a4504025c6d5e807"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a112d899626deb2aed6034ba53b00a53d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a112d899626deb2aed6034ba53b00a53d">matchNetwork</a> (const <a class="el" href="classpcpp_1_1_i_pv6_network.html">IPv6Network</a> &amp;network) const</td></tr>
+<tr class="memdesc:a112d899626deb2aed6034ba53b00a53d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the address matches a network.  <a href="classpcpp_1_1_i_pv6_address.html#a112d899626deb2aed6034ba53b00a53d">More...</a><br /></td></tr>
 <tr class="separator:a112d899626deb2aed6034ba53b00a53d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4bc9dede7b586a0d26632ad9cb100105"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a4bc9dede7b586a0d26632ad9cb100105">matchNetwork</a> (const std::string &amp;network) const</td></tr>
+<tr class="memdesc:a4bc9dede7b586a0d26632ad9cb100105"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the address matches a network.  <a href="classpcpp_1_1_i_pv6_address.html#a4bc9dede7b586a0d26632ad9cb100105">More...</a><br /></td></tr>
 <tr class="separator:a4bc9dede7b586a0d26632ad9cb100105"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:adfe59fbde70175e6a8311a49e5bfd79a"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#adfe59fbde70175e6a8311a49e5bfd79a">isValidIPv6Address</a> (const std::string &amp;addrAsString)</td></tr>
+<tr class="memdesc:adfe59fbde70175e6a8311a49e5bfd79a"><td class="mdescLeft">&#160;</td><td class="mdescRight">A static method that checks whether a string represents a valid IPv6 address.  <a href="classpcpp_1_1_i_pv6_address.html#adfe59fbde70175e6a8311a49e5bfd79a">More...</a><br /></td></tr>
 <tr class="separator:adfe59fbde70175e6a8311a49e5bfd79a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
-<tr class="memitem:a4a55ced93d845d18f36b01805811c93d"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="classpcpp_1_1_i_pv6_address.html">IPv6Address</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a4a55ced93d845d18f36b01805811c93d">Zero</a></td></tr>
+<tr class="memitem:a4a55ced93d845d18f36b01805811c93d"><td class="memItemLeft" align="right" valign="top"><a id="a4a55ced93d845d18f36b01805811c93d"></a>
+static const <a class="el" href="classpcpp_1_1_i_pv6_address.html">IPv6Address</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a4a55ced93d845d18f36b01805811c93d">Zero</a></td></tr>
+<tr class="memdesc:a4a55ced93d845d18f36b01805811c93d"><td class="mdescLeft">&#160;</td><td class="mdescRight">A static value representing a zero value of IPv6 address, meaning address of value "0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0". <br /></td></tr>
 <tr class="separator:a4a55ced93d845d18f36b01805811c93d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0123d8ca888a624fb835e2fbf113d2cf"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="classpcpp_1_1_i_pv6_address.html">IPv6Address</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a0123d8ca888a624fb835e2fbf113d2cf">MulticastRangeLowerBound</a></td></tr>
+<tr class="memitem:a0123d8ca888a624fb835e2fbf113d2cf"><td class="memItemLeft" align="right" valign="top"><a id="a0123d8ca888a624fb835e2fbf113d2cf"></a>
+static const <a class="el" href="classpcpp_1_1_i_pv6_address.html">IPv6Address</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv6_address.html#a0123d8ca888a624fb835e2fbf113d2cf">MulticastRangeLowerBound</a></td></tr>
+<tr class="memdesc:a0123d8ca888a624fb835e2fbf113d2cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">A static value representing the lower bound of IPv6 multicast ranges. The bound is inclusive. MulticastRangeLowerBound is initialized to "ff00:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0". In order to check whether the address is a multicast address the isMulticast method can be used. <br /></td></tr>
 <tr class="separator:a0123d8ca888a624fb835e2fbf113d2cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -178,7 +202,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A constructor that creates an instance of the class out of 16-byte array. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Creates an instance of the class out of 16-byte array. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">bytes</td><td>The address as 16-byte array in network byte order </td></tr>
   </table>
@@ -214,7 +240,7 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>A constructor that creates an instance of the class out of a 16-byte array. </p>
+<p>Creates an instance of the class out of a 16-byte array. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">bytes</td><td>The address as 16-byte array in network byte order </td></tr>
@@ -255,7 +281,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A constructor that creates an instance of the class out of a 16-byte standard array. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Creates an instance of the class out of a 16-byte standard array. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">bytes</td><td>The address as 16-byte standard array in network byte order </td></tr>
   </table>
@@ -279,7 +307,9 @@ Static Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>A constructor that creates an instance of the class out of std::string value. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Creates an instance of the class out of std::string value. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">addrAsString</td><td>The std::string representation of the address </td></tr>
   </table>
@@ -320,7 +350,9 @@ Static Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Allocates a byte array and copies address value into it. Array deallocation is user responsibility </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Allocates a byte array and copies address value into it. Array deallocation is user responsibility. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">arr</td><td>A pointer to where array will be allocated </td></tr>
     <tr><td class="paramdir">[out]</td><td class="paramname">length</td><td>Returns the length in bytes of the array that was allocated </td></tr>
@@ -360,7 +392,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Gets a pointer to an already allocated byte array and copies the address value to it. This method assumes array allocated size is at least 16 (the size of an IPv6 address) </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Gets a pointer to an already allocated byte array and copies the address value to it. This method assumes array allocated size is at least 16 (the size of an IPv6 address) </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">arr</td><td>A pointer to the array which address will be copied to </td></tr>
   </table>
@@ -459,24 +493,6 @@ Static Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ab84e4b17cc8a81b72d06be8387b1c98c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab84e4b17cc8a81b72d06be8387b1c98c">&#9670;&nbsp;</a></span>isMulticast()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool pcpp::IPv6Address::isMulticast </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Determine whether the address is a multicast address </p><dl class="section return"><dt>Returns</dt><dd>True if an address is multicast </dd></dl>
-
-</div>
-</div>
 <a id="adfe59fbde70175e6a8311a49e5bfd79a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adfe59fbde70175e6a8311a49e5bfd79a">&#9670;&nbsp;</a></span>isValidIPv6Address()</h2>
 
@@ -500,7 +516,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A static method that checks whether a string represents a valid IPv6 address </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>A static method that checks whether a string represents a valid IPv6 address. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">addrAsString</td><td>The std::string representation of the address </td></tr>
   </table>
@@ -525,9 +543,11 @@ Static Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Checks whether the address matches a network. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Checks whether the address matches a network. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">network</td><td>An <a class="el" href="classpcpp_1_1_i_pv6_network.html">IPv6Network</a> network </td></tr>
+    <tr><td class="paramname">network</td><td>An <a class="el" href="classpcpp_1_1_i_pv6_network.html" title="A class representing IPv6 network definition.">IPv6Network</a> network </td></tr>
   </table>
   </dd>
 </dl>
@@ -550,7 +570,10 @@ Static Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Checks whether the address matches a network. For example: this method will return true for address d6e5:83dc:0c58:bc5d:1449:5898:: and network which is one of: d6e5:83dc:0c58:bc5d::/64, d6e5:83dc:0c58:bc5d::/ffff:ffff:ffff:ffff:: Another example: this method will return false for address d6e5:83dc:: and network which is one of: d6e5:83dc:0c58:bc5d::/64, d6e5:83dc:0c58:bc5d::/ffff:ffff:ffff:ffff:: </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Checks whether the address matches a network. </p>
+<p>For example: this method will return true for address d6e5:83dc:0c58:bc5d:1449:5898:: and network which is one of: d6e5:83dc:0c58:bc5d::/64, d6e5:83dc:0c58:bc5d::/ffff:ffff:ffff:ffff:: Another example: this method will return false for address d6e5:83dc:: and network which is one of: d6e5:83dc:0c58:bc5d::/64, d6e5:83dc:0c58:bc5d::/ffff:ffff:ffff:ffff::</p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">network</td><td>A string in one of these formats:<ul>
 <li>IPV6_ADDRESS/Y where IPV6_ADDRESS is a valid IPv6 address and Y is a number between 0 and 128</li>
@@ -587,7 +610,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Overload of the not-equal-to operator </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Compares two <a class="el" href="classpcpp_1_1_i_pv6_address.html" title="Represents an IPv6 address (of type xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx).">IPv6Address</a> objects for not-equal relationship. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>The object to compare with </td></tr>
   </table>
@@ -620,7 +645,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Overload of the less-than operator </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Compares two <a class="el" href="classpcpp_1_1_i_pv6_address.html" title="Represents an IPv6 address (of type xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx).">IPv6Address</a> objects for less-than relationship. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>The object to compare with </td></tr>
   </table>
@@ -653,7 +680,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Overload of the equal-to operator </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Compares two <a class="el" href="classpcpp_1_1_i_pv6_address.html" title="Represents an IPv6 address (of type xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx).">IPv6Address</a> objects for equality. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">rhs</td><td>The object to compare with </td></tr>
   </table>
@@ -685,7 +714,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Returns a view of the IPv6 address as a std::array of bytes </p><dl class="section return"><dt>Returns</dt><dd>A reference to a 16-byte standard array representing the IPv6 address </dd></dl>
+
+<p>Returns a view of the IPv6 address as a std::array of bytes. </p>
+<dl class="section return"><dt>Returns</dt><dd>A reference to a 16-byte standard array representing the IPv6 address </dd></dl>
 
 </div>
 </div>
@@ -711,72 +742,9 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Returns a view of the IPv6 address as a 16-byte raw C-style array </p><dl class="section return"><dt>Returns</dt><dd>A non-owning pointer to 16-byte array representing the IPv6 address </dd></dl>
 
-</div>
-</div>
-<a id="af643ac254cde788ff54574f838197bd3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af643ac254cde788ff54574f838197bd3">&#9670;&nbsp;</a></span>toString()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::string pcpp::IPv6Address::toString </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Returns a std::string representation of the address </p><dl class="section return"><dt>Returns</dt><dd>A string representation of the address </dd></dl>
-
-</div>
-</div>
-<h2 class="groupheader">Member Data Documentation</h2>
-<a id="a0123d8ca888a624fb835e2fbf113d2cf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0123d8ca888a624fb835e2fbf113d2cf">&#9670;&nbsp;</a></span>MulticastRangeLowerBound</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const <a class="el" href="classpcpp_1_1_i_pv6_address.html">IPv6Address</a> pcpp::IPv6Address::MulticastRangeLowerBound</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>A static value representing the lower bound of IPv6 multicast ranges. The bound is inclusive. MulticastRangeLowerBound is initialized to "ff00:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0". In order to check whether the address is a multicast address the isMulticast method can be used. </p>
-
-</div>
-</div>
-<a id="a4a55ced93d845d18f36b01805811c93d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4a55ced93d845d18f36b01805811c93d">&#9670;&nbsp;</a></span>Zero</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const <a class="el" href="classpcpp_1_1_i_pv6_address.html">IPv6Address</a> pcpp::IPv6Address::Zero</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>A static value representing a zero value of IPv6 address, meaning address of value "0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0". </p>
+<p>Returns a view of the IPv6 address as a 16-byte raw C-style array. </p>
+<dl class="section return"><dt>Returns</dt><dd>A non-owning pointer to 16-byte array representing the IPv6 address </dd></dl>
 
 </div>
 </div>
@@ -786,7 +754,7 @@ Static Public Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_i_pv6_address.html">IPv6Address</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 07:17:41 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 06:55:13 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

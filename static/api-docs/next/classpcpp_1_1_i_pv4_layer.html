@@ -546,7 +546,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Get the destination IP address in the form of <a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a>. This method is very similar to <a class="el" href="classpcpp_1_1_i_pv4_layer.html#a9a132f5bd5b57037429322a44208f2fd">getDstIPv4Address()</a>, but adds a level of abstraction because <a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a> can be used for both IPv4 and IPv6 addresses </p><dl class="section return"><dt>Returns</dt><dd>An <a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a> containing the destination address </dd></dl>
+<p>Get the destination IP address in the form of <a class="el" href="classpcpp_1_1_i_p_address.html" title="The class is a version-independent representation for an IP address.">IPAddress</a>. This method is very similar to <a class="el" href="classpcpp_1_1_i_pv4_layer.html#a9a132f5bd5b57037429322a44208f2fd">getDstIPv4Address()</a>, but adds a level of abstraction because <a class="el" href="classpcpp_1_1_i_p_address.html" title="The class is a version-independent representation for an IP address.">IPAddress</a> can be used for both IPv4 and IPv6 addresses </p><dl class="section return"><dt>Returns</dt><dd>An <a class="el" href="classpcpp_1_1_i_p_address.html" title="The class is a version-independent representation for an IP address.">IPAddress</a> containing the destination address </dd></dl>
 
 <p>Implements <a class="el" href="classpcpp_1_1_i_p_layer.html#a6c493d8d47346fc9770e01c01eb534ab">pcpp::IPLayer</a>.</p>
 
@@ -574,7 +574,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Get the destination IP address in the form of <a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> </p><dl class="section return"><dt>Returns</dt><dd>An <a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> containing the destination address </dd></dl>
+<p>Get the destination IP address in the form of <a class="el" href="classpcpp_1_1_i_pv4_address.html" title="Represents an IPv4 address (of type XXX.XXX.XXX.XXX)">IPv4Address</a> </p><dl class="section return"><dt>Returns</dt><dd>An <a class="el" href="classpcpp_1_1_i_pv4_address.html" title="Represents an IPv4 address (of type XXX.XXX.XXX.XXX)">IPv4Address</a> containing the destination address </dd></dl>
 
 </div>
 </div>
@@ -804,7 +804,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Get the source IP address in the form of <a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a>. This method is very similar to <a class="el" href="classpcpp_1_1_i_pv4_layer.html#a1726f094f39326d963d7343022764937">getSrcIPv4Address()</a>, but adds a level of abstraction because <a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a> can be used for both IPv4 and IPv6 addresses </p><dl class="section return"><dt>Returns</dt><dd>An <a class="el" href="classpcpp_1_1_i_p_address.html">IPAddress</a> containing the source address </dd></dl>
+<p>Get the source IP address in the form of <a class="el" href="classpcpp_1_1_i_p_address.html" title="The class is a version-independent representation for an IP address.">IPAddress</a>. This method is very similar to <a class="el" href="classpcpp_1_1_i_pv4_layer.html#a1726f094f39326d963d7343022764937">getSrcIPv4Address()</a>, but adds a level of abstraction because <a class="el" href="classpcpp_1_1_i_p_address.html" title="The class is a version-independent representation for an IP address.">IPAddress</a> can be used for both IPv4 and IPv6 addresses </p><dl class="section return"><dt>Returns</dt><dd>An <a class="el" href="classpcpp_1_1_i_p_address.html" title="The class is a version-independent representation for an IP address.">IPAddress</a> containing the source address </dd></dl>
 
 <p>Implements <a class="el" href="classpcpp_1_1_i_p_layer.html#a7afd6c9806facdb60435968120925e7d">pcpp::IPLayer</a>.</p>
 
@@ -832,7 +832,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Get the source IP address in the form of <a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> </p><dl class="section return"><dt>Returns</dt><dd>An <a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> containing the source address </dd></dl>
+<p>Get the source IP address in the form of <a class="el" href="classpcpp_1_1_i_pv4_address.html" title="Represents an IPv4 address (of type XXX.XXX.XXX.XXX)">IPv4Address</a> </p><dl class="section return"><dt>Returns</dt><dd>An <a class="el" href="classpcpp_1_1_i_pv4_address.html" title="Represents an IPv4 address (of type XXX.XXX.XXX.XXX)">IPv4Address</a> containing the source address </dd></dl>
 
 </div>
 </div>
@@ -1058,7 +1058,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. This method should be overridden by derived layers to provide specific serialization logic.</p>
+<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. Every derived layer must implement this method to provide its specific serialization logic.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">serializer</td><td>The object scope serializer to which the layer details should be written. </td></tr>
@@ -1066,7 +1066,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p>Reimplemented from <a class="el" href="classpcpp_1_1_layer.html#a8392ededd5fe3a5ab1c315e5ed53496f">pcpp::Layer</a>.</p>
+<p>Implements <a class="el" href="classpcpp_1_1_layer.html#a4a2d07d16590d4f107c720d19e0866a0">pcpp::Layer</a>.</p>
 
 </div>
 </div>
@@ -1168,7 +1168,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_i_pv4_layer.html">IPv4Layer</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 07:17:41 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 06:55:14 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

@@ -599,7 +599,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. This method should be overridden by derived layers to provide specific serialization logic.</p>
+<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. Every derived layer must implement this method to provide its specific serialization logic.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">serializer</td><td>The object scope serializer to which the layer details should be written. </td></tr>
@@ -607,7 +607,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p>Reimplemented from <a class="el" href="classpcpp_1_1_layer.html#a8392ededd5fe3a5ab1c315e5ed53496f">pcpp::Layer</a>.</p>
+<p>Implements <a class="el" href="classpcpp_1_1_layer.html#a4a2d07d16590d4f107c720d19e0866a0">pcpp::Layer</a>.</p>
 
 <p>Reimplemented in <a class="el" href="classpcpp_1_1_do_ip_diagnostic_message_nack.html#a816f1e6ba0b6f7db20f64cb0ea53c657">pcpp::DoIpDiagnosticMessageNack</a>, <a class="el" href="classpcpp_1_1_do_ip_diagnostic_message_ack.html#a7a1ffe854b1d98173bedbee780d9800e">pcpp::DoIpDiagnosticMessageAck</a>, <a class="el" href="classpcpp_1_1_do_ip_diagnostic_base.html#ab1c4982dd7a7be67ef56f9bce07d13a7">pcpp::DoIpDiagnosticBase</a>, <a class="el" href="classpcpp_1_1_do_ip_diagnostic_power_mode_response.html#ad10a16426fa7a34dc81c4bfb965a0516">pcpp::DoIpDiagnosticPowerModeResponse</a>, <a class="el" href="classpcpp_1_1_do_ip_entity_status_response.html#a437b86e0cfccc51cc4b4efa0037b253f">pcpp::DoIpEntityStatusResponse</a>, <a class="el" href="classpcpp_1_1_do_ip_alive_check_response.html#a02b14c09744d7023e68832a6c63bf9e1">pcpp::DoIpAliveCheckResponse</a>, <a class="el" href="classpcpp_1_1_do_ip_routing_activation_response.html#a4aa8164e0b729f7148da09086092396f">pcpp::DoIpRoutingActivationResponse</a>, <a class="el" href="classpcpp_1_1_do_ip_routing_activation_request.html#a2f3cc09e12576f110febb800fa372178">pcpp::DoIpRoutingActivationRequest</a>, <a class="el" href="classpcpp_1_1_do_ip_vehicle_announcement_message.html#ad086af5e337088afc09a2d1568920d20">pcpp::DoIpVehicleAnnouncementMessage</a>, <a class="el" href="classpcpp_1_1_do_ip_vehicle_identification_request_with_v_i_n.html#acb589ac4ecdb3947b72f580ed5712be8">pcpp::DoIpVehicleIdentificationRequestWithVIN</a>, <a class="el" href="classpcpp_1_1_do_ip_vehicle_identification_request_with_e_i_d.html#afe1c7139d02470e0408c9c88c4c135ba">pcpp::DoIpVehicleIdentificationRequestWithEID</a>, and <a class="el" href="classpcpp_1_1_do_ip_generic_header_nack.html#a1e4cf15850827023430f90a526d84f94">pcpp::DoIpGenericHeaderNack</a>.</p>
 
@@ -743,7 +743,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_do_ip_layer.html">DoIpLayer</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 07:17:41 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 06:55:13 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

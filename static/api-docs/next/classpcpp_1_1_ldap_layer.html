@@ -576,7 +576,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. This method should be overridden by derived layers to provide specific serialization logic.</p>
+<p>Serializes the layer's data into a provided serializer object. This is used for generating serialized representations (like JSON) of the packet layers. Every derived layer must implement this method to provide its specific serialization logic.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">serializer</td><td>The object scope serializer to which the layer details should be written. </td></tr>
@@ -584,7 +584,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p>Reimplemented from <a class="el" href="classpcpp_1_1_layer.html#a8392ededd5fe3a5ab1c315e5ed53496f">pcpp::Layer</a>.</p>
+<p>Implements <a class="el" href="classpcpp_1_1_layer.html#a4a2d07d16590d4f107c720d19e0866a0">pcpp::Layer</a>.</p>
 
 <p>Reimplemented in <a class="el" href="classpcpp_1_1_ldap_search_result_entry_layer.html#adf5e974e8d212fdb513e45ba45adf783">pcpp::LdapSearchResultEntryLayer</a>, <a class="el" href="classpcpp_1_1_ldap_search_request_layer.html#a889ffc13dd9eb71ad2e0f928ce7aaa65">pcpp::LdapSearchRequestLayer</a>, <a class="el" href="classpcpp_1_1_ldap_bind_request_layer.html#a3503aebb13b49e9cc3f3d0510620337f">pcpp::LdapBindRequestLayer</a>, and <a class="el" href="classpcpp_1_1_ldap_response_layer.html#a539b208f80a008de44d2494ca7c4a323">pcpp::LdapResponseLayer</a>.</p>
 
@@ -682,7 +682,7 @@ template&lt;typename Method , typename ResultType &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_ldap_layer.html">LdapLayer</a></li>
-    <li class="footer">Generated on Thu Dec 17 2026 07:17:41 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 18 2026 06:55:14 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>
