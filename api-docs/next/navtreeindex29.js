@@ -1,5 +1,6 @@
 var NAVTREEINDEX29 =
 {
+"structpcpp_1_1_connection_data.html#a765cdc07ca96b417c2d31b9b98ea251a":[4,0,0,352,2],
 "structpcpp_1_1_connection_data.html#a78600d10b369aac613306af96090440e":[4,0,0,352,6],
 "structpcpp_1_1_connection_data.html#a93e7eaf0f9955cb083b5884fdbe4c0e5":[4,0,0,352,4],
 "structpcpp_1_1_connection_data.html#a9515866f4c9faa9648cbc192d28eb885":[4,0,0,352,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX29 =
 "structpcpp_1_1_pcap_live_device_1_1_device_configuration.html#a7b88bf6c78f99f192ca35caeb4e852c5":[4,0,0,436,0,10],
 "structpcpp_1_1_pcap_live_device_1_1_device_configuration.html#a8e3d6ec76ba3addc0bbe11838f925f9c":[4,0,0,436,0,5],
 "structpcpp_1_1_pcap_live_device_1_1_device_configuration.html#aa693ec55a5483958814c8a0e819630ca":[4,0,0,436,0,4],
-"structpcpp_1_1_pcap_live_device_1_1_device_configuration.html#ab5d5b0ed427abf26af79ed8cc80486a5":[4,0,0,436,0,2],
-"structpcpp_1_1_pcap_live_device_1_1_device_configuration.html#ada69577a2a91f62df4aff60175c73fe2":[4,0,0,436,0,1]
+"structpcpp_1_1_pcap_live_device_1_1_device_configuration.html#ab5d5b0ed427abf26af79ed8cc80486a5":[4,0,0,436,0,2]
 };
