@@ -1,5 +1,6 @@
 var NAVTREEINDEX27 =
 {
+"classpcpp_1_1_x509_extension_type.html#adc25c810e201b01dc53c9c79515e70a1":[4,0,0,382,2],
 "classpcpp_1_1_x509_internal_1_1_x509_algorithm_identifier.html":[4,0,0,1,4],
 "classpcpp_1_1_x509_internal_1_1_x509_algorithm_identifier.html#ad53235fbadebbdf1d2f204ba7943653a":[4,0,0,1,4,0],
 "classpcpp_1_1_x509_internal_1_1_x509_base.html":[4,0,0,1,0],
@@ -195,8 +196,8 @@ var NAVTREEINDEX27 =
 "classpcpp_1_1internal_1_1_r_s_a_private_key_data_view.html#ab580c74383e3c662a53147b762407dd3":[4,0,0,0,7,6],
 "deprecated.html":[1],
 "files.html":[5,0],
-"functions.html":[4,3,0],
 "functions.html":[4,3,0,0],
+"functions.html":[4,3,0],
 "functions_b.html":[4,3,0,1],
 "functions_c.html":[4,3,0,2],
 "functions_d.html":[4,3,0,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX27 =
 "functions_func_u.html":[4,3,1,18],
 "functions_func_v.html":[4,3,1,19],
 "functions_func_w.html":[4,3,1,20],
-"functions_func_x.html":[4,3,1,21],
-"functions_func_y.html":[4,3,1,22]
+"functions_func_x.html":[4,3,1,21]
 };

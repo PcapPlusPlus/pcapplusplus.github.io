@@ -1,5 +1,6 @@
 var NAVTREEINDEX14 =
 {
+"classpcpp_1_1_i_dns_resource.html#ac2dc6e9007932e38c1deed4826a50776":[4,0,0,88,3],
 "classpcpp_1_1_i_dns_resource.html#ad9c0a3adac252a14a48502ae8a43afe5":[4,0,0,88,6],
 "classpcpp_1_1_i_dns_resource.html#ade6a140a8bba212a15bf58b0e5e6fe4a":[4,0,0,88,1],
 "classpcpp_1_1_i_dns_resource.html#af08da68e8e0133db0723fd117be4217e":[4,0,0,88,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX14 =
 "classpcpp_1_1_i_pv6_address.html#a071111967b79ee8df07cc54d3b294233":[4,0,0,5,16],
 "classpcpp_1_1_i_pv6_address.html#a112d899626deb2aed6034ba53b00a53d":[4,0,0,5,10],
 "classpcpp_1_1_i_pv6_address.html#a280738419ab305ac526b3523e74a6694":[4,0,0,5,1],
-"classpcpp_1_1_i_pv6_address.html#a3d0a503749a70a20feaae0a902e43c72":[4,0,0,5,2],
-"classpcpp_1_1_i_pv6_address.html#a4bc9dede7b586a0d26632ad9cb100105":[4,0,0,5,11]
+"classpcpp_1_1_i_pv6_address.html#a3d0a503749a70a20feaae0a902e43c72":[4,0,0,5,2]
 };

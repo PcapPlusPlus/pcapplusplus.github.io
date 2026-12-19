@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"classpcpp_1_1_bgp_layer.html#a2490690b9c7e6b33c1e5133ebd64ebe8a0626ed28d1286e794b2cd9e9c989ceed":[4,0,0,57,2,4],
 "classpcpp_1_1_bgp_layer.html#a2490690b9c7e6b33c1e5133ebd64ebe8a2e044daae934f4f4495e829c590678b1":[4,0,0,57,2,1],
 "classpcpp_1_1_bgp_layer.html#a2490690b9c7e6b33c1e5133ebd64ebe8a48831512a4eff7d153753b59ee63ed2f":[4,0,0,57,2,3],
 "classpcpp_1_1_bgp_layer.html#a2490690b9c7e6b33c1e5133ebd64ebe8a9154bf2106ec3b887c71d2b16f8165b7":[4,0,0,57,2,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "classpcpp_1_1_dhcp_v6_option_builder.html":[4,0,0,79],
 "classpcpp_1_1_dhcp_v6_option_builder.html#a852863d4ac291d2a40b6c3fb00dca3d7":[4,0,0,79,2],
 "classpcpp_1_1_dhcp_v6_option_builder.html#a911737ff1bc33d0c90076e582dadd49c":[4,0,0,79,0],
-"classpcpp_1_1_dhcp_v6_option_builder.html#ab1cc35b3c6527e8f911b0090c4183b85":[4,0,0,79,1],
-"classpcpp_1_1_dhcp_v6_relay_layer.html":[4,0,0,84]
+"classpcpp_1_1_dhcp_v6_option_builder.html#ab1cc35b3c6527e8f911b0090c4183b85":[4,0,0,79,1]
 };
