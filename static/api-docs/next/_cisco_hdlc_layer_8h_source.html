@@ -173,15 +173,20 @@ $(document).ready(function(){initNavTree('_cisco_hdlc_layer_8h_source.html','');
 <div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;<span class="preprocessor">#pragma pack(pop)</span></div>
 <div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;        static_assert(<span class="keyword">sizeof</span>(cisco_hdlc_header) == 4, <span class="stringliteral">&quot;cisco_hdlc_header size is not 4 bytes&quot;</span>);</div>
 <div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160; </div>
-<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;        cisco_hdlc_header* getCiscoHdlcHeader()<span class="keyword"> const</span></div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;        <span class="keyword">const</span> cisco_hdlc_header* getCiscoHdlcHeader()<span class="keyword"> const</span></div>
 <div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;<span class="keyword">        </span>{</div>
-<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;            <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span>cisco_hdlc_header*<span class="keyword">&gt;</span>(m_Data);</div>
+<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;            <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span><span class="keyword">const </span>cisco_hdlc_header*<span class="keyword">&gt;</span>(m_Data);</div>
 <div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;        }</div>
 <div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160; </div>
-<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;        <span class="keywordtype">void</span> setNextProtocol(uint16_t protocol);</div>
-<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;    };</div>
-<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160; </div>
-<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;}  <span class="comment">// namespace pcpp</span></div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;        cisco_hdlc_header* getCiscoHdlcHeader()</div>
+<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;        {</div>
+<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;            <span class="keywordflow">return</span> <span class="keyword">const_cast&lt;</span>cisco_hdlc_header*<span class="keyword">&gt;</span>(<span class="keyword">static_cast&lt;</span><span class="keyword">const </span><a class="code" href="classpcpp_1_1_cisco_hdlc_layer.html#a671539cd6fc4146c2b4aee8af1244c59">CiscoHdlcLayer</a>&amp;<span class="keyword">&gt;</span>(*this).getCiscoHdlcHeader());</div>
+<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;        }</div>
+<div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160; </div>
+<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;        <span class="keywordtype">void</span> setNextProtocol(uint16_t protocol);</div>
+<div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160;    };</div>
+<div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160; </div>
+<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;}  <span class="comment">// namespace pcpp</span></div>
 <div class="ttc" id="a_layer_8h_html"><div class="ttname"><a href="_layer_8h.html">Layer.h</a></div></div>
 <div class="ttc" id="aclasspcpp_1_1_cisco_hdlc_layer_html"><div class="ttname"><a href="classpcpp_1_1_cisco_hdlc_layer.html">pcpp::CiscoHdlcLayer</a></div><div class="ttdef"><b>Definition:</b> CiscoHdlcLayer.h:10</div></div>
 <div class="ttc" id="aclasspcpp_1_1_cisco_hdlc_layer_html_a05fbebade21ba90c2a216a226583e25e"><div class="ttname"><a href="classpcpp_1_1_cisco_hdlc_layer.html#a05fbebade21ba90c2a216a226583e25e">pcpp::CiscoHdlcLayer::getHeaderLen</a></div><div class="ttdeci">size_t getHeaderLen() const override</div><div class="ttdef"><b>Definition:</b> CiscoHdlcLayer.h:67</div></div>
@@ -204,7 +209,7 @@ $(document).ready(function(){initNavTree('_cisco_hdlc_layer_8h_source.html','');
 <div class="ttc" id="aclasspcpp_1_1_cisco_hdlc_layer_html_abf03d78bf301c6e202f014eb31e90028"><div class="ttname"><a href="classpcpp_1_1_cisco_hdlc_layer.html#abf03d78bf301c6e202f014eb31e90028">pcpp::CiscoHdlcLayer::computeCalculateFields</a></div><div class="ttdeci">void computeCalculateFields() override</div><div class="ttdoc">Calculate the Next Protocol when possible.</div></div>
 <div class="ttc" id="aclasspcpp_1_1_cisco_hdlc_layer_html_acdc48bec7fc697ce9e0230343f04abe6"><div class="ttname"><a href="classpcpp_1_1_cisco_hdlc_layer.html#acdc48bec7fc697ce9e0230343f04abe6">pcpp::CiscoHdlcLayer::parseNextLayer</a></div><div class="ttdeci">void parseNextLayer() override</div><div class="ttdoc">Parses the next layer. Currently, supports IPv4 and IPv6.</div></div>
 <div class="ttc" id="aclasspcpp_1_1_layer_html"><div class="ttname"><a href="classpcpp_1_1_layer.html">pcpp::Layer</a></div><div class="ttdef"><b>Definition:</b> Layer.h:117</div></div>
-<div class="ttc" id="aclasspcpp_1_1_object_scope_html"><div class="ttname"><a href="classpcpp_1_1_object_scope.html">pcpp::ObjectScope</a></div><div class="ttdef"><b>Definition:</b> Serializers.h:230</div></div>
+<div class="ttc" id="aclasspcpp_1_1_object_scope_html"><div class="ttname"><a href="classpcpp_1_1_object_scope.html">pcpp::ObjectScope</a></div><div class="ttdef"><b>Definition:</b> Serializers.h:356</div></div>
 <div class="ttc" id="aclasspcpp_1_1_packet_html"><div class="ttname"><a href="classpcpp_1_1_packet.html">pcpp::Packet</a></div><div class="ttdef"><b>Definition:</b> Packet.h:49</div></div>
 <div class="ttc" id="agroup___protocol_types_html_gabc8840ff6a854c8b275ab93d6789cd26"><div class="ttname"><a href="group___protocol_types.html#gabc8840ff6a854c8b275ab93d6789cd26">pcpp::CiscoHDLC</a></div><div class="ttdeci">const ProtocolType CiscoHDLC</div><div class="ttdoc">Cisco HDLC protocol.</div><div class="ttdef"><b>Definition:</b> ProtocolType.h:246</div></div>
 <div class="ttc" id="anamespacepcpp_html"><div class="ttname"><a href="namespacepcpp.html">pcpp</a></div><div class="ttdoc">The main namespace for the PcapPlusPlus lib.</div><div class="ttdef"><b>Definition:</b> AssertionUtils.h:19</div></div>
@@ -214,7 +219,7 @@ $(document).ready(function(){initNavTree('_cisco_hdlc_layer_8h_source.html','');
 <div class="ttc" id="astructpcpp_1_1_cisco_hdlc_layer_1_1_serialized_fields_html_a110a723bd7edc93205ae953dc24bb03d"><div class="ttname"><a href="structpcpp_1_1_cisco_hdlc_layer_1_1_serialized_fields.html#a110a723bd7edc93205ae953dc24bb03d">pcpp::CiscoHdlcLayer::SerializedFields::NextProtocol</a></div><div class="ttdeci">static const FieldDescriptor NextProtocol</div><div class="ttdoc">Field descriptor for the protocol type of the encapsulated payload, written as a number.</div><div class="ttdef"><b>Definition:</b> CiscoHdlcLayer.h:103</div></div>
 <div class="ttc" id="astructpcpp_1_1_cisco_hdlc_layer_1_1_serialized_fields_html_a2c2bc01dfae14804533cf80d89f74fa3"><div class="ttname"><a href="structpcpp_1_1_cisco_hdlc_layer_1_1_serialized_fields.html#a2c2bc01dfae14804533cf80d89f74fa3">pcpp::CiscoHdlcLayer::SerializedFields::all</a></div><div class="ttdeci">static std::vector&lt; FieldDescriptor &gt; all()</div><div class="ttdef"><b>Definition:</b> CiscoHdlcLayer.h:91</div></div>
 <div class="ttc" id="astructpcpp_1_1_cisco_hdlc_layer_1_1_serialized_fields_html_a467485673797e37fd7de10088e04c40d"><div class="ttname"><a href="structpcpp_1_1_cisco_hdlc_layer_1_1_serialized_fields.html#a467485673797e37fd7de10088e04c40d">pcpp::CiscoHdlcLayer::SerializedFields::Address</a></div><div class="ttdeci">static const FieldDescriptor Address</div><div class="ttdoc">Field descriptor for the address field, written as a string (see CiscoHdlcLayer::AddressType).</div><div class="ttdef"><b>Definition:</b> CiscoHdlcLayer.h:100</div></div>
-<div class="ttc" id="astructpcpp_1_1_field_descriptor_html"><div class="ttname"><a href="structpcpp_1_1_field_descriptor.html">pcpp::FieldDescriptor</a></div><div class="ttdef"><b>Definition:</b> Serializers.h:18</div></div>
+<div class="ttc" id="astructpcpp_1_1_field_descriptor_html"><div class="ttname"><a href="structpcpp_1_1_field_descriptor.html">pcpp::FieldDescriptor</a></div><div class="ttdef"><b>Definition:</b> Serializers.h:20</div></div>
 <div class="ttc" id="astructpcpp_1_1_layer_1_1_serialized_fields_html"><div class="ttname"><a href="structpcpp_1_1_layer_1_1_serialized_fields.html">pcpp::Layer::SerializedFields</a></div><div class="ttdef"><b>Definition:</b> Layer.h:212</div></div>
 <div class="ttc" id="astructpcpp_1_1_layer_1_1_serialized_fields_html_a75be2aed926382bcf73b6eb2b5ecdeb6"><div class="ttname"><a href="structpcpp_1_1_layer_1_1_serialized_fields.html#a75be2aed926382bcf73b6eb2b5ecdeb6">pcpp::Layer::SerializedFields::all</a></div><div class="ttdeci">static std::vector&lt; FieldDescriptor &gt; all()</div><div class="ttdef"><b>Definition:</b> Layer.h:214</div></div>
 </div><!-- fragment --></div><!-- contents -->
@@ -223,7 +228,7 @@ $(document).ready(function(){initNavTree('_cisco_hdlc_layer_8h_source.html','');
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_a0102b96c48c4cdcedcedf8f364687c5.html">Packet++</a></li><li class="navelem"><a class="el" href="dir_fe1d50cd56397826e8c67fd39e5ee46e.html">header</a></li><li class="navelem"><b>CiscoHdlcLayer.h</b></li>
-    <li class="footer">Generated on Sun Dec 20 2026 03:45:19 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 19:49:05 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

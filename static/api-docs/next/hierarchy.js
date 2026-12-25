@@ -733,6 +733,7 @@ var hierarchy =
     [ "pcpp::ScalarBuffer< T >", "structpcpp_1_1_scalar_buffer.html", null ],
     [ "pcpp::LdapSearchRequestLayer::SearchRequestScope", "classpcpp_1_1_ldap_search_request_layer_1_1_search_request_scope.html", null ],
     [ "pcpp::WinDivertDevice::SendResult", "structpcpp_1_1_win_divert_device_1_1_send_result.html", null ],
+    [ "pcpp::SerializationIssue", "structpcpp_1_1_serialization_issue.html", null ],
     [ "pcpp::Layer::SerializedFields", "structpcpp_1_1_layer_1_1_serialized_fields.html", [
       [ "pcpp::ArpLayer::SerializedFields", "structpcpp_1_1_arp_layer_1_1_serialized_fields.html", null ],
       [ "pcpp::AuthenticationHeaderLayer::SerializedFields", "structpcpp_1_1_authentication_header_layer_1_1_serialized_fields.html", null ],
