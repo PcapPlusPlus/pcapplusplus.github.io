@@ -529,7 +529,7 @@ virtual <a class="el" href="_raw_packet_8h.html#aa7f22f029830aaa51836bc642b83010
 </table>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="classpcpp_1_1_raw_packet.html">RawPacket</a> object type. Each derived class should return a different value </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000010">Deprecated:</a></b></dt><dd>Deprecated due to unclear semantics and type safety. The functionality has been moved to the unstable internal API in as internal::getRawPacketImplementationType(RawPacket const&amp; rawPacket). </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000013">Deprecated:</a></b></dt><dd>Deprecated due to unclear semantics and type safety. The functionality has been moved to the unstable internal API in as internal::getRawPacketImplementationType(RawPacket const&amp; rawPacket). </dd></dl>
 
 <p>Reimplemented in <a class="el" href="classpcpp_1_1_m_buf_raw_packet.html#a75ff3b18bc4510106ae045e711fb1827">pcpp::MBufRawPacket</a>.</p>
 
@@ -660,7 +660,7 @@ virtual <a class="el" href="_raw_packet_8h.html#aa7f22f029830aaa51836bc642b83010
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>True if raw data was set successfully, false otherwise </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000013">Deprecated:</a></b></dt><dd>Prefer using <a class="el" href="classpcpp_1_1_raw_packet.html#a5aa4ca46b4f5b1335a7e8064a7dbdc91">setRawData()</a> with takeOwnership <code>false</code>. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000016">Deprecated:</a></b></dt><dd>Prefer using <a class="el" href="classpcpp_1_1_raw_packet.html#a5aa4ca46b4f5b1335a7e8064a7dbdc91">setRawData()</a> with takeOwnership <code>false</code>. </dd></dl>
 
 </div>
 </div>
@@ -1136,7 +1136,7 @@ virtual <a class="el" href="_raw_packet_8h.html#aa7f22f029830aaa51836bc642b83010
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>True if raw data was set successfully, false otherwise </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000012">Deprecated:</a></b></dt><dd>This method does not update ownership of the pRawData pointer, inheriting the previous buffer's ownership. Use the overload that takes bool takeOwnership parameter for explicit control. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000015">Deprecated:</a></b></dt><dd>This method does not update ownership of the pRawData pointer, inheriting the previous buffer's ownership. Use the overload that takes bool takeOwnership parameter for explicit control. </dd></dl>
 <dl class="section remark"><dt>Remarks</dt><dd>Derived classes may not support using the raw data buffer directly. Users should not rely on the <a class="el" href="classpcpp_1_1_raw_packet.html">RawPacket</a> always writing to the provided pointer location, and instead get the raw data pointer using <a class="el" href="classpcpp_1_1_raw_packet.html#a095f2d3a3ac095b23c07af2bf095653f">getRawData()</a>. </dd></dl>
 
 </div>
@@ -1195,7 +1195,7 @@ virtual <a class="el" href="_raw_packet_8h.html#aa7f22f029830aaa51836bc642b83010
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>True if raw data was set successfully, false otherwise </dd></dl>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000011">Deprecated:</a></b></dt><dd>This method does not update ownership of the pRawData pointer, inheriting the previous buffer's ownership. Use the overload that takes bool takeOwnership parameter for explicit control. </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000014">Deprecated:</a></b></dt><dd>This method does not update ownership of the pRawData pointer, inheriting the previous buffer's ownership. Use the overload that takes bool takeOwnership parameter for explicit control. </dd></dl>
 <dl class="section remark"><dt>Remarks</dt><dd>Derived classes may not support using the raw data buffer directly. Users should not rely on the <a class="el" href="classpcpp_1_1_raw_packet.html">RawPacket</a> always writing to the provided pointer location, and instead get the raw data pointer using <a class="el" href="classpcpp_1_1_raw_packet.html#a095f2d3a3ac095b23c07af2bf095653f">getRawData()</a>. </dd></dl>
 
 </div>
@@ -1206,7 +1206,7 @@ virtual <a class="el" href="_raw_packet_8h.html#aa7f22f029830aaa51836bc642b83010
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_raw_packet.html">RawPacket</a></li>
-    <li class="footer">Generated on Sun Dec 20 2026 03:45:21 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 19:49:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

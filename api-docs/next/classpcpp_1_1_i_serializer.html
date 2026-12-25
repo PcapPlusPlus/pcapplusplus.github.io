@@ -86,6 +86,7 @@ $(document).ready(function(){initNavTree('classpcpp_1_1_i_serializer.html',''); 
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="classpcpp_1_1_i_serializer-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">pcpp::ISerializer Class Reference<span class="mlabels"><span class="mlabel">abstract</span></span></div>  </div>
@@ -110,6 +111,14 @@ Inheritance diagram for pcpp::ISerializer:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:af0dfcb8a7472c44fb0300dfcfc25596a"><td class="memItemLeft" align="right" valign="top"><a id="af0dfcb8a7472c44fb0300dfcfc25596a"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#af0dfcb8a7472c44fb0300dfcfc25596a">ISerializer</a> ()</td></tr>
+<tr class="memdesc:af0dfcb8a7472c44fb0300dfcfc25596a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a serializer that owns its serialization state. <br /></td></tr>
+<tr class="separator:af0dfcb8a7472c44fb0300dfcfc25596a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a017a38c60cf3f74149f7243007a9c977"><td class="memItemLeft" align="right" valign="top"><a id="a017a38c60cf3f74149f7243007a9c977"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a017a38c60cf3f74149f7243007a9c977">ISerializer</a> (const <a class="el" href="classpcpp_1_1_i_serializer.html">ISerializer</a> &amp;other)</td></tr>
+<tr class="memdesc:a017a38c60cf3f74149f7243007a9c977"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a copy of a serializer, rebinding the root serializer if needed. <br /></td></tr>
+<tr class="separator:a017a38c60cf3f74149f7243007a9c977"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a27efe87f08154add680b288d65d224ea"><td class="memItemLeft" align="right" valign="top"><a id="a27efe87f08154add680b288d65d224ea"></a>
 virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a27efe87f08154add680b288d65d224ea">~ISerializer</a> ()=default</td></tr>
 <tr class="memdesc:a27efe87f08154add680b288d65d224ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroy the serializer. <br /></td></tr>
@@ -118,10 +127,232 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="c
 <tr class="separator:aa9cbcba0325ecf72137deb9aa7fa67bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4af9e20f18569f1bfd699b267bacbac7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a4af9e20f18569f1bfd699b267bacbac7">writeObject</a> (const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;field)</td></tr>
 <tr class="separator:a4af9e20f18569f1bfd699b267bacbac7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31ef7cece4a5298b097cb82fd6eeac90"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="structpcpp_1_1_serialization_issue.html">SerializationIssue</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a31ef7cece4a5298b097cb82fd6eeac90">getSerializationIssues</a> () const</td></tr>
+<tr class="separator:a31ef7cece4a5298b097cb82fd6eeac90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a376a5eb61478cef934cf2389b7d76771"><td class="memItemLeft" align="right" valign="top"><a id="a376a5eb61478cef934cf2389b7d76771"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a376a5eb61478cef934cf2389b7d76771">clearSerializationIssues</a> ()</td></tr>
+<tr class="memdesc:a376a5eb61478cef934cf2389b7d76771"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all serialization diagnostics. <br /></td></tr>
+<tr class="separator:a376a5eb61478cef934cf2389b7d76771"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c67348bfbafce5f3a1c1f342e27ef6c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a7c67348bfbafce5f3a1c1f342e27ef6c">recordSerializationIssue</a> (const std::string &amp;context, const std::string &amp;message)</td></tr>
+<tr class="separator:a7c67348bfbafce5f3a1c1f342e27ef6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec92df9476ea576b4ec8f4476085a567"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#aec92df9476ea576b4ec8f4476085a567">setStrictSerialization</a> (bool enabled)</td></tr>
+<tr class="separator:aec92df9476ea576b4ec8f4476085a567"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1fe687e91c7a5f8022295d01c7761e6d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a1fe687e91c7a5f8022295d01c7761e6d">isStrictSerialization</a> () const</td></tr>
+<tr class="separator:a1fe687e91c7a5f8022295d01c7761e6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a76334dfe50028bf4062d532cb683517b"><td class="memTemplParams" colspan="2">template&lt;typename Getter &gt; </td></tr>
+<tr class="memitem:a76334dfe50028bf4062d532cb683517b"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a76334dfe50028bf4062d532cb683517b">tryWriteField</a> (const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;field, Getter &amp;&amp;getter)</td></tr>
+<tr class="separator:a76334dfe50028bf4062d532cb683517b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a166a5fe8f40ae182b3adc635226cfe46"><td class="memTemplParams" colspan="2">template&lt;typename Getter &gt; </td></tr>
+<tr class="memitem:a166a5fe8f40ae182b3adc635226cfe46"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a166a5fe8f40ae182b3adc635226cfe46">tryWriteHexField</a> (const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;field, Getter &amp;&amp;getter)</td></tr>
+<tr class="separator:a166a5fe8f40ae182b3adc635226cfe46"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Interface for streaming structured data to a serializer. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
+<a id="a31ef7cece4a5298b097cb82fd6eeac90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31ef7cece4a5298b097cb82fd6eeac90">&#9670;&nbsp;</a></span>getSerializationIssues()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt;<a class="el" href="structpcpp_1_1_serialization_issue.html">SerializationIssue</a>&gt;&amp; pcpp::ISerializer::getSerializationIssues </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>Diagnostics collected by safe serialization </dd></dl>
+
+</div>
+</div>
+<a id="a1fe687e91c7a5f8022295d01c7761e6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fe687e91c7a5f8022295d01c7761e6d">&#9670;&nbsp;</a></span>isStrictSerialization()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool pcpp::ISerializer::isStrictSerialization </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>True if serialization exceptions are rethrown </dd></dl>
+
+</div>
+</div>
+<a id="a7c67348bfbafce5f3a1c1f342e27ef6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c67348bfbafce5f3a1c1f342e27ef6c">&#9670;&nbsp;</a></span>recordSerializationIssue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::ISerializer::recordSerializationIssue </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>context</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>message</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Record a serialization diagnostic. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">context</td><td>The context associated with the issue </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">message</td><td>A human-readable description of the issue </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aec92df9476ea576b4ec8f4476085a567"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec92df9476ea576b4ec8f4476085a567">&#9670;&nbsp;</a></span>setStrictSerialization()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::ISerializer::setStrictSerialization </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>enabled</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Enable or disable strict serialization. When enabled, exceptions are rethrown. When disabled, they are recorded and skipped. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">enabled</td><td>If true, serialization exceptions are rethrown </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a76334dfe50028bf4062d532cb683517b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76334dfe50028bf4062d532cb683517b">&#9670;&nbsp;</a></span>tryWriteField()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Getter &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::ISerializer::tryWriteField </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;&#160;</td>
+          <td class="paramname"><em>field</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Getter &amp;&amp;&#160;</td>
+          <td class="paramname"><em>getter</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Write a field from a value provider, recording the field if the provider throws in safe mode. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>The descriptor of the field </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">getter</td><td>A callable returning the value to write </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a166a5fe8f40ae182b3adc635226cfe46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a166a5fe8f40ae182b3adc635226cfe46">&#9670;&nbsp;</a></span>tryWriteHexField()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Getter &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::ISerializer::tryWriteHexField </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;&#160;</td>
+          <td class="paramname"><em>field</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Getter &amp;&amp;&#160;</td>
+          <td class="paramname"><em>getter</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Write a hexadecimal field from a value provider, recording the field if the provider throws in safe mode. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">field</td><td>The descriptor of the field </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">getter</td><td>A callable returning the value to write </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="aa9cbcba0325ecf72137deb9aa7fa67bb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa9cbcba0325ecf72137deb9aa7fa67bb">&#9670;&nbsp;</a></span>writeArray()</h2>
 
@@ -178,7 +409,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="c
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_i_serializer.html">ISerializer</a></li>
-    <li class="footer">Generated on Sun Dec 20 2026 03:45:20 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 19:49:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

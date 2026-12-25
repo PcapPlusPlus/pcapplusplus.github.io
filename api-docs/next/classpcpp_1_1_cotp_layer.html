@@ -126,6 +126,12 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a00f8711351fe594df4e4684b97a50d5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a23ea3454b59c947478c4c9a6bfafeccd"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_cotp_layer.html#a23ea3454b59c947478c4c9a6bfafeccd">getHeaderLen</a> () const override</td></tr>
 <tr class="separator:a23ea3454b59c947478c4c9a6bfafeccd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ea7dac1aaa1e5a4e1a9fbaa0026e620"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_cotp_layer.html#a1ea7dac1aaa1e5a4e1a9fbaa0026e620">setLength</a> (uint8_t length)</td></tr>
+<tr class="separator:a1ea7dac1aaa1e5a4e1a9fbaa0026e620"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f8f3b603c955c2951313c6e54424393"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_cotp_layer.html#a9f8f3b603c955c2951313c6e54424393">setPduType</a> (uint8_t pduType)</td></tr>
+<tr class="separator:a9f8f3b603c955c2951313c6e54424393"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab69a6d8ba00590b4f854b65eed86b584"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_cotp_layer.html#ab69a6d8ba00590b4f854b65eed86b584">setTpduNumber</a> (uint8_t tpduNumber)</td></tr>
+<tr class="separator:ab69a6d8ba00590b4f854b65eed86b584"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac10a7c1465ea1be951eee40f36143f42"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_cotp_layer.html#ac10a7c1465ea1be951eee40f36143f42">setLength</a> (uint8_t length) const</td></tr>
 <tr class="separator:ac10a7c1465ea1be951eee40f36143f42"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9f7a980923001c275b2c730b4712dfa3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_cotp_layer.html#a9f7a980923001c275b2c730b4712dfa3">setPduType</a> (uint8_t pduType) const</td></tr>
@@ -522,8 +528,32 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a1ea7dac1aaa1e5a4e1a9fbaa0026e620"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ea7dac1aaa1e5a4e1a9fbaa0026e620">&#9670;&nbsp;</a></span>setLength() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::CotpLayer::setLength </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>length</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Set the value of the length </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">length</td><td>The value of the length </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="ac10a7c1465ea1be951eee40f36143f42"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac10a7c1465ea1be951eee40f36143f42">&#9670;&nbsp;</a></span>setLength()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac10a7c1465ea1be951eee40f36143f42">&#9670;&nbsp;</a></span>setLength() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -543,11 +573,36 @@ Additional Inherited Members</h2></td></tr>
   </table>
   </dd>
 </dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000008">Deprecated:</a></b></dt><dd>Use non-const <a class="el" href="classpcpp_1_1_cotp_layer.html#a1ea7dac1aaa1e5a4e1a9fbaa0026e620">setLength(uint8_t length)</a> instead </dd></dl>
+
+</div>
+</div>
+<a id="a9f8f3b603c955c2951313c6e54424393"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f8f3b603c955c2951313c6e54424393">&#9670;&nbsp;</a></span>setPduType() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::CotpLayer::setPduType </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>pduType</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Set the value of the PDU type </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">pduType</td><td>The number of the PDU type </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
 <a id="a9f7a980923001c275b2c730b4712dfa3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9f7a980923001c275b2c730b4712dfa3">&#9670;&nbsp;</a></span>setPduType()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f7a980923001c275b2c730b4712dfa3">&#9670;&nbsp;</a></span>setPduType() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -561,9 +616,34 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Set the value of the version </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Set the value of the PDU type </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">pduType</td><td>The number of the PDU type </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000009">Deprecated:</a></b></dt><dd>Use non-const <a class="el" href="classpcpp_1_1_cotp_layer.html#a9f8f3b603c955c2951313c6e54424393">setPduType(uint8_t pduType)</a> instead </dd></dl>
+
+</div>
+</div>
+<a id="ab69a6d8ba00590b4f854b65eed86b584"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab69a6d8ba00590b4f854b65eed86b584">&#9670;&nbsp;</a></span>setTpduNumber() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::CotpLayer::setTpduNumber </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>tpduNumber</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Set the value of the TPDU number </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">tpduNumber</td><td>The value of the TPDU number </td></tr>
   </table>
   </dd>
 </dl>
@@ -571,7 +651,7 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <a id="ac774ac4bc6133bbd2336531696a6205e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac774ac4bc6133bbd2336531696a6205e">&#9670;&nbsp;</a></span>setTpduNumber()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac774ac4bc6133bbd2336531696a6205e">&#9670;&nbsp;</a></span>setTpduNumber() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -585,12 +665,13 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Set the value of the version </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Set the value of the TPDU number </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">tpduNumber</td><td>The value of the TPDU number </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000010">Deprecated:</a></b></dt><dd>Use non-const <a class="el" href="classpcpp_1_1_cotp_layer.html#ab69a6d8ba00590b4f854b65eed86b584">setTpduNumber(uint8_t tpduNumber)</a> instead </dd></dl>
 
 </div>
 </div>
@@ -628,7 +709,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_cotp_layer.html">CotpLayer</a></li>
-    <li class="footer">Generated on Sun Dec 20 2026 03:45:20 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 19:49:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

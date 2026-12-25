@@ -108,6 +108,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a7f056c698fa2e02a6a5eea8ef9289549"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_json_serializer.html#a7f056c698fa2e02a6a5eea8ef9289549">JsonSerializer</a> (std::ostream &amp;out, int indent=-1)</td></tr>
 <tr class="separator:a7f056c698fa2e02a6a5eea8ef9289549"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classpcpp_1_1_i_serializer"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classpcpp_1_1_i_serializer')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classpcpp_1_1_i_serializer.html">pcpp::ISerializer</a></td></tr>
+<tr class="memitem:af0dfcb8a7472c44fb0300dfcfc25596a inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memItemLeft" align="right" valign="top"><a id="af0dfcb8a7472c44fb0300dfcfc25596a"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#af0dfcb8a7472c44fb0300dfcfc25596a">ISerializer</a> ()</td></tr>
+<tr class="memdesc:af0dfcb8a7472c44fb0300dfcfc25596a inherit pub_methods_classpcpp_1_1_i_serializer"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a serializer that owns its serialization state. <br /></td></tr>
+<tr class="separator:af0dfcb8a7472c44fb0300dfcfc25596a inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a017a38c60cf3f74149f7243007a9c977 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memItemLeft" align="right" valign="top"><a id="a017a38c60cf3f74149f7243007a9c977"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a017a38c60cf3f74149f7243007a9c977">ISerializer</a> (const <a class="el" href="classpcpp_1_1_i_serializer.html">ISerializer</a> &amp;other)</td></tr>
+<tr class="memdesc:a017a38c60cf3f74149f7243007a9c977 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a copy of a serializer, rebinding the root serializer if needed. <br /></td></tr>
+<tr class="separator:a017a38c60cf3f74149f7243007a9c977 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a27efe87f08154add680b288d65d224ea inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memItemLeft" align="right" valign="top"><a id="a27efe87f08154add680b288d65d224ea"></a>
 virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a27efe87f08154add680b288d65d224ea">~ISerializer</a> ()=default</td></tr>
 <tr class="memdesc:a27efe87f08154add680b288d65d224ea inherit pub_methods_classpcpp_1_1_i_serializer"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroy the serializer. <br /></td></tr>
@@ -116,6 +124,28 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="c
 <tr class="separator:aa9cbcba0325ecf72137deb9aa7fa67bb inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4af9e20f18569f1bfd699b267bacbac7 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_object_scope.html">ObjectScope</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a4af9e20f18569f1bfd699b267bacbac7">writeObject</a> (const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;field)</td></tr>
 <tr class="separator:a4af9e20f18569f1bfd699b267bacbac7 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31ef7cece4a5298b097cb82fd6eeac90 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="structpcpp_1_1_serialization_issue.html">SerializationIssue</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a31ef7cece4a5298b097cb82fd6eeac90">getSerializationIssues</a> () const</td></tr>
+<tr class="separator:a31ef7cece4a5298b097cb82fd6eeac90 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a376a5eb61478cef934cf2389b7d76771 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memItemLeft" align="right" valign="top"><a id="a376a5eb61478cef934cf2389b7d76771"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a376a5eb61478cef934cf2389b7d76771">clearSerializationIssues</a> ()</td></tr>
+<tr class="memdesc:a376a5eb61478cef934cf2389b7d76771 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove all serialization diagnostics. <br /></td></tr>
+<tr class="separator:a376a5eb61478cef934cf2389b7d76771 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c67348bfbafce5f3a1c1f342e27ef6c inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a7c67348bfbafce5f3a1c1f342e27ef6c">recordSerializationIssue</a> (const std::string &amp;context, const std::string &amp;message)</td></tr>
+<tr class="separator:a7c67348bfbafce5f3a1c1f342e27ef6c inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec92df9476ea576b4ec8f4476085a567 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#aec92df9476ea576b4ec8f4476085a567">setStrictSerialization</a> (bool enabled)</td></tr>
+<tr class="separator:aec92df9476ea576b4ec8f4476085a567 inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1fe687e91c7a5f8022295d01c7761e6d inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a1fe687e91c7a5f8022295d01c7761e6d">isStrictSerialization</a> () const</td></tr>
+<tr class="separator:a1fe687e91c7a5f8022295d01c7761e6d inherit pub_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pro_methods_classpcpp_1_1_i_serializer"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classpcpp_1_1_i_serializer')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="classpcpp_1_1_i_serializer.html">pcpp::ISerializer</a></td></tr>
+<tr class="memitem:a76334dfe50028bf4062d532cb683517b inherit pro_methods_classpcpp_1_1_i_serializer"><td class="memTemplParams" colspan="2">template&lt;typename Getter &gt; </td></tr>
+<tr class="memitem:a76334dfe50028bf4062d532cb683517b inherit pro_methods_classpcpp_1_1_i_serializer"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a76334dfe50028bf4062d532cb683517b">tryWriteField</a> (const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;field, Getter &amp;&amp;getter)</td></tr>
+<tr class="separator:a76334dfe50028bf4062d532cb683517b inherit pro_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a166a5fe8f40ae182b3adc635226cfe46 inherit pro_methods_classpcpp_1_1_i_serializer"><td class="memTemplParams" colspan="2">template&lt;typename Getter &gt; </td></tr>
+<tr class="memitem:a166a5fe8f40ae182b3adc635226cfe46 inherit pro_methods_classpcpp_1_1_i_serializer"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_serializer.html#a166a5fe8f40ae182b3adc635226cfe46">tryWriteHexField</a> (const <a class="el" href="structpcpp_1_1_field_descriptor.html">FieldDescriptor</a> &amp;field, Getter &amp;&amp;getter)</td></tr>
+<tr class="separator:a166a5fe8f40ae182b3adc635226cfe46 inherit pro_methods_classpcpp_1_1_i_serializer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Serializer that writes JSON. </p>
@@ -171,7 +201,7 @@ virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="c
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_json_serializer.html">JsonSerializer</a></li>
-    <li class="footer">Generated on Sun Dec 20 2026 03:45:20 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Fri Dec 25 2026 19:49:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>
