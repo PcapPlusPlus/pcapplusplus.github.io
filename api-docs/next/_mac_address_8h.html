@@ -86,7 +86,8 @@ $(document).ready(function(){initNavTree('_mac_address_8h.html',''); initResizab
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Namespaces</a>  </div>
+<a href="#namespaces">Namespaces</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle">
 <div class="title">MacAddress.h File Reference</div>  </div>
 </div><!--header-->
@@ -106,6 +107,7 @@ $(document).ready(function(){initNavTree('_mac_address_8h.html',''); initResizab
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html">pcpp::MacAddress</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.  <a href="classpcpp_1_1_mac_address.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="namespaces"></a>
@@ -113,14 +115,67 @@ Namespaces</h2></td></tr>
 <tr class="memitem:namespacepcpp"><td class="memItemLeft" align="right" valign="top"> &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html">pcpp</a></td></tr>
 <tr class="memdesc:namespacepcpp"><td class="mdescLeft">&#160;</td><td class="mdescRight">The main namespace for the PcapPlusPlus lib. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:abef72981e7e1ba7797913e671c72a156"><td class="memItemLeft" align="right" valign="top">MacAddress&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="_mac_address_8h.html#abef72981e7e1ba7797913e671c72a156">pcpp::literals::operator&quot;&quot;_mac</a> (const char *addrString, size_t size)</td></tr>
+<tr class="memdesc:abef72981e7e1ba7797913e671c72a156"><td class="mdescLeft">&#160;</td><td class="mdescRight">User-defined literal that creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> from a string literal, (e.g. "00:11:22:33:44:55"_mac).  <a href="_mac_address_8h.html#abef72981e7e1ba7797913e671c72a156">More...</a><br /></td></tr>
+<tr class="separator:abef72981e7e1ba7797913e671c72a156"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Function Documentation</h2>
+<a id="abef72981e7e1ba7797913e671c72a156"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abef72981e7e1ba7797913e671c72a156">&#9670;&nbsp;</a></span>operator&quot;&quot;_mac()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">MacAddress pcpp::literals::operator&quot;&quot;_mac </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>addrString</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>size</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>User-defined literal that creates a MacAddress from a string literal, (e.g. "00:11:22:33:44:55"_mac). </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">addrString</td><td>The string literal holding the MAC address. (e.g. "00:11:22:33:44:55"). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">size</td><td>The length of the string literal, in characters, excluding the null terminator. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A MacAddress object built from the given string. </dd></dl>
+
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_b003f564e33ffc88e35d7a9df43b3691.html">Common++</a></li><li class="navelem"><a class="el" href="dir_9a3e9207f3f2c743963c543f58e0ab18.html">header</a></li><li class="navelem"><a class="el" href="_mac_address_8h.html">MacAddress.h</a></li>
-    <li class="footer">Generated on Fri Dec 25 2026 19:49:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sun Dec 27 2026 00:27:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX31 =
 {
+"structpcpp_1_1_win_divert_device_1_1_receive_result.html#a8b4cec7309a13887338f78e0bbc66dc2":[4,0,0,446,1,2],
 "structpcpp_1_1_win_divert_device_1_1_receive_result.html#a9504c41485f435f91082524177b8b966":[4,0,0,446,1,1],
 "structpcpp_1_1_win_divert_device_1_1_send_result.html":[4,0,0,446,2],
 "structpcpp_1_1_win_divert_device_1_1_send_result.html#a568b1c448ecff10f997396f1c885e3c6":[4,0,0,446,2,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX31 =
 "structpcpp_1_1internal_1_1_bool_pack.html":[4,0,0,0,13],
 "structpcpp_1_1internal_1_1_bpf_program_deleter.html":[4,0,0,0,12],
 "structpcpp_1_1internal_1_1_copier.html":[4,0,0,0,3],
-"structpcpp_1_1internal_1_1_copier_3_01_t_00_01std_1_1enable__if__t_3_01std_1_1is__polymorphic_3_01_t_01_4_1_1value_01_4_01_4.html":[4,0,0,0,4],
-"structpcpp_1_1internal_1_1_i_overlapped_wrapper_1_1_overlapped_result.html":[4,0,0,0,17,0]
+"structpcpp_1_1internal_1_1_copier_3_01_t_00_01std_1_1enable__if__t_3_01std_1_1is__polymorphic_3_01_t_01_4_1_1value_01_4_01_4.html":[4,0,0,0,4]
 };

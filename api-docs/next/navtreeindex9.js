@@ -1,5 +1,6 @@
 var NAVTREEINDEX9 =
 {
+"classpcpp_1_1_dhcp_v6_option.html#a0b652ee8615f14cabeefd87aa686d634":[4,0,0,79,2],
 "classpcpp_1_1_dhcp_v6_option.html#a583f8bdd24932c05fcbd63c7390f98bd":[4,0,0,79,1],
 "classpcpp_1_1_dhcp_v6_option.html#a82b1f010b6b7fd95ceb08266f900df03":[4,0,0,79,3],
 "classpcpp_1_1_dhcp_v6_option.html#a8dead03871e36e678eb9f79b78043fd7":[4,0,0,79,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX9 =
 "classpcpp_1_1_do_ip_vehicle_announcement_message.html#ab5ab8f93686448a949e4a1596365402b":[4,0,0,105,5],
 "classpcpp_1_1_do_ip_vehicle_announcement_message.html#ab790dd7f2e0d0d1c334c84aee71e1b8c":[4,0,0,105,15],
 "classpcpp_1_1_do_ip_vehicle_announcement_message.html#ac0bb3a452a45ef1e518a45ea8797f6bf":[4,0,0,105,3],
-"classpcpp_1_1_do_ip_vehicle_announcement_message.html#ac43b99e3f802b4db09c2346f0dbde1a2":[4,0,0,105,17],
-"classpcpp_1_1_do_ip_vehicle_announcement_message.html#ad086af5e337088afc09a2d1568920d20":[4,0,0,105,13]
+"classpcpp_1_1_do_ip_vehicle_announcement_message.html#ac43b99e3f802b4db09c2346f0dbde1a2":[4,0,0,105,17]
 };

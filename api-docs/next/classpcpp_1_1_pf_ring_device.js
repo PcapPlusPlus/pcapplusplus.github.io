@@ -6,7 +6,7 @@ var classpcpp_1_1_pf_ring_device =
       [ "PerFlow", "classpcpp_1_1_pf_ring_device.html#a2a7113725490fea52c9702998e6a8f78a7b91b5daaad7f4b2f754afa4b69f48b6", null ]
     ] ],
     [ "~PfRingDevice", "classpcpp_1_1_pf_ring_device.html#a72463fcbd7eae62523c58fec6ecd2385", null ],
-    [ "close", "classpcpp_1_1_pf_ring_device.html#ad9df26e45654c94c08bfd73c0c18474d", null ],
+    [ "close", "classpcpp_1_1_pf_ring_device.html#a7fe625fe0ed70865c6f1c9ba984dcfa0", null ],
     [ "doUpdateFilter", "classpcpp_1_1_pf_ring_device.html#a97254857e5889f9c58c1db530d256dbe", null ],
     [ "getCurrentCoreId", "classpcpp_1_1_pf_ring_device.html#aa7a1e30e857daf58422bbf82b57c68d5", null ],
     [ "getCurrentThreadStatistics", "classpcpp_1_1_pf_ring_device.html#ab087acddadc1c3f65058f4cf54b09c78", null ],
@@ -21,7 +21,7 @@ var classpcpp_1_1_pf_ring_device =
     [ "isFilterCurrentlySet", "classpcpp_1_1_pf_ring_device.html#aa4088e46b8bd058c6b0832731586dc51", null ],
     [ "isHwClockEnabledForDevice", "classpcpp_1_1_pf_ring_device.html#a3d897e1f5c1f9ef15987b82eff1a736b", null ],
     [ "isOpened", "classpcpp_1_1_pf_ring_device.html#abebacad70351dd3658fb048c42962541", null ],
-    [ "open", "classpcpp_1_1_pf_ring_device.html#a94f3512928cf7ccdb4f8a28532c6ee51", null ],
+    [ "open", "classpcpp_1_1_pf_ring_device.html#ab218c2576925c2181fb5f74f356324f0", null ],
     [ "openMultiRxChannels", "classpcpp_1_1_pf_ring_device.html#a923fa6c928456417a5985be210e3e487", null ],
     [ "openMultiRxChannels", "classpcpp_1_1_pf_ring_device.html#a42fa0b515215e8801f3e5f955dff095c", null ],
     [ "openSingleRxChannel", "classpcpp_1_1_pf_ring_device.html#a4a06e5e4364538de4b4fc71df0153c27", null ],

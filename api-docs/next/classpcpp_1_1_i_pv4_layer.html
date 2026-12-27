@@ -145,23 +145,37 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a9a132f5bd5b57037429322a44208f2fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6dfa29c3f8e93ce0e72d5abb96e59ce8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a6dfa29c3f8e93ce0e72d5abb96e59ce8">setDstIPv4Address</a> (const <a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> &amp;ipAddr)</td></tr>
 <tr class="separator:a6dfa29c3f8e93ce0e72d5abb96e59ce8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5cf53b28a9dea46455a757c008a16382"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a5cf53b28a9dea46455a757c008a16382">isFragment</a> () const</td></tr>
+<tr class="memitem:a5cf53b28a9dea46455a757c008a16382"><td class="memItemLeft" align="right" valign="top"><a id="a5cf53b28a9dea46455a757c008a16382"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a5cf53b28a9dea46455a757c008a16382">isFragment</a> () const</td></tr>
+<tr class="memdesc:a5cf53b28a9dea46455a757c008a16382"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this packet is a fragment (in sense of IP fragmentation), false otherwise. <br /></td></tr>
 <tr class="separator:a5cf53b28a9dea46455a757c008a16382"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad225191b00811a73536485846fd9936d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#ad225191b00811a73536485846fd9936d">isFirstFragment</a> () const</td></tr>
+<tr class="memitem:ad225191b00811a73536485846fd9936d"><td class="memItemLeft" align="right" valign="top"><a id="ad225191b00811a73536485846fd9936d"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#ad225191b00811a73536485846fd9936d">isFirstFragment</a> () const</td></tr>
+<tr class="memdesc:ad225191b00811a73536485846fd9936d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this packet is a fragment (in sense of IP fragmentation) and is the first fragment (which usually contains the L4 header). Return false otherwise (not a fragment or not the first fragment) <br /></td></tr>
 <tr class="separator:ad225191b00811a73536485846fd9936d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8a681d88811ec5256efd270edf2b943d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a8a681d88811ec5256efd270edf2b943d">isLastFragment</a> () const</td></tr>
+<tr class="memitem:a8a681d88811ec5256efd270edf2b943d"><td class="memItemLeft" align="right" valign="top"><a id="a8a681d88811ec5256efd270edf2b943d"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a8a681d88811ec5256efd270edf2b943d">isLastFragment</a> () const</td></tr>
+<tr class="memdesc:a8a681d88811ec5256efd270edf2b943d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this packet is a fragment (in sense of IP fragmentation) and is the last fragment. Return false otherwise (not a fragment or not the last fragment) <br /></td></tr>
 <tr class="separator:a8a681d88811ec5256efd270edf2b943d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1365c034a409a90ef101c336b744980c"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a1365c034a409a90ef101c336b744980c">getFragmentFlags</a> () const</td></tr>
+<tr class="memitem:a1365c034a409a90ef101c336b744980c"><td class="memItemLeft" align="right" valign="top"><a id="a1365c034a409a90ef101c336b744980c"></a>
+uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a1365c034a409a90ef101c336b744980c">getFragmentFlags</a> () const</td></tr>
+<tr class="memdesc:a1365c034a409a90ef101c336b744980c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a bitmask containing the fragmentation flags (e.g IP_DONT_FRAGMENT or IP_MORE_FRAGMENTS) <br /></td></tr>
 <tr class="separator:a1365c034a409a90ef101c336b744980c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ace85267d49ce9ba18d3cbadf4b259296"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#ace85267d49ce9ba18d3cbadf4b259296">getFragmentOffset</a> () const</td></tr>
+<tr class="memitem:ace85267d49ce9ba18d3cbadf4b259296"><td class="memItemLeft" align="right" valign="top"><a id="ace85267d49ce9ba18d3cbadf4b259296"></a>
+uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#ace85267d49ce9ba18d3cbadf4b259296">getFragmentOffset</a> () const</td></tr>
+<tr class="memdesc:ace85267d49ce9ba18d3cbadf4b259296"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the fragment offset in case this packet is a fragment, 0 otherwise. <br /></td></tr>
 <tr class="separator:ace85267d49ce9ba18d3cbadf4b259296"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4fe5a0b8e3de349a6a9bbc941f0d9dd1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_i_pv4_option.html">IPv4Option</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a4fe5a0b8e3de349a6a9bbc941f0d9dd1">getOption</a> (<a class="el" href="namespacepcpp.html#a4ac8e7540b72db061b0078f1e2ca2b68">IPv4OptionTypes</a> option) const</td></tr>
 <tr class="separator:a4fe5a0b8e3de349a6a9bbc941f0d9dd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac4134a33a0fa2991db8243072620c27e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_i_pv4_option.html">IPv4Option</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#ac4134a33a0fa2991db8243072620c27e">getFirstOption</a> () const</td></tr>
+<tr class="memitem:ac4134a33a0fa2991db8243072620c27e"><td class="memItemLeft" align="right" valign="top"><a id="ac4134a33a0fa2991db8243072620c27e"></a>
+<a class="el" href="classpcpp_1_1_i_pv4_option.html">IPv4Option</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#ac4134a33a0fa2991db8243072620c27e">getFirstOption</a> () const</td></tr>
+<tr class="memdesc:ac4134a33a0fa2991db8243072620c27e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the first IPv4 option in the packet. If the current layer contains no options the returned value will contain a logical null (<a class="el" href="classpcpp_1_1_t_l_v_record.html#ac645af1daf82e0062d3c15fe92418801">IPv4Option::isNull()</a> == true) <br /></td></tr>
 <tr class="separator:ac4134a33a0fa2991db8243072620c27e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a04713b91c69ba6eee1f7243b7ccba118"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_i_pv4_option.html">IPv4Option</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a04713b91c69ba6eee1f7243b7ccba118">getNextOption</a> (<a class="el" href="classpcpp_1_1_i_pv4_option.html">IPv4Option</a> &amp;option) const</td></tr>
 <tr class="separator:a04713b91c69ba6eee1f7243b7ccba118"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab7f15e771c6eba1b28432b9d4d97b642"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#ab7f15e771c6eba1b28432b9d4d97b642">getOptionCount</a> () const</td></tr>
+<tr class="memitem:ab7f15e771c6eba1b28432b9d4d97b642"><td class="memItemLeft" align="right" valign="top"><a id="ab7f15e771c6eba1b28432b9d4d97b642"></a>
+size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#ab7f15e771c6eba1b28432b9d4d97b642">getOptionCount</a> () const</td></tr>
+<tr class="memdesc:ab7f15e771c6eba1b28432b9d4d97b642"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of IPv4 options in this layer. <br /></td></tr>
 <tr class="separator:ab7f15e771c6eba1b28432b9d4d97b642"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3582be94404086c66a1432eef261e888"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_i_pv4_option.html">IPv4Option</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a3582be94404086c66a1432eef261e888">addOption</a> (const <a class="el" href="classpcpp_1_1_i_pv4_option_builder.html">IPv4OptionBuilder</a> &amp;optionBuilder)</td></tr>
 <tr class="separator:a3582be94404086c66a1432eef261e888"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -173,7 +187,9 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a03640d65fc57a0b78541a369eec391c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2f15a23dd9617ef6c639679acc16b06a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a2f15a23dd9617ef6c639679acc16b06a">parseNextLayer</a> () override</td></tr>
 <tr class="separator:a2f15a23dd9617ef6c639679acc16b06a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a07a6607ab7cfdf10ffef94f0b1e81541"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a07a6607ab7cfdf10ffef94f0b1e81541">getHeaderLen</a> () const override</td></tr>
+<tr class="memitem:a07a6607ab7cfdf10ffef94f0b1e81541"><td class="memItemLeft" align="right" valign="top"><a id="a07a6607ab7cfdf10ffef94f0b1e81541"></a>
+size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a07a6607ab7cfdf10ffef94f0b1e81541">getHeaderLen</a> () const override</td></tr>
+<tr class="memdesc:a07a6607ab7cfdf10ffef94f0b1e81541"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns size of IPv4 header (including IPv4 options if exist). If the IHL field claims more bytes than the layer actually holds, the size of the layer data is returned instead. <br /></td></tr>
 <tr class="separator:a07a6607ab7cfdf10ffef94f0b1e81541"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d2d3220e332c0b69d890a2dccfdc9da"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_i_pv4_layer.html#a7d2d3220e332c0b69d890a2dccfdc9da">computeCalculateFields</a> () override</td></tr>
 <tr class="separator:a7d2d3220e332c0b69d890a2dccfdc9da"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -578,88 +594,6 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="ac4134a33a0fa2991db8243072620c27e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac4134a33a0fa2991db8243072620c27e">&#9670;&nbsp;</a></span>getFirstOption()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classpcpp_1_1_i_pv4_option.html">IPv4Option</a> pcpp::IPv4Layer::getFirstOption </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The first IPv4 option in the packet. If the current layer contains no options the returned value will contain a logical null (<a class="el" href="classpcpp_1_1_t_l_v_record.html#ac645af1daf82e0062d3c15fe92418801">IPv4Option::isNull()</a> == true) </dd></dl>
-
-</div>
-</div>
-<a id="a1365c034a409a90ef101c336b744980c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1365c034a409a90ef101c336b744980c">&#9670;&nbsp;</a></span>getFragmentFlags()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">uint8_t pcpp::IPv4Layer::getFragmentFlags </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>A bitmask containing the fragmentation flags (e.g IP_DONT_FRAGMENT or IP_MORE_FRAGMENTS) </dd></dl>
-
-</div>
-</div>
-<a id="ace85267d49ce9ba18d3cbadf4b259296"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ace85267d49ce9ba18d3cbadf4b259296">&#9670;&nbsp;</a></span>getFragmentOffset()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">uint16_t pcpp::IPv4Layer::getFragmentOffset </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The fragment offset in case this packet is a fragment, 0 otherwise </dd></dl>
-
-</div>
-</div>
-<a id="a07a6607ab7cfdf10ffef94f0b1e81541"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a07a6607ab7cfdf10ffef94f0b1e81541">&#9670;&nbsp;</a></span>getHeaderLen()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">size_t pcpp::IPv4Layer::getHeaderLen </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>Size of IPv4 header (including IPv4 options if exist). If the IHL field claims more bytes than the layer actually holds, the size of the layer data is returned instead </dd></dl>
-
-<p>Implements <a class="el" href="classpcpp_1_1_layer.html#acabe7022caf7cf5fabcad4b5a0eec832">pcpp::Layer</a>.</p>
-
-</div>
-</div>
 <a id="a0586c258ff6ad5b051cdfab23449b9e0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0586c258ff6ad5b051cdfab23449b9e0">&#9670;&nbsp;</a></span>getIPv4Header()</h2>
 
@@ -733,24 +667,6 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>An <a class="el" href="classpcpp_1_1_i_pv4_option.html">IPv4Option</a> object that contains the first option that matches this type, or logical null (<a class="el" href="classpcpp_1_1_t_l_v_record.html#ac645af1daf82e0062d3c15fe92418801">IPv4Option::isNull()</a> == true) if no such option found </dd></dl>
-
-</div>
-</div>
-<a id="ab7f15e771c6eba1b28432b9d4d97b642"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab7f15e771c6eba1b28432b9d4d97b642">&#9670;&nbsp;</a></span>getOptionCount()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">size_t pcpp::IPv4Layer::getOptionCount </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The number of IPv4 options in this layer </dd></dl>
 
 </div>
 </div>
@@ -877,60 +793,6 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>True if the data is valid and can represent an IPv4 packet </dd></dl>
-
-</div>
-</div>
-<a id="ad225191b00811a73536485846fd9936d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad225191b00811a73536485846fd9936d">&#9670;&nbsp;</a></span>isFirstFragment()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool pcpp::IPv4Layer::isFirstFragment </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>True if this packet is a fragment (in sense of IP fragmentation) and is the first fragment (which usually contains the L4 header). Return false otherwise (not a fragment or not the first fragment) </dd></dl>
-
-</div>
-</div>
-<a id="a5cf53b28a9dea46455a757c008a16382"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5cf53b28a9dea46455a757c008a16382">&#9670;&nbsp;</a></span>isFragment()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool pcpp::IPv4Layer::isFragment </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>True if this packet is a fragment (in sense of IP fragmentation), false otherwise </dd></dl>
-
-</div>
-</div>
-<a id="a8a681d88811ec5256efd270edf2b943d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8a681d88811ec5256efd270edf2b943d">&#9670;&nbsp;</a></span>isLastFragment()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool pcpp::IPv4Layer::isLastFragment </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>True if this packet is a fragment (in sense of IP fragmentation) and is the last fragment. Return false otherwise (not a fragment or not the last fragment) </dd></dl>
 
 </div>
 </div>
@@ -1168,7 +1030,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_i_pv4_layer.html">IPv4Layer</a></li>
-    <li class="footer">Generated on Fri Dec 25 2026 19:49:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sun Dec 27 2026 00:27:07 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

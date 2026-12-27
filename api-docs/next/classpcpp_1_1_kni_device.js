@@ -17,7 +17,7 @@ var classpcpp_1_1_kni_device =
       [ "PROMISC_DISABLE", "classpcpp_1_1_kni_device.html#acfeed0b25fa073d8a74b2d29ca218dc6af75609c56b3e20a626bde24b3867d2dd", null ],
       [ "PROMISC_ENABLE", "classpcpp_1_1_kni_device.html#acfeed0b25fa073d8a74b2d29ca218dc6ab03872103ed6bd45be0db9fe29683edd", null ]
     ] ],
-    [ "close", "classpcpp_1_1_kni_device.html#af1d2bdcdd4ec0ab6db3754af10f0c541", null ],
+    [ "close", "classpcpp_1_1_kni_device.html#ae6564eb13f99746dc5dbae6c19c79f01", null ],
     [ "getLinkState", "classpcpp_1_1_kni_device.html#a65ad16846869b52da79397723cd4e691", null ],
     [ "getMacAddress", "classpcpp_1_1_kni_device.html#a5a5025025675c14d984adde60a3f0c37", null ],
     [ "getMtu", "classpcpp_1_1_kni_device.html#ae95905dfcd2e5aac787e03571cb9fdac", null ],
@@ -27,7 +27,7 @@ var classpcpp_1_1_kni_device =
     [ "handleRequests", "classpcpp_1_1_kni_device.html#ab1c0ad9cc41211075af60930dc591d8e", null ],
     [ "isInitialized", "classpcpp_1_1_kni_device.html#a40f81fc75157860db3c6ff93c70e228f", null ],
     [ "isOpened", "classpcpp_1_1_kni_device.html#a76e00dd3d12bd787ac60ac811952e534", null ],
-    [ "open", "classpcpp_1_1_kni_device.html#a2f66da689a3403a98d3d4f735b79cc50", null ],
+    [ "open", "classpcpp_1_1_kni_device.html#a5120089aaf181a52d92f9851693445d7", null ],
     [ "receivePackets", "classpcpp_1_1_kni_device.html#a52256d09555727c9034037b19aa99c55", null ],
     [ "receivePackets", "classpcpp_1_1_kni_device.html#a85fadba90e945dcbb8915684f862e483", null ],
     [ "receivePackets", "classpcpp_1_1_kni_device.html#a25b6ac64fad904b0c0778acd96b9662c", null ],
