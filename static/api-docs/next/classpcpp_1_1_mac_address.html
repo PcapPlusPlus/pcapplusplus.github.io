@@ -93,46 +93,69 @@ $(document).ready(function(){initNavTree('classpcpp_1_1_mac_address.html',''); i
 </div><!--header-->
 <div class="contents">
 
+<p>Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.  
+ <a href="classpcpp_1_1_mac_address.html#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="_mac_address_8h_source.html">MacAddress.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a7a078d6cd0997e81b1b33b42a9675624"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a7a078d6cd0997e81b1b33b42a9675624">MacAddress</a> ()=default</td></tr>
+<tr class="memitem:a7a078d6cd0997e81b1b33b42a9675624"><td class="memItemLeft" align="right" valign="top"><a id="a7a078d6cd0997e81b1b33b42a9675624"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a7a078d6cd0997e81b1b33b42a9675624">MacAddress</a> ()=default</td></tr>
+<tr class="memdesc:a7a078d6cd0997e81b1b33b42a9675624"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> set to 00:00:00:00:00:00. <br /></td></tr>
 <tr class="separator:a7a078d6cd0997e81b1b33b42a9675624"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a598dff4498c2c11e284dd469626f3a96"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a598dff4498c2c11e284dd469626f3a96">MacAddress</a> (const uint8_t addr[6])</td></tr>
+<tr class="memdesc:a598dff4498c2c11e284dd469626f3a96"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from a byte array of 6 bytes.  <a href="classpcpp_1_1_mac_address.html#a598dff4498c2c11e284dd469626f3a96">More...</a><br /></td></tr>
 <tr class="separator:a598dff4498c2c11e284dd469626f3a96"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7b1cf223e87683eb53ffcba4c756b970"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a7b1cf223e87683eb53ffcba4c756b970">MacAddress</a> (const uint8_t *addr, size_t size)</td></tr>
-<tr class="memdesc:a7b1cf223e87683eb53ffcba4c756b970"><td class="mdescLeft">&#160;</td><td class="mdescRight">A constructor that creates an instance of the class out of a byte array of 6 bytes.  <a href="classpcpp_1_1_mac_address.html#a7b1cf223e87683eb53ffcba4c756b970">More...</a><br /></td></tr>
+<tr class="memdesc:a7b1cf223e87683eb53ffcba4c756b970"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from a byte array of at least 6 bytes.  <a href="classpcpp_1_1_mac_address.html#a7b1cf223e87683eb53ffcba4c756b970">More...</a><br /></td></tr>
 <tr class="separator:a7b1cf223e87683eb53ffcba4c756b970"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a73902a4cbfee4aee51805bb5a72bce12"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a73902a4cbfee4aee51805bb5a72bce12">MacAddress</a> (const std::array&lt; uint8_t, 6 &gt; &amp;addr)</td></tr>
+<tr class="memdesc:a73902a4cbfee4aee51805bb5a72bce12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from a std::array of 6 bytes.  <a href="classpcpp_1_1_mac_address.html#a73902a4cbfee4aee51805bb5a72bce12">More...</a><br /></td></tr>
 <tr class="separator:a73902a4cbfee4aee51805bb5a72bce12"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a257d6fd3d08de6766389f15423ca3e22"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a257d6fd3d08de6766389f15423ca3e22">MacAddress</a> (const std::string &amp;addr)</td></tr>
+<tr class="memdesc:a257d6fd3d08de6766389f15423ca3e22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from a std::string.  <a href="classpcpp_1_1_mac_address.html#a257d6fd3d08de6766389f15423ca3e22">More...</a><br /></td></tr>
 <tr class="separator:a257d6fd3d08de6766389f15423ca3e22"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0f481baf3a799061e5f43f0bcb545dc5"><td class="memTemplParams" colspan="2">template&lt;typename T , typename  = std::enable_if_t&lt;std::is_convertible&lt;T, std::string&gt;::value &amp;&amp; !std::is_array&lt;T&gt;::value&gt;&gt; </td></tr>
 <tr class="memitem:a0f481baf3a799061e5f43f0bcb545dc5"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a0f481baf3a799061e5f43f0bcb545dc5">MacAddress</a> (const T &amp;addr)</td></tr>
+<tr class="memdesc:a0f481baf3a799061e5f43f0bcb545dc5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from <code>T</code>, which is convertible to std::string.  <a href="classpcpp_1_1_mac_address.html#a0f481baf3a799061e5f43f0bcb545dc5">More...</a><br /></td></tr>
 <tr class="separator:a0f481baf3a799061e5f43f0bcb545dc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a061fc3ded901d071ef8754c1e1e6e0cc"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
 <tr class="memitem:a061fc3ded901d071ef8754c1e1e6e0cc"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a061fc3ded901d071ef8754c1e1e6e0cc">MacAddress</a> (const char(&amp;addr)[N])</td></tr>
+<tr class="memdesc:a061fc3ded901d071ef8754c1e1e6e0cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> from character array.  <a href="classpcpp_1_1_mac_address.html#a061fc3ded901d071ef8754c1e1e6e0cc">More...</a><br /></td></tr>
 <tr class="separator:a061fc3ded901d071ef8754c1e1e6e0cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4d1561f4cc845ee612ff061ace76f378"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a4d1561f4cc845ee612ff061ace76f378">MacAddress</a> (uint8_t firstOctet, uint8_t secondOctet, uint8_t thirdOctet, uint8_t fourthOctet, uint8_t fifthOctet, uint8_t sixthOctet)</td></tr>
+<tr class="memdesc:a4d1561f4cc845ee612ff061ace76f378"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from 6 octets.  <a href="classpcpp_1_1_mac_address.html#a4d1561f4cc845ee612ff061ace76f378">More...</a><br /></td></tr>
 <tr class="separator:a4d1561f4cc845ee612ff061ace76f378"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7b540108ab9845bd38291ba78648c3e8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a7b540108ab9845bd38291ba78648c3e8">MacAddress</a> (std::initializer_list&lt; uint8_t &gt; octets)</td></tr>
+<tr class="memdesc:a7b540108ab9845bd38291ba78648c3e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates an instance out of the initializer list. The byte list length should be 6 (as MAC address is 6-byte long).  <a href="classpcpp_1_1_mac_address.html#a7b540108ab9845bd38291ba78648c3e8">More...</a><br /></td></tr>
 <tr class="separator:a7b540108ab9845bd38291ba78648c3e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7b34a561182bcf4626fd60198fc049dd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a7b34a561182bcf4626fd60198fc049dd">operator==</a> (const <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a> &amp;other) const</td></tr>
+<tr class="memdesc:a7b34a561182bcf4626fd60198fc049dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares two <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instances for equality.  <a href="classpcpp_1_1_mac_address.html#a7b34a561182bcf4626fd60198fc049dd">More...</a><br /></td></tr>
 <tr class="separator:a7b34a561182bcf4626fd60198fc049dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af775ddde5994577ba50729c9f1c2ca61"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#af775ddde5994577ba50729c9f1c2ca61">operator!=</a> (const <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a> &amp;other) const</td></tr>
+<tr class="memdesc:af775ddde5994577ba50729c9f1c2ca61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares two <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instances for inequality.  <a href="classpcpp_1_1_mac_address.html#af775ddde5994577ba50729c9f1c2ca61">More...</a><br /></td></tr>
 <tr class="separator:af775ddde5994577ba50729c9f1c2ca61"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0dd5a37e4b8e635e670caf15d5c2d610"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a0dd5a37e4b8e635e670caf15d5c2d610">operator=</a> (std::initializer_list&lt; uint8_t &gt; octets)</td></tr>
+<tr class="memdesc:a0dd5a37e4b8e635e670caf15d5c2d610"><td class="mdescLeft">&#160;</td><td class="mdescRight">Assigns a new value to the <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from an initializer list.  <a href="classpcpp_1_1_mac_address.html#a0dd5a37e4b8e635e670caf15d5c2d610">More...</a><br /></td></tr>
 <tr class="separator:a0dd5a37e4b8e635e670caf15d5c2d610"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac97e371aec192c213ea444f0094255d2"><td class="memItemLeft" align="right" valign="top">const uint8_t *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#ac97e371aec192c213ea444f0094255d2">getRawData</a> () const</td></tr>
+<tr class="memitem:ac97e371aec192c213ea444f0094255d2"><td class="memItemLeft" align="right" valign="top"><a id="ac97e371aec192c213ea444f0094255d2"></a>
+const uint8_t *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#ac97e371aec192c213ea444f0094255d2">getRawData</a> () const</td></tr>
+<tr class="memdesc:ac97e371aec192c213ea444f0094255d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the pointer to raw data array of 6 bytes. <br /></td></tr>
 <tr class="separator:ac97e371aec192c213ea444f0094255d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af0a3d86661b9f91cabaa8924b5ef0493"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#af0a3d86661b9f91cabaa8924b5ef0493">toString</a> () const</td></tr>
+<tr class="memitem:af0a3d86661b9f91cabaa8924b5ef0493"><td class="memItemLeft" align="right" valign="top"><a id="af0a3d86661b9f91cabaa8924b5ef0493"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#af0a3d86661b9f91cabaa8924b5ef0493">toString</a> () const</td></tr>
+<tr class="memdesc:af0a3d86661b9f91cabaa8924b5ef0493"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a std::string representation of the address. <br /></td></tr>
 <tr class="separator:af0a3d86661b9f91cabaa8924b5ef0493"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5ba30ea649bcf0073d6304f4a8517895"><td class="memItemLeft" align="right" valign="top">std::array&lt; uint8_t, 6 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a5ba30ea649bcf0073d6304f4a8517895">toByteArray</a> () const</td></tr>
+<tr class="memitem:a5ba30ea649bcf0073d6304f4a8517895"><td class="memItemLeft" align="right" valign="top"><a id="a5ba30ea649bcf0073d6304f4a8517895"></a>
+std::array&lt; uint8_t, 6 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a5ba30ea649bcf0073d6304f4a8517895">toByteArray</a> () const</td></tr>
+<tr class="memdesc:a5ba30ea649bcf0073d6304f4a8517895"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a std::array representation of the address. <br /></td></tr>
 <tr class="separator:a5ba30ea649bcf0073d6304f4a8517895"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aee73706ca1f0e403adbf4c2f691e7da1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#aee73706ca1f0e403adbf4c2f691e7da1">copyTo</a> (uint8_t **arr) const</td></tr>
+<tr class="memdesc:aee73706ca1f0e403adbf4c2f691e7da1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates a byte array of length 6 and copies address value into it. Array deallocation is user responsibility.  <a href="classpcpp_1_1_mac_address.html#aee73706ca1f0e403adbf4c2f691e7da1">More...</a><br /></td></tr>
 <tr class="separator:aee73706ca1f0e403adbf4c2f691e7da1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a82e5fe5177a45a27f6c9b043b75a47b7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#a82e5fe5177a45a27f6c9b043b75a47b7">copyTo</a> (uint8_t arr[6]) const</td></tr>
+<tr class="memdesc:a82e5fe5177a45a27f6c9b043b75a47b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the MAC address to the user-provided buffer. The buffer must be at least 6 bytes long.  <a href="classpcpp_1_1_mac_address.html#a82e5fe5177a45a27f6c9b043b75a47b7">More...</a><br /></td></tr>
 <tr class="separator:a82e5fe5177a45a27f6c9b043b75a47b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa732d0491a2dc83f3b3cc2b24156ebb"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_mac_address.html#aaa732d0491a2dc83f3b3cc2b24156ebb">copyTo</a> (uint8_t *buffer, size_t size) const</td></tr>
 <tr class="memdesc:aaa732d0491a2dc83f3b3cc2b24156ebb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the address value to a user-provided buffer.  <a href="classpcpp_1_1_mac_address.html#aaa732d0491a2dc83f3b3cc2b24156ebb">More...</a><br /></td></tr>
@@ -153,36 +176,10 @@ static const <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a>&
 <tr class="separator:a7ef4a21dbee2fd868ac13d3a145c3d72"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets </p>
+<div class="textblock"><p>Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets. </p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a7a078d6cd0997e81b1b33b42a9675624"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7a078d6cd0997e81b1b33b42a9675624">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[1/9]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">pcpp::MacAddress::MacAddress </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">default</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>Default constructor for this class. Initializes the address as 00:00:00:00:00:00. </p>
-
-</div>
-</div>
 <a id="a598dff4498c2c11e284dd469626f3a96"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a598dff4498c2c11e284dd469626f3a96">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[2/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a598dff4498c2c11e284dd469626f3a96">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[1/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -204,18 +201,27 @@ static const <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a>&
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A constructor that creates an instance of the class out of a byte array. The byte array length should be 6 (as MAC address is 6-byte long), and the remaining bytes are ignored. If the byte array is invalid, the constructor throws an exception. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from a byte array of 6 bytes. </p>
+<p>The byte array is read byte for byte to construct the MAC address. The first byte in the array corresponds to the first octet of the MAC address, and so on. Any bytes after the first 6 are ignored.</p>
+<dl class="section warning"><dt>Warning</dt><dd>This constructor assumes that the provided array is at least 6 bytes long. Prefer using <a class="el" href="classpcpp_1_1_mac_address.html#a7b1cf223e87683eb53ffcba4c756b970">MacAddress(const uint8_t* addr, size_t size)</a> if the array length is not guaranteed to be at least 6 bytes.</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">addr</td><td>A pointer to the byte array containing 6 bytes representing the MAC address </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section remark"><dt>Remarks</dt><dd>This constructor assumes that the provided array is exactly 6 bytes long. Prefer using the constructor with size parameter if the array length is not guaranteed to be 6 bytes. </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>If the provided pointer is null. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
 <a id="a7b1cf223e87683eb53ffcba4c756b970"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7b1cf223e87683eb53ffcba4c756b970">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[3/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b1cf223e87683eb53ffcba4c756b970">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[2/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -248,7 +254,8 @@ static const <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a>&
 </table>
 </div><div class="memdoc">
 
-<p>A constructor that creates an instance of the class out of a byte array of 6 bytes. </p>
+<p>Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from a byte array of at least 6 bytes. </p>
+<p>The byte array is read byte for byte to construct the MAC address. The first byte in the array corresponds to the first octet of the MAC address, and so on. Any bytes after the first 6 are ignored.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">addr</td><td>The address as a byte array in network byte order </td></tr>
@@ -267,7 +274,7 @@ static const <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a>&
 </div>
 </div>
 <a id="a73902a4cbfee4aee51805bb5a72bce12"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a73902a4cbfee4aee51805bb5a72bce12">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[4/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a73902a4cbfee4aee51805bb5a72bce12">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[3/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -289,7 +296,9 @@ static const <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a>&
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A constructor that creates an instance of the class out of a std::array. The array length should be 6 (as MAC address is 6-byte long). </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from a std::array of 6 bytes. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">addr</td><td>A std::array containing 6 bytes representing the MAC address </td></tr>
   </table>
@@ -299,7 +308,7 @@ static const <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a>&
 </div>
 </div>
 <a id="a257d6fd3d08de6766389f15423ca3e22"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a257d6fd3d08de6766389f15423ca3e22">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[5/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a257d6fd3d08de6766389f15423ca3e22">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[4/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -321,9 +330,17 @@ static const <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a>&
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A constructor that creates an instance of the class out of a std::string. If the string doesn't represent a valid MAC address, the constructor throws an exception. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from a std::string. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">addr</td><td>the string representing the MAC address in format "00:00:00:00:00:00" </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>If the provided string does not represent a valid MAC address. </td></tr>
   </table>
   </dd>
 </dl>
@@ -331,7 +348,7 @@ static const <a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a>&
 </div>
 </div>
 <a id="a0f481baf3a799061e5f43f0bcb545dc5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0f481baf3a799061e5f43f0bcb545dc5">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[6/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f481baf3a799061e5f43f0bcb545dc5">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[5/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -355,9 +372,23 @@ template&lt;typename T , typename  = std::enable_if_t&lt;std::is_convertible&lt;
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A template constructor that creates an instance of the class out of a string convertible to std::string. If the string doesn't represent a valid MAC address, the constructor throws an exception. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from <code>T</code>, which is convertible to std::string. </p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>The type of a scalar value that is convertible to std::string. The type must not be an array type. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">addr</td><td>the string representing the MAC address in format "00:00:00:00:00:00" </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">addr</td><td>An object of type <code>T</code>, which is convertible to std::string, representing the MAC address in format "00:00:00:00:00:00" </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>If the converted string does not represent a valid MAC address. </td></tr>
   </table>
   </dd>
 </dl>
@@ -365,7 +396,7 @@ template&lt;typename T , typename  = std::enable_if_t&lt;std::is_convertible&lt;
 </div>
 </div>
 <a id="a061fc3ded901d071ef8754c1e1e6e0cc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a061fc3ded901d071ef8754c1e1e6e0cc">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[7/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a061fc3ded901d071ef8754c1e1e6e0cc">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[6/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -389,9 +420,24 @@ template&lt;size_t N&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A constructor that creates an instance of the class out of a char array holding a string. The string ends at the first null character or at the end of the array, whichever comes first, so an array without a null terminator is never read past its end. If the string doesn't represent a valid MAC address, the constructor throws an exception. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> from character array. </p>
+<p>The MAC address is read from the character array until the first null character or the end of the array, whichever comes first.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>The size of the character array. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">addr</td><td>the char array holding the MAC address in format "00:00:00:00:00:00" </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>If the provided string does not represent a valid MAC address. </td></tr>
   </table>
   </dd>
 </dl>
@@ -399,7 +445,7 @@ template&lt;size_t N&gt; </div>
 </div>
 </div>
 <a id="a4d1561f4cc845ee612ff061ace76f378"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4d1561f4cc845ee612ff061ace76f378">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[8/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d1561f4cc845ee612ff061ace76f378">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[7/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -455,7 +501,9 @@ template&lt;size_t N&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A constructor that creates an instance of 6 bytes representing the MAC address </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Creates a <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from 6 octets. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">firstOctet</td><td>Represent the first octet in the address </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">secondOctet</td><td>Represent the second octet in the address </td></tr>
@@ -470,7 +518,7 @@ template&lt;size_t N&gt; </div>
 </div>
 </div>
 <a id="a7b540108ab9845bd38291ba78648c3e8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7b540108ab9845bd38291ba78648c3e8">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[9/9]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b540108ab9845bd38291ba78648c3e8">&#9670;&nbsp;</a></span>MacAddress() <span class="overload">[8/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -492,9 +540,17 @@ template&lt;size_t N&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>A constructor that creates an instance out of the initializer list. The byte list length should be 6 (as MAC address is 6-byte long). If the list is invalid, the constructor throws an exception. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Creates an instance out of the initializer list. The byte list length should be 6 (as MAC address is 6-byte long). </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">octets</td><td>An initializer list containing the values of type uint8_t representing the MAC address </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>If the provided initializer list does not contain exactly 6 elements. </td></tr>
   </table>
   </dd>
 </dl>
@@ -525,7 +581,9 @@ template&lt;size_t N&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Allocates a byte array of length 6 and copies address value into it. Array deallocation is user responsibility </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Allocates a byte array of length 6 and copies address value into it. Array deallocation is user responsibility. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">arr</td><td>A pointer to where array will be allocated </td></tr>
   </table>
@@ -609,13 +667,21 @@ template&lt;size_t N&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Gets a pointer to an already allocated byte array and copies the address value to it. This method assumes array allocated size is at least 6 (the size of a MAC address) </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Copies the MAC address to the user-provided buffer. The buffer must be at least 6 bytes long. </p>
+<dl class="section warning"><dt>Warning</dt><dd>This method assumes that the provided array is at least 6 bytes long. Prefer using the copyTo(uint8_t* buffer, size_t size) method if the array length is not guaranteed to be 6 bytes.</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">arr</td><td>A pointer to the array which address will be copied to </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section remark"><dt>Remarks</dt><dd>This method assumes that the provided array is at least 6 bytes long. Prefer using the copyTo(uint8_t* buffer, size_t size) method if the array length is not guaranteed to be 6 bytes. </dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>If the provided pointer is null. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -663,32 +729,6 @@ template&lt;size_t N&gt; </div>
 
 </div>
 </div>
-<a id="ac97e371aec192c213ea444f0094255d2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac97e371aec192c213ea444f0094255d2">&#9670;&nbsp;</a></span>getRawData()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const uint8_t* pcpp::MacAddress::getRawData </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>Returns the pointer to raw data </p><dl class="section return"><dt>Returns</dt><dd>The pointer to raw data </dd></dl>
-
-</div>
-</div>
 <a id="af775ddde5994577ba50729c9f1c2ca61"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af775ddde5994577ba50729c9f1c2ca61">&#9670;&nbsp;</a></span>operator!=()</h2>
 
@@ -712,7 +752,9 @@ template&lt;size_t N&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Overload of the not-equal operator </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Compares two <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instances for inequality. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>The object to compare with </td></tr>
   </table>
@@ -745,9 +787,17 @@ template&lt;size_t N&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Overload of the assignment operator. If the list is invalid, the constructor throws an exception. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Assigns a new value to the <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instance from an initializer list. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">octets</td><td>An initializer list containing the values of type uint8_t representing the MAC address, the length of the list must be equal to 6 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>If the provided initializer list does not contain exactly 6 octets. </td></tr>
   </table>
   </dd>
 </dl>
@@ -777,7 +827,9 @@ template&lt;size_t N&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Overload of the comparison operator. </p><dl class="params"><dt>Parameters</dt><dd>
+
+<p>Compares two <a class="el" href="classpcpp_1_1_mac_address.html" title="Represents L2 MAC addresses. Can be constructed from string or a series of 6 byte octets.">MacAddress</a> instances for equality. </p>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>The object to compare with </td></tr>
   </table>
@@ -787,57 +839,13 @@ template&lt;size_t N&gt; </div>
 
 </div>
 </div>
-<a id="a5ba30ea649bcf0073d6304f4a8517895"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5ba30ea649bcf0073d6304f4a8517895">&#9670;&nbsp;</a></span>toByteArray()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::array&lt;uint8_t, 6&gt; pcpp::MacAddress::toByteArray </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>A 6-byte integer representing the MAC address </dd></dl>
-
-</div>
-</div>
-<a id="af0a3d86661b9f91cabaa8924b5ef0493"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af0a3d86661b9f91cabaa8924b5ef0493">&#9670;&nbsp;</a></span>toString()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::string pcpp::MacAddress::toString </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Returns a std::string representation of the address </p><dl class="section return"><dt>Returns</dt><dd>A string representation of the address </dd></dl>
-
-</div>
-</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_mac_address.html">MacAddress</a></li>
-    <li class="footer">Generated on Fri Dec 25 2026 19:49:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sun Dec 27 2026 00:27:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

@@ -127,11 +127,15 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ab41ca313a68af72ebdd234067c035efe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1e350c5f5c2686900c91a8753f70745b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_query.html">DnsQuery</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a1e350c5f5c2686900c91a8753f70745b">getQuery</a> (const std::string &amp;name, bool exactMatch) const</td></tr>
 <tr class="separator:a1e350c5f5c2686900c91a8753f70745b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ace109477462370e2142dc1ca519154ee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_query.html">DnsQuery</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#ace109477462370e2142dc1ca519154ee">getFirstQuery</a> () const</td></tr>
+<tr class="memitem:ace109477462370e2142dc1ca519154ee"><td class="memItemLeft" align="right" valign="top"><a id="ace109477462370e2142dc1ca519154ee"></a>
+<a class="el" href="classpcpp_1_1_dns_query.html">DnsQuery</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#ace109477462370e2142dc1ca519154ee">getFirstQuery</a> () const</td></tr>
+<tr class="memdesc:ace109477462370e2142dc1ca519154ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the first DNS query in the packet or nullptr if packet doesn't contain any queries. <br /></td></tr>
 <tr class="separator:ace109477462370e2142dc1ca519154ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8919c2d63dca7d0653e18d0cd1081dd1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_query.html">DnsQuery</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a8919c2d63dca7d0653e18d0cd1081dd1">getNextQuery</a> (<a class="el" href="classpcpp_1_1_dns_query.html">DnsQuery</a> *query) const</td></tr>
 <tr class="separator:a8919c2d63dca7d0653e18d0cd1081dd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a647e6683f885b3b75aaacb2665af741d"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a647e6683f885b3b75aaacb2665af741d">getQueryCount</a> () const</td></tr>
+<tr class="memitem:a647e6683f885b3b75aaacb2665af741d"><td class="memItemLeft" align="right" valign="top"><a id="a647e6683f885b3b75aaacb2665af741d"></a>
+size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a647e6683f885b3b75aaacb2665af741d">getQueryCount</a> () const</td></tr>
+<tr class="memdesc:a647e6683f885b3b75aaacb2665af741d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of DNS queries in the packet. <br /></td></tr>
 <tr class="separator:a647e6683f885b3b75aaacb2665af741d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a80db9f0dfb1b6c4641a0357b54e47138"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_query.html">DnsQuery</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a80db9f0dfb1b6c4641a0357b54e47138">addQuery</a> (const std::string &amp;name, <a class="el" href="namespacepcpp.html#ad888578fe7df9849bbfbb10cdf245886">DnsType</a> dnsType, <a class="el" href="namespacepcpp.html#a9a53cd13fb37fed91d2acda175bee7b9">DnsClass</a> dnsClass)</td></tr>
 <tr class="separator:a80db9f0dfb1b6c4641a0357b54e47138"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -143,11 +147,15 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:aa62ae344b6dd0ff36ac17242ba7971e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afaef9bb50d5fc4c2118f2b8f4b9f0ea1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#afaef9bb50d5fc4c2118f2b8f4b9f0ea1">getAnswer</a> (const std::string &amp;name, bool exactMatch) const</td></tr>
 <tr class="separator:afaef9bb50d5fc4c2118f2b8f4b9f0ea1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a03dd71c23b128df508102f22f37c3e4b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a03dd71c23b128df508102f22f37c3e4b">getFirstAnswer</a> () const</td></tr>
+<tr class="memitem:a03dd71c23b128df508102f22f37c3e4b"><td class="memItemLeft" align="right" valign="top"><a id="a03dd71c23b128df508102f22f37c3e4b"></a>
+<a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a03dd71c23b128df508102f22f37c3e4b">getFirstAnswer</a> () const</td></tr>
+<tr class="memdesc:a03dd71c23b128df508102f22f37c3e4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the first DNS answer in the packet or nullptr if packet doesn't contain any answers. <br /></td></tr>
 <tr class="separator:a03dd71c23b128df508102f22f37c3e4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7102c8ac9508e1f6117424ba88c33c3b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a7102c8ac9508e1f6117424ba88c33c3b">getNextAnswer</a> (<a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *answer) const</td></tr>
 <tr class="separator:a7102c8ac9508e1f6117424ba88c33c3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab2db39d9dfa0044636b2b1a90282a90a"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#ab2db39d9dfa0044636b2b1a90282a90a">getAnswerCount</a> () const</td></tr>
+<tr class="memitem:ab2db39d9dfa0044636b2b1a90282a90a"><td class="memItemLeft" align="right" valign="top"><a id="ab2db39d9dfa0044636b2b1a90282a90a"></a>
+size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#ab2db39d9dfa0044636b2b1a90282a90a">getAnswerCount</a> () const</td></tr>
+<tr class="memdesc:ab2db39d9dfa0044636b2b1a90282a90a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of DNS answers in the packet. <br /></td></tr>
 <tr class="separator:ab2db39d9dfa0044636b2b1a90282a90a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ace54e503fc50bdb783230cbcdd32d71a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#ace54e503fc50bdb783230cbcdd32d71a">addAnswer</a> (const std::string &amp;name, <a class="el" href="namespacepcpp.html#ad888578fe7df9849bbfbb10cdf245886">DnsType</a> dnsType, <a class="el" href="namespacepcpp.html#a9a53cd13fb37fed91d2acda175bee7b9">DnsClass</a> dnsClass, uint32_t ttl, <a class="el" href="classpcpp_1_1_i_dns_resource_data.html">IDnsResourceData</a> *data)</td></tr>
 <tr class="separator:ace54e503fc50bdb783230cbcdd32d71a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -159,11 +167,15 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ac8d534e0aac68d7b07af23f50dfb7c3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a48c69904b29447a47b4042424e7fb932"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a48c69904b29447a47b4042424e7fb932">getAuthority</a> (const std::string &amp;name, bool exactMatch) const</td></tr>
 <tr class="separator:a48c69904b29447a47b4042424e7fb932"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9d3eb712860aa5858952e34fd97a6267"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a9d3eb712860aa5858952e34fd97a6267">getFirstAuthority</a> () const</td></tr>
+<tr class="memitem:a9d3eb712860aa5858952e34fd97a6267"><td class="memItemLeft" align="right" valign="top"><a id="a9d3eb712860aa5858952e34fd97a6267"></a>
+<a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a9d3eb712860aa5858952e34fd97a6267">getFirstAuthority</a> () const</td></tr>
+<tr class="memdesc:a9d3eb712860aa5858952e34fd97a6267"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the first DNS authority in the packet or nullptr if packet doesn't contain any authorities. <br /></td></tr>
 <tr class="separator:a9d3eb712860aa5858952e34fd97a6267"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a687ae5806f248d36ce3ca9b7e7191ef4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a687ae5806f248d36ce3ca9b7e7191ef4">getNextAuthority</a> (<a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *authority) const</td></tr>
 <tr class="separator:a687ae5806f248d36ce3ca9b7e7191ef4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa67e72b9b1a28340b2c0f3fc7216524a"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#aa67e72b9b1a28340b2c0f3fc7216524a">getAuthorityCount</a> () const</td></tr>
+<tr class="memitem:aa67e72b9b1a28340b2c0f3fc7216524a"><td class="memItemLeft" align="right" valign="top"><a id="aa67e72b9b1a28340b2c0f3fc7216524a"></a>
+size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#aa67e72b9b1a28340b2c0f3fc7216524a">getAuthorityCount</a> () const</td></tr>
+<tr class="memdesc:aa67e72b9b1a28340b2c0f3fc7216524a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of DNS authorities in the packet. <br /></td></tr>
 <tr class="separator:aa67e72b9b1a28340b2c0f3fc7216524a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab82d02a7bd0add2923b77739d807f00f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#ab82d02a7bd0add2923b77739d807f00f">addAuthority</a> (const std::string &amp;name, <a class="el" href="namespacepcpp.html#ad888578fe7df9849bbfbb10cdf245886">DnsType</a> dnsType, <a class="el" href="namespacepcpp.html#a9a53cd13fb37fed91d2acda175bee7b9">DnsClass</a> dnsClass, uint32_t ttl, <a class="el" href="classpcpp_1_1_i_dns_resource_data.html">IDnsResourceData</a> *data)</td></tr>
 <tr class="separator:ab82d02a7bd0add2923b77739d807f00f"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -175,11 +187,15 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ae957f7b50adade0c014ab8007f4009bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5f5c565893d83e77bfd9c8d1bdbc6138"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a5f5c565893d83e77bfd9c8d1bdbc6138">getAdditionalRecord</a> (const std::string &amp;name, bool exactMatch) const</td></tr>
 <tr class="separator:a5f5c565893d83e77bfd9c8d1bdbc6138"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a89344ae5f11f82fd8ec39286c2c6155c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a89344ae5f11f82fd8ec39286c2c6155c">getFirstAdditionalRecord</a> () const</td></tr>
+<tr class="memitem:a89344ae5f11f82fd8ec39286c2c6155c"><td class="memItemLeft" align="right" valign="top"><a id="a89344ae5f11f82fd8ec39286c2c6155c"></a>
+<a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a89344ae5f11f82fd8ec39286c2c6155c">getFirstAdditionalRecord</a> () const</td></tr>
+<tr class="memdesc:a89344ae5f11f82fd8ec39286c2c6155c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the first DNS additional record in the packet or nullptr if packet doesn't contain any additional records. <br /></td></tr>
 <tr class="separator:a89344ae5f11f82fd8ec39286c2c6155c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac9f8e189bbce677dfbf0508c45bb3310"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#ac9f8e189bbce677dfbf0508c45bb3310">getNextAdditionalRecord</a> (<a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *additionalRecord) const</td></tr>
 <tr class="separator:ac9f8e189bbce677dfbf0508c45bb3310"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af097c5a204e4f1c5d44615ac55e220b3"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#af097c5a204e4f1c5d44615ac55e220b3">getAdditionalRecordCount</a> () const</td></tr>
+<tr class="memitem:af097c5a204e4f1c5d44615ac55e220b3"><td class="memItemLeft" align="right" valign="top"><a id="af097c5a204e4f1c5d44615ac55e220b3"></a>
+size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#af097c5a204e4f1c5d44615ac55e220b3">getAdditionalRecordCount</a> () const</td></tr>
+<tr class="memdesc:af097c5a204e4f1c5d44615ac55e220b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of DNS additional records in the packet. <br /></td></tr>
 <tr class="separator:af097c5a204e4f1c5d44615ac55e220b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0dd1af1576d477b722995c94a15c94f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a0dd1af1576d477b722995c94a15c94f5">addAdditionalRecord</a> (const std::string &amp;name, <a class="el" href="namespacepcpp.html#ad888578fe7df9849bbfbb10cdf245886">DnsType</a> dnsType, <a class="el" href="namespacepcpp.html#a9a53cd13fb37fed91d2acda175bee7b9">DnsClass</a> dnsClass, uint32_t ttl, <a class="el" href="classpcpp_1_1_i_dns_resource_data.html">IDnsResourceData</a> *data)</td></tr>
 <tr class="separator:a0dd1af1576d477b722995c94a15c94f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -195,7 +211,9 @@ Public Member Functions</h2></td></tr>
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#ab627b59fa753737f4fd8f61a961f1c3b">parseNextLayer</a> () override</td></tr>
 <tr class="memdesc:ab627b59fa753737f4fd8f61a961f1c3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does nothing for this layer (<a class="el" href="classpcpp_1_1_dns_layer.html">DnsLayer</a> is always last) <br /></td></tr>
 <tr class="separator:ab627b59fa753737f4fd8f61a961f1c3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a133cb88fd6984bdc4a48a60c143f2ff7"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a133cb88fd6984bdc4a48a60c143f2ff7">getHeaderLen</a> () const override</td></tr>
+<tr class="memitem:a133cb88fd6984bdc4a48a60c143f2ff7"><td class="memItemLeft" align="right" valign="top"><a id="a133cb88fd6984bdc4a48a60c143f2ff7"></a>
+size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a133cb88fd6984bdc4a48a60c143f2ff7">getHeaderLen</a> () const override</td></tr>
+<tr class="memdesc:a133cb88fd6984bdc4a48a60c143f2ff7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the size of the DNS data in the packet including the DNS header and size of all queries, answers, authorities and additional records. <br /></td></tr>
 <tr class="separator:a133cb88fd6984bdc4a48a60c143f2ff7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a73c2d8737c0dd6593def4bedcefc0003"><td class="memItemLeft" align="right" valign="top"><a id="a73c2d8737c0dd6593def4bedcefc0003"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_dns_layer.html#a73c2d8737c0dd6593def4bedcefc0003">computeCalculateFields</a> () override</td></tr>
@@ -805,24 +823,6 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="af097c5a204e4f1c5d44615ac55e220b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af097c5a204e4f1c5d44615ac55e220b3">&#9670;&nbsp;</a></span>getAdditionalRecordCount()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">size_t pcpp::DnsLayer::getAdditionalRecordCount </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The number of DNS additional records in the packet </dd></dl>
-
-</div>
-</div>
 <a id="afaef9bb50d5fc4c2118f2b8f4b9f0ea1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afaef9bb50d5fc4c2118f2b8f4b9f0ea1">&#9670;&nbsp;</a></span>getAnswer()</h2>
 
@@ -856,24 +856,6 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The first matching DNS answer or nullptr if no answers were found </dd></dl>
-
-</div>
-</div>
-<a id="ab2db39d9dfa0044636b2b1a90282a90a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab2db39d9dfa0044636b2b1a90282a90a">&#9670;&nbsp;</a></span>getAnswerCount()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">size_t pcpp::DnsLayer::getAnswerCount </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The number of DNS answers in the packet </dd></dl>
 
 </div>
 </div>
@@ -913,24 +895,6 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="aa67e72b9b1a28340b2c0f3fc7216524a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa67e72b9b1a28340b2c0f3fc7216524a">&#9670;&nbsp;</a></span>getAuthorityCount()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">size_t pcpp::DnsLayer::getAuthorityCount </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The number of DNS authorities in the packet </dd></dl>
-
-</div>
-</div>
 <a id="ab41ca313a68af72ebdd234067c035efe"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab41ca313a68af72ebdd234067c035efe">&#9670;&nbsp;</a></span>getDnsHeader()</h2>
 
@@ -946,106 +910,6 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Get a pointer to the DNS header (as opposed to the DNS data which is the queries, answers, etc. Data can be retrieved through the other methods of this layer. Notice the return value points directly to the data, so every change will change the actual packet data </p><dl class="section return"><dt>Returns</dt><dd>A pointer to the <a class="el" href="structpcpp_1_1dnshdr.html">dnshdr</a> </dd></dl>
-
-</div>
-</div>
-<a id="a89344ae5f11f82fd8ec39286c2c6155c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a89344ae5f11f82fd8ec39286c2c6155c">&#9670;&nbsp;</a></span>getFirstAdditionalRecord()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a>* pcpp::DnsLayer::getFirstAdditionalRecord </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The first DNS additional record in the packet or nullptr if packet doesn't contain any additional records </dd></dl>
-
-</div>
-</div>
-<a id="a03dd71c23b128df508102f22f37c3e4b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a03dd71c23b128df508102f22f37c3e4b">&#9670;&nbsp;</a></span>getFirstAnswer()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a>* pcpp::DnsLayer::getFirstAnswer </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The first DNS answer in the packet or nullptr if packet doesn't contain any answers </dd></dl>
-
-</div>
-</div>
-<a id="a9d3eb712860aa5858952e34fd97a6267"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9d3eb712860aa5858952e34fd97a6267">&#9670;&nbsp;</a></span>getFirstAuthority()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classpcpp_1_1_dns_resource.html">DnsResource</a>* pcpp::DnsLayer::getFirstAuthority </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The first DNS authority in the packet or nullptr if packet doesn't contain any authorities </dd></dl>
-
-</div>
-</div>
-<a id="ace109477462370e2142dc1ca519154ee"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ace109477462370e2142dc1ca519154ee">&#9670;&nbsp;</a></span>getFirstQuery()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classpcpp_1_1_dns_query.html">DnsQuery</a>* pcpp::DnsLayer::getFirstQuery </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The first DNS query in the packet or nullptr if packet doesn't contain any queries </dd></dl>
-
-</div>
-</div>
-<a id="a133cb88fd6984bdc4a48a60c143f2ff7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a133cb88fd6984bdc4a48a60c143f2ff7">&#9670;&nbsp;</a></span>getHeaderLen()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">size_t pcpp::DnsLayer::getHeaderLen </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The size of the DNS data in the packet including he DNS header and size of all queries, answers, authorities and additional records </dd></dl>
-
-<p>Implements <a class="el" href="classpcpp_1_1_layer.html#acabe7022caf7cf5fabcad4b5a0eec832">pcpp::Layer</a>.</p>
 
 </div>
 </div>
@@ -1210,24 +1074,6 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The first matching DNS query or nullptr if no queries were found </dd></dl>
-
-</div>
-</div>
-<a id="a647e6683f885b3b75aaacb2665af741d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a647e6683f885b3b75aaacb2665af741d">&#9670;&nbsp;</a></span>getQueryCount()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">size_t pcpp::DnsLayer::getQueryCount </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The number of DNS queries in the packet </dd></dl>
 
 </div>
 </div>
@@ -1655,7 +1501,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_dns_layer.html">DnsLayer</a></li>
-    <li class="footer">Generated on Fri Dec 25 2026 19:49:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Sun Dec 27 2026 00:27:06 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>
