@@ -132,7 +132,7 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a42adb4598a5b51a18125eaee1d10f261"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3e1cb850b7a87e2ab11a3184c9c868b5"><td class="memItemLeft" align="right" valign="top"><a id="a3e1cb850b7a87e2ab11a3184c9c868b5"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_nflog_layer.html#a3e1cb850b7a87e2ab11a3184c9c868b5">computeCalculateFields</a> () override</td></tr>
-<tr class="memdesc:a3e1cb850b7a87e2ab11a3184c9c868b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does nothing for this layer. <br /></td></tr>
+<tr class="memdesc:a3e1cb850b7a87e2ab11a3184c9c868b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the length of the NFULA_PAYLOAD TLV according to the size of the encapsulated data. <br /></td></tr>
 <tr class="separator:a3e1cb850b7a87e2ab11a3184c9c868b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab70a03c21c5cda4dc3a15bdfeaad3ce2"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_nflog_layer.html#ab70a03c21c5cda4dc3a15bdfeaad3ce2">toString</a> () const override</td></tr>
 <tr class="separator:ab70a03c21c5cda4dc3a15bdfeaad3ce2"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -328,7 +328,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>Size of <a class="el" href="structpcpp_1_1nflog__header.html">nflog_header</a> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The size of the <a class="el" href="structpcpp_1_1nflog__header.html">nflog_header</a>, the TLVs that come before the NFULA_PAYLOAD TLV and the length and type fields of the NFULA_PAYLOAD TLV, i.e. the offset where the encapsulated data begins. If there is no NFULA_PAYLOAD TLV, the size of the <a class="el" href="structpcpp_1_1nflog__header.html">nflog_header</a> and all of the valid TLVs is returned </dd></dl>
 
 <p>Implements <a class="el" href="classpcpp_1_1_layer.html#acabe7022caf7cf5fabcad4b5a0eec832">pcpp::Layer</a>.</p>
 
@@ -590,7 +590,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_nflog_layer.html">NflogLayer</a></li>
-    <li class="footer">Generated on Sun Dec 27 2026 00:27:07 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Mon Dec 28 2026 08:27:27 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>
