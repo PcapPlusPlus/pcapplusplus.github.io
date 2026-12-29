@@ -2757,6 +2757,12 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hre
 <tr class="separator:abf3bfbe836ec11af9350526ef8023380"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7a59a2b4aeef3b2efca9a56bd1525d2e"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a7a59a2b4aeef3b2efca9a56bd1525d2e">netToHost32</a> (uint32_t net)</td></tr>
 <tr class="separator:a7a59a2b4aeef3b2efca9a56bd1525d2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c7fb29d25821eb07a536db5e6b07056"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:a0c7fb29d25821eb07a536db5e6b07056"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a0c7fb29d25821eb07a536db5e6b07056">hostToNet</a> (T host, uint8_t *buffer)</td></tr>
+<tr class="separator:a0c7fb29d25821eb07a536db5e6b07056"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a182bea77ec1d85273430dc7d4a1bb3c5"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:a182bea77ec1d85273430dc7d4a1bb3c5"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a182bea77ec1d85273430dc7d4a1bb3c5">netToHost</a> (const uint8_t *buffer)</td></tr>
+<tr class="separator:a182bea77ec1d85273430dc7d4a1bb3c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a91e8e0286bdb26cfb711ebdd68df4546"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#a91e8e0286bdb26cfb711ebdd68df4546">operator&lt;&lt;</a> (std::ostream &amp;os, <a class="el" href="classpcpp_1_1_gvcp_layer.html#a34f136b6139c35f0895ef38c44189e52">GvcpLayer::GvcpCommand</a> command)</td></tr>
 <tr class="separator:a91e8e0286bdb26cfb711ebdd68df4546"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af0ac213d7eb2db319108ea52c1b3ba2a"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacepcpp.html#af0ac213d7eb2db319108ea52c1b3ba2a">operator&lt;&lt;</a> (std::ostream &amp;os, <a class="el" href="classpcpp_1_1_gvcp_acknowledge_layer.html#af9e9ce004dd659870d0191a16c80425b">GvcpAcknowledgeLayer::GvcpResponseStatus</a> status)</td></tr>
@@ -7675,6 +7681,57 @@ template&lt;typename IPAddrT &gt; </div>
 
 </div>
 </div>
+<a id="a0c7fb29d25821eb07a536db5e6b07056"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c7fb29d25821eb07a536db5e6b07056">&#9670;&nbsp;</a></span>hostToNet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void pcpp::hostToNet </td>
+          <td>(</td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>host</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8_t *&#160;</td>
+          <td class="paramname"><em>buffer</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Writes an integer in network byte order. The buffer may be unaligned. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Either uint16_t or uint32_t </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">host</td><td>Value in host byte order </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">buffer</td><td>Destination with at least sizeof(T) writable bytes </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="aafb06a06afd919ad4d81a7cc209b6416"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aafb06a06afd919ad4d81a7cc209b6416">&#9670;&nbsp;</a></span>hostToNet16()</h2>
 
@@ -7836,6 +7893,47 @@ template&lt;typename IPAddrT &gt; </div>
   </dd>
 </dl>
 <dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000004">Deprecated:</a></b></dt><dd>Please use std::this_thread::sleep_for(). It is a standard C++ (since C++11) method which is already cross-platform </dd></dl>
+
+</div>
+</div>
+<a id="a182bea77ec1d85273430dc7d4a1bb3c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a182bea77ec1d85273430dc7d4a1bb3c5">&#9670;&nbsp;</a></span>netToHost()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T pcpp::netToHost </td>
+          <td>(</td>
+          <td class="paramtype">const uint8_t *&#160;</td>
+          <td class="paramname"><em>buffer</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Reads an integer in network byte order. The buffer may be unaligned. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>Either uint16_t or uint32_t </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">buffer</td><td>Source with at least sizeof(T) readable bytes </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The value in host byte order </dd></dl>
 
 </div>
 </div>
@@ -8029,7 +8127,7 @@ template&lt;typename IPAddrT &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 08:27:26 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 08:04:19 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

@@ -120,11 +120,15 @@ Classes</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a31f4e16ce84f1f9afcf760ec248ea2f6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structpcpp_1_1igmp__header.html">igmp_header</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#a31f4e16ce84f1f9afcf760ec248ea2f6">getIgmpHeader</a> () const</td></tr>
 <tr class="separator:a31f4e16ce84f1f9afcf760ec248ea2f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a07c11f45caa87167f3f5091c6bc1067f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#a07c11f45caa87167f3f5091c6bc1067f">getGroupAddress</a> () const</td></tr>
+<tr class="memitem:a07c11f45caa87167f3f5091c6bc1067f"><td class="memItemLeft" align="right" valign="top"><a id="a07c11f45caa87167f3f5091c6bc1067f"></a>
+<a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#a07c11f45caa87167f3f5091c6bc1067f">getGroupAddress</a> () const</td></tr>
+<tr class="memdesc:a07c11f45caa87167f3f5091c6bc1067f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the IPv4 multicast address stored in <a class="el" href="structpcpp_1_1igmp__header.html#a7cb1aa348a4ce129e4c34f05afd9bf95" title="This is the multicast address being queried when sending a Group-Specific or Group-and-Source-Specifi...">igmp_header::groupAddress</a>. <br /></td></tr>
 <tr class="separator:a07c11f45caa87167f3f5091c6bc1067f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2a09455ff572e33373e16a5eda6a4486"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#a2a09455ff572e33373e16a5eda6a4486">setGroupAddress</a> (const <a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> &amp;groupAddr)</td></tr>
 <tr class="separator:a2a09455ff572e33373e16a5eda6a4486"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7667561a5380f9ed3698a90b36c358a1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacepcpp.html#ad59f90b2f755654b75205c3e06fb2bd8">IgmpType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#a7667561a5380f9ed3698a90b36c358a1">getType</a> () const</td></tr>
+<tr class="memitem:a7667561a5380f9ed3698a90b36c358a1"><td class="memItemLeft" align="right" valign="top"><a id="a7667561a5380f9ed3698a90b36c358a1"></a>
+<a class="el" href="namespacepcpp.html#ad59f90b2f755654b75205c3e06fb2bd8">IgmpType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#a7667561a5380f9ed3698a90b36c358a1">getType</a> () const</td></tr>
+<tr class="memdesc:a7667561a5380f9ed3698a90b36c358a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the IGMP type set in <a class="el" href="structpcpp_1_1igmp__header.html#a38773a7e9464e7e366ec07b73cfbfdd2" title="Indicates the message type. The enum for message type is pcpp::IgmpType.">igmp_header::type</a> as <a class="el" href="namespacepcpp.html#ad59f90b2f755654b75205c3e06fb2bd8" title="IGMP message types.">IgmpType</a> enum. Notice that if <a class="el" href="structpcpp_1_1igmp__header.html#a38773a7e9464e7e366ec07b73cfbfdd2" title="Indicates the message type. The enum for message type is pcpp::IgmpType.">igmp_header::type</a> contains a value that doesn't appear in the <a class="el" href="namespacepcpp.html#ad59f90b2f755654b75205c3e06fb2bd8" title="IGMP message types.">IgmpType</a> enum, <a class="el" href="namespacepcpp.html#ad59f90b2f755654b75205c3e06fb2bd8a521b2cf2cf22d4f523c9aa8e0003d58d" title="Unknown message type.">IgmpType_Unknown</a> will be returned. <br /></td></tr>
 <tr class="separator:a7667561a5380f9ed3698a90b36c358a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa5da5a6be635a67d4d1de24b74a0a6db"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#aa5da5a6be635a67d4d1de24b74a0a6db">setType</a> (<a class="el" href="namespacepcpp.html#ad59f90b2f755654b75205c3e06fb2bd8">IgmpType</a> type)</td></tr>
 <tr class="separator:aa5da5a6be635a67d4d1de24b74a0a6db"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -132,7 +136,9 @@ Public Member Functions</h2></td></tr>
 void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#a4aaed0580825ed726ad903bf7eaa23ff">parseNextLayer</a> () override</td></tr>
 <tr class="memdesc:a4aaed0580825ed726ad903bf7eaa23ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does nothing for this layer (IGMP layer is always last) <br /></td></tr>
 <tr class="separator:a4aaed0580825ed726ad903bf7eaa23ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a47afc4761e3836096797186fb9eb889d"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#a47afc4761e3836096797186fb9eb889d">getHeaderLen</a> () const override</td></tr>
+<tr class="memitem:a47afc4761e3836096797186fb9eb889d"><td class="memItemLeft" align="right" valign="top"><a id="a47afc4761e3836096797186fb9eb889d"></a>
+size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#a47afc4761e3836096797186fb9eb889d">getHeaderLen</a> () const override</td></tr>
+<tr class="memdesc:a47afc4761e3836096797186fb9eb889d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the size of the IGMP header = 8B. <br /></td></tr>
 <tr class="separator:a47afc4761e3836096797186fb9eb889d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a11521c0c851d7c0d873af9784fdccfe4"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classpcpp_1_1_igmp_layer.html#a11521c0c851d7c0d873af9784fdccfe4">toString</a> () const override</td></tr>
 <tr class="separator:a11521c0c851d7c0d873af9784fdccfe4"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -241,62 +247,6 @@ Additional Inherited Members</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A base class for all IGMP (Internet Group Management Protocol) protocol classes. This is an abstract class and cannot be instantiated, only its child classes can be instantiated. The inherited classes represent the different versions of the protocol: IGMPv1, IGMPv2 and IGMPv3 </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="a07c11f45caa87167f3f5091c6bc1067f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a07c11f45caa87167f3f5091c6bc1067f">&#9670;&nbsp;</a></span>getGroupAddress()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> pcpp::IgmpLayer::getGroupAddress </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The IPv4 multicast address stored <a class="el" href="structpcpp_1_1igmp__header.html#a7cb1aa348a4ce129e4c34f05afd9bf95" title="This is the multicast address being queried when sending a Group-Specific or Group-and-Source-Specifi...">igmp_header::groupAddress</a> </dd></dl>
-
-</div>
-</div>
-<a id="a47afc4761e3836096797186fb9eb889d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a47afc4761e3836096797186fb9eb889d">&#9670;&nbsp;</a></span>getHeaderLen()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">size_t pcpp::IgmpLayer::getHeaderLen </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>Size of IGMP header = 8B </dd></dl>
-
-<p>Implements <a class="el" href="classpcpp_1_1_layer.html#acabe7022caf7cf5fabcad4b5a0eec832">pcpp::Layer</a>.</p>
-
-<p>Reimplemented in <a class="el" href="classpcpp_1_1_igmp_v3_report_layer.html#a556cf4fcf0795ee0bd53c3ee72bfb9ce">pcpp::IgmpV3ReportLayer</a>, and <a class="el" href="classpcpp_1_1_igmp_v3_query_layer.html#a5f223b3b1d47754319bd1b6dad2d0477">pcpp::IgmpV3QueryLayer</a>.</p>
-
-</div>
-</div>
 <a id="a31f4e16ce84f1f9afcf760ec248ea2f6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a31f4e16ce84f1f9afcf760ec248ea2f6">&#9670;&nbsp;</a></span>getIgmpHeader()</h2>
 
@@ -399,24 +349,6 @@ Additional Inherited Members</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>The OSI Model layer this protocol belongs to </dd></dl>
 
 <p>Implements <a class="el" href="classpcpp_1_1_layer.html#af9e51f48a58a3b0dcd1a7341111c66e0">pcpp::Layer</a>.</p>
-
-</div>
-</div>
-<a id="a7667561a5380f9ed3698a90b36c358a1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7667561a5380f9ed3698a90b36c358a1">&#9670;&nbsp;</a></span>getType()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="namespacepcpp.html#ad59f90b2f755654b75205c3e06fb2bd8">IgmpType</a> pcpp::IgmpLayer::getType </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>IGMP type set in <a class="el" href="structpcpp_1_1igmp__header.html#a38773a7e9464e7e366ec07b73cfbfdd2" title="Indicates the message type. The enum for message type is pcpp::IgmpType.">igmp_header::type</a> as <a class="el" href="namespacepcpp.html#ad59f90b2f755654b75205c3e06fb2bd8" title="IGMP message types.">IgmpType</a> enum. Notice that if <a class="el" href="structpcpp_1_1igmp__header.html#a38773a7e9464e7e366ec07b73cfbfdd2" title="Indicates the message type. The enum for message type is pcpp::IgmpType.">igmp_header::type</a> contains a value that doesn't appear in the <a class="el" href="namespacepcpp.html#ad59f90b2f755654b75205c3e06fb2bd8" title="IGMP message types.">IgmpType</a> enum, <a class="el" href="namespacepcpp.html#ad59f90b2f755654b75205c3e06fb2bd8a521b2cf2cf22d4f523c9aa8e0003d58d" title="Unknown message type.">IgmpType_Unknown</a> will be returned </dd></dl>
 
 </div>
 </div>
@@ -539,7 +471,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="classpcpp_1_1_igmp_layer.html">IgmpLayer</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 08:27:27 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 08:04:20 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

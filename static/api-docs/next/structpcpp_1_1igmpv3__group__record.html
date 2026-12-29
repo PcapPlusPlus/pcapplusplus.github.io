@@ -97,13 +97,19 @@ $(document).ready(function(){initNavTree('structpcpp_1_1igmpv3__group__record.ht
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aaae3544fdb90f3d2d02ad405af1ca4ab"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1igmpv3__group__record.html#aaae3544fdb90f3d2d02ad405af1ca4ab">getMulticastAddress</a> () const</td></tr>
+<tr class="memitem:aaae3544fdb90f3d2d02ad405af1ca4ab"><td class="memItemLeft" align="right" valign="top"><a id="aaae3544fdb90f3d2d02ad405af1ca4ab"></a>
+<a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1igmpv3__group__record.html#aaae3544fdb90f3d2d02ad405af1ca4ab">getMulticastAddress</a> () const</td></tr>
+<tr class="memdesc:aaae3544fdb90f3d2d02ad405af1ca4ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the multicast address in <a class="el" href="structpcpp_1_1igmpv3__group__record.html#a7ccef33a9eb41a061d180b96b8b8c41f" title="Contains the IP multicast address to which this Group Record pertains.">igmpv3_group_record::multicastAddress</a> as an <a class="el" href="classpcpp_1_1_i_pv4_address.html" title="Represents an IPv4 address (of type XXX.XXX.XXX.XXX)">IPv4Address</a> instance. <br /></td></tr>
 <tr class="separator:aaae3544fdb90f3d2d02ad405af1ca4ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad92e2db0f20e6891e04bf155ed16d4fa"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1igmpv3__group__record.html#ad92e2db0f20e6891e04bf155ed16d4fa">getSourceAddressCount</a> () const</td></tr>
+<tr class="memitem:ad92e2db0f20e6891e04bf155ed16d4fa"><td class="memItemLeft" align="right" valign="top"><a id="ad92e2db0f20e6891e04bf155ed16d4fa"></a>
+uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1igmpv3__group__record.html#ad92e2db0f20e6891e04bf155ed16d4fa">getSourceAddressCount</a> () const</td></tr>
+<tr class="memdesc:ad92e2db0f20e6891e04bf155ed16d4fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of source addresses in this group record. <br /></td></tr>
 <tr class="separator:ad92e2db0f20e6891e04bf155ed16d4fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad775201a9482d1abca257114e6960214"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1igmpv3__group__record.html#ad775201a9482d1abca257114e6960214">getSourceAddressAtIndex</a> (int index) const</td></tr>
 <tr class="separator:ad775201a9482d1abca257114e6960214"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4ce67cfb753ba29691d2f8c60b31d764"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1igmpv3__group__record.html#a4ce67cfb753ba29691d2f8c60b31d764">getRecordLen</a> () const</td></tr>
+<tr class="memitem:a4ce67cfb753ba29691d2f8c60b31d764"><td class="memItemLeft" align="right" valign="top"><a id="a4ce67cfb753ba29691d2f8c60b31d764"></a>
+size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structpcpp_1_1igmpv3__group__record.html#a4ce67cfb753ba29691d2f8c60b31d764">getRecordLen</a> () const</td></tr>
+<tr class="memdesc:a4ce67cfb753ba29691d2f8c60b31d764"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the total size in bytes of the group record. <br /></td></tr>
 <tr class="separator:a4ce67cfb753ba29691d2f8c60b31d764"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
@@ -132,50 +138,6 @@ uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="s
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A block of fields containing information pertaining to the sender's membership in a single multicast group on the interface from which the Report is sent. Relevant only for IGMPv3 membership report messages </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="aaae3544fdb90f3d2d02ad405af1ca4ab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaae3544fdb90f3d2d02ad405af1ca4ab">&#9670;&nbsp;</a></span>getMulticastAddress()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classpcpp_1_1_i_pv4_address.html">IPv4Address</a> pcpp::igmpv3_group_record::getMulticastAddress </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The multicast address in <a class="el" href="structpcpp_1_1igmpv3__group__record.html#a7ccef33a9eb41a061d180b96b8b8c41f" title="Contains the IP multicast address to which this Group Record pertains.">igmpv3_group_record::multicastAddress</a> as <a class="el" href="classpcpp_1_1_i_pv4_address.html" title="Represents an IPv4 address (of type XXX.XXX.XXX.XXX)">IPv4Address</a> instance </dd></dl>
-
-</div>
-</div>
-<a id="a4ce67cfb753ba29691d2f8c60b31d764"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4ce67cfb753ba29691d2f8c60b31d764">&#9670;&nbsp;</a></span>getRecordLen()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">size_t pcpp::igmpv3_group_record::getRecordLen </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The total size in bytes of the group record </dd></dl>
-
-</div>
-</div>
 <a id="ad775201a9482d1abca257114e6960214"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad775201a9482d1abca257114e6960214">&#9670;&nbsp;</a></span>getSourceAddressAtIndex()</h2>
 
@@ -201,31 +163,13 @@ uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="s
 
 </div>
 </div>
-<a id="ad92e2db0f20e6891e04bf155ed16d4fa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad92e2db0f20e6891e04bf155ed16d4fa">&#9670;&nbsp;</a></span>getSourceAddressCount()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">uint16_t pcpp::igmpv3_group_record::getSourceAddressCount </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>The number of source addresses in this group record </dd></dl>
-
-</div>
-</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacepcpp.html">pcpp</a></li><li class="navelem"><a class="el" href="structpcpp_1_1igmpv3__group__record.html">igmpv3_group_record</a></li>
-    <li class="footer">Generated on Mon Dec 28 2026 08:27:27 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Tue Dec 29 2026 08:04:20 for PcapPlusPlus by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>
