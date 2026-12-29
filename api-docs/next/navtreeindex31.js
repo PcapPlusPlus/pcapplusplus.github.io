@@ -1,5 +1,7 @@
 var NAVTREEINDEX31 =
 {
+"structpcpp_1_1_win_divert_device_1_1_receive_result.html#a652ea457bb638e896360014bd63b2f5bac85a251cc457840f1e032f1b733e9398":[4,0,0,446,1,0,1],
+"structpcpp_1_1_win_divert_device_1_1_receive_result.html#a652ea457bb638e896360014bd63b2f5bad7c8c85bf79bbe1b7188497c32c3b0ca":[4,0,0,446,1,0,2],
 "structpcpp_1_1_win_divert_device_1_1_receive_result.html#a8b4cec7309a13887338f78e0bbc66dc2":[4,0,0,446,1,2],
 "structpcpp_1_1_win_divert_device_1_1_receive_result.html#a9504c41485f435f91082524177b8b966":[4,0,0,446,1,1],
 "structpcpp_1_1_win_divert_device_1_1_send_result.html":[4,0,0,446,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX31 =
 "structpcpp_1_1igmpv3__report__header.html#a8e0a855a998749d895a546ce33feef33":[4,0,0,175,3],
 "structpcpp_1_1igmpv3__report__header.html#ae99c9328318afe39ba35e5412b7971c1":[4,0,0,175,0],
 "structpcpp_1_1internal_1_1_bool_pack.html":[4,0,0,0,13],
-"structpcpp_1_1internal_1_1_bpf_program_deleter.html":[4,0,0,0,12],
-"structpcpp_1_1internal_1_1_copier.html":[4,0,0,0,3],
-"structpcpp_1_1internal_1_1_copier_3_01_t_00_01std_1_1enable__if__t_3_01std_1_1is__polymorphic_3_01_t_01_4_1_1value_01_4_01_4.html":[4,0,0,0,4]
+"structpcpp_1_1internal_1_1_bpf_program_deleter.html":[4,0,0,0,12]
 };
